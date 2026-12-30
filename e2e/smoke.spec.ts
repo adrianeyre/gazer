@@ -115,6 +115,8 @@ test('takes a closer look, spots a plane, changes units, follows a shared link a
   page,
   context,
 }) => {
+  // Three close-ups are slow without a graphics card.
+  test.slow()
   /** The close-up pictures and models, without what the build adds to their names. */
   const closeUps = new Set<string>()
   context.on('request', (request) => {
@@ -168,7 +170,8 @@ test('takes a closer look, spots a plane, changes units, follows a shared link a
   await page.getByRole('option', { name: /^ISS/ }).first().click()
   await page.getByRole('button', { name: 'Fly to the ISS' }).click()
   await expect(page.getByRole('application', { name: /^ISS, close up/ })).toBeVisible()
-  await expect(page.getByText('Loading a closer look…')).toHaveCount(0)
+  // It is the largest model, and the page hardly answers while a CI machine draws it in software.
+  await expect(page.getByText('Loading a closer look…')).toHaveCount(0, { timeout: 60_000 })
   await expect(page.getByText(/couldn’t be loaded/)).toHaveCount(0)
   expect([...closeUps].filter((name) => name.startsWith('iss'))).toHaveLength(1)
   await page.getByRole('button', { name: 'Back to the sky' }).click()

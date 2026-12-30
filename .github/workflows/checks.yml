@@ -61,7 +61,8 @@ jobs:
     name: test:browser ${{ matrix.part }} of 4
     if: ${{ inputs.browser }}
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    # The slowest part takes over 4 minutes, and some machines are slower than others.
+    timeout-minutes: 10
     strategy:
       fail-fast: false
       matrix:
