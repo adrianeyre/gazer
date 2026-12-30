@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://gazer.adrianeyre.co.uk/sitemap.xml

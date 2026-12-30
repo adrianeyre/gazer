@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 770 116">
+  <rect width="100%" height="100%" fill="#4a7fc0" />
+  <g transform="translate(55 48)">
+    <path d="M0 -28L1.8 -26L2.8 -22L2.8 -7L26 9L26 13L2.8 6L2.4 18L10 24L10 27L1.2 25L0 28L0 28L-1.2 25L-10 27L-10 24L-2.4 18L-2.8 6L-26 13L-26 9L-2.8 -7L-2.8 -22L-1.8 -26L0 -28ZM8 -8L11.5 -8L11.5 1L8 -1ZM-8 -1L-11.5 1L-11.5 -8L-8 -8Z" fill="#ffdc7c" stroke="#0b1026" stroke-width="6" stroke-linejoin="round" paint-order="stroke" />
+    <text y="52" text-anchor="middle" fill="#fff" font-family="sans-serif" font-size="11">narrowbody</text>
+  </g>
+  <g transform="translate(165 48)">
+    <path d="M0 -28L2.6 -26L4 -21L4 -9L28 9L28 12L15 7.5L4 6L3.2 17L11.5 23.5L11.5 26.5L1.6 25L0 28L0 28L-1.6 25L-11.5 26.5L-11.5 23.5L-3.2 17L-4 6L-15 7.5L-28 12L-28 9L-4 -9L-4 -21L-2.6 -26L0 -28ZM8 -11L12 -11L12 -1L8 -4ZM17 -4L21 -4L21 5L17 2ZM-8 -4L-12 -1L-12 -11L-8 -11ZM-17 2L-21 5L-21 -4L-17 -4Z" fill="#ffdc7c" stroke="#0b1026" stroke-width="6" stroke-linejoin="round" paint-order="stroke" />
+    <text y="52" text-anchor="middle" fill="#fff" font-family="sans-serif" font-size="11">widebody</text>
+  </g>
+  <g transform="translate(275 48)">
+    <path d="M0 -28L1.6 -26L2.6 -21L2.6 -3L23 5L23 9L2.6 7L2 20L1.4 23L11 25L11 28L0 28L0 28L-11 28L-11 25L-1.4 23L-2 20L-2.6 7L-23 9L-23 5L-2.6 -3L-2.6 -21L-1.6 -26L0 -28ZM2 10L6.5 10L6.5 18L2 18ZM-2 18L-6.5 18L-6.5 10L-2 10Z" fill="#ffdc7c" stroke="#0b1026" stroke-width="6" stroke-linejoin="round" paint-order="stroke" />
+    <text y="52" text-anchor="middle" fill="#fff" font-family="sans-serif" font-size="11">regional</text>
+  </g>
+  <g transform="translate(385 48)">
+    <path d="M0 -20L9 -20L9 -17.5L2.6 -17.5L3.4 -9L27 -9L27 -1L3.2 0L1.6 16L10 17L10 22L0 23L0 23L-10 22L-10 17L-1.6 16L-3.2 0L-27 -1L-27 -9L-3.4 -9L-2.6 -17.5L-9 -17.5L-9 -20L0 -20Z" fill="#ffdc7c" stroke="#0b1026" stroke-width="6" stroke-linejoin="round" paint-order="stroke" />
+    <text y="52" text-anchor="middle" fill="#fff" font-family="sans-serif" font-size="11">light</text>
+  </g>
+  <g transform="translate(495 48)">
+    <path d="M0 -19L4 -17L6 -11L6 -2L4 5L1.6 9L1.4 21L7 21L7 24.5L1.4 24.5L1.2 28L0 28L0 28L-1.2 28L-1.4 24.5L-7 24.5L-7 21L-1.4 21L-1.6 9L-4 5L-6 -2L-6 -11L-4 -17L0 -19ZM1 -8L19.5 -26.5L22.5 -23.5L4 -5ZM4 -7L22.5 11.5L19.5 14.5L1 -4ZM-4 -5L-22.5 -23.5L-19.5 -26.5L-1 -8ZM-1 -4L-19.5 14.5L-22.5 11.5L-4 -7Z" fill="#ffdc7c" stroke="#0b1026" stroke-width="6" stroke-linejoin="round" paint-order="stroke" />
+    <text y="52" text-anchor="middle" fill="#fff" font-family="sans-serif" font-size="11">helicopter</text>
+  </g>
+  <g transform="translate(605 48)">
+    <path d="M0 -26L3 -14L24 14L24 19L3 13L0 24L0 24L-3 13L-24 19L-24 14L-3 -14L0 -26Z" fill="#ffdc7c" stroke="#0b1026" stroke-width="6" stroke-linejoin="round" paint-order="stroke" />
+    <text y="52" text-anchor="middle" fill="#fff" font-family="sans-serif" font-size="11">generic</text>
+  </g>
+  <g transform="translate(715 48)">
+    <path d="M0 -18L4.658742811845373 -17.38666487320323L8.999999999999998 -15.588457268119896L12.727922061357855 -12.727922061357857L15.588457268119894 -9.000000000000002L17.38666487320323 -4.658742811845373L18 -1.102182119232618e-15L17.38666487320323 4.658742811845375L15.588457268119896 8.999999999999996L12.727922061357857 12.727922061357855L8.999999999999998 15.588457268119896L4.658742811845379 17.386664873203227L2.204364238465236e-15 18L-2.204364238465236e-15 18L-4.658742811845379 17.386664873203227L-8.999999999999998 15.588457268119896L-12.727922061357857 12.727922061357855L-15.588457268119896 8.999999999999996L-17.38666487320323 4.658742811845375L-18 -1.102182119232618e-15L-17.38666487320323 -4.658742811845373L-15.588457268119894 -9.000000000000002L-12.727922061357855 -12.727922061357857L-8.999999999999998 -15.588457268119896L-4.658742811845373 -17.38666487320323L0 -18Z" fill="#ffdc7c" stroke="#0b1026" stroke-width="6" stroke-linejoin="round" paint-order="stroke" />
+    <text y="52" text-anchor="middle" fill="#fff" font-family="sans-serif" font-size="11">unknown direction</text>
+  </g>
+</svg>

@@ -1,0 +1,826 @@
+{
+  "oceania": {
+    "standard": "Oceania has the least land of any continent, and thousands of its islands lie far apart in the Pacific Ocean. How did people ever find them? The Polynesians sailed in double canoes, two long hulls lashed side by side with room for food in between. They steered by a star low in the sky, then swapped to another when it climbed too high. On cloudy nights they felt the push of the waves instead. One theory says they even took a frigatebird, a seabird that cannot land on water. When they thought land was near, they let it go. If it did not come back, they followed it.",
+    "kid": "People crossed the huge Pacific Ocean in canoes, long, long ago. They used the stars and the waves to find their way. They may have followed a bird to find land!",
+    "sources": [
+      {
+        "name": "Wikipedia, “Oceania”",
+        "url": "https://en.wikipedia.org/wiki/Oceania"
+      },
+      {
+        "name": "Wikipedia, “Polynesian navigation”",
+        "url": "https://en.wikipedia.org/wiki/Polynesian_navigation"
+      }
+    ]
+  },
+  "AU": {
+    "standard": "About 35 million years ago, Australia finished breaking away from Antarctica and drifted north by itself. Cut off for so long, its wildlife took its own path. The oddest result may be the platypus. It has a bill like a duck’s and a tail like a beaver’s, and although it is a mammal, it lays eggs. When scientists in Europe first examined one in 1799, they decided it was a fake, made from several animals sewn together. They had missed its best trick. Underwater, a platypus shuts its eyes, ears and nose, and finds its dinner with its bill, which can feel the tiny electric currents made by moving prey.",
+    "kid": "The platypus has a bill like a duck, but it is furry. It lays eggs, and it hunts with its eyes shut. The first scientists to study one thought it was a trick!",
+    "sources": [
+      {
+        "name": "Wikipedia, “Australia”",
+        "url": "https://en.wikipedia.org/wiki/Australia"
+      },
+      {
+        "name": "Wikipedia, “Platypus”",
+        "url": "https://en.wikipedia.org/wiki/Platypus"
+      }
+    ]
+  },
+  "FJ": {
+    "standard": {
+      "metric": "Fiji has a mystery: iguanas, which are big lizards. All of their closest living relatives are on the other side of the ocean, in the Americas and the islands nearby. So how did Fiji’s iguanas get here? The idea that most experts accept is that some once floated across the Pacific, about 10,000 km, on natural rafts, carried along by an ocean current. The trip may have taken four months or more. It sounds impossible, but iguanas may have been just right for it. They can get all the water they need from food, and their eggs take a long time to hatch.",
+      "imperial": "Fiji has a mystery: iguanas, which are big lizards. All of their closest living relatives are on the other side of the ocean, in the Americas and the islands nearby. So how did Fiji’s iguanas get here? The idea that most experts accept is that some once floated across the Pacific, about 6,000 miles, on natural rafts, carried along by an ocean current. The trip may have taken four months or more. It sounds impossible, but iguanas may have been just right for it. They can get all the water they need from food, and their eggs take a long time to hatch."
+    },
+    "kid": "Fiji has big lizards called iguanas. Their nearest family lives far away, across the sea. Long ago, they may have floated here on rafts!",
+    "sources": [
+      {
+        "name": "Wikipedia, “Brachylophus”",
+        "url": "https://en.wikipedia.org/wiki/Brachylophus"
+      }
+    ]
+  },
+  "KI": {
+    "standard": "Kiribati’s name has a secret inside it. A Russian admiral and a French captain named some of these islands after Thomas Gilbert, a British captain who sailed past in 1788. In the local language, Gilbert became Kiribati. The letters “ti” make an “s” sound, which also explains the island of Kiritimati. Say it aloud and you will hear the English word Christmas. The islanders have been clever with new things too. When aeroplanes arrived, they called one a wanikiba, a flying canoe. A motorbike is a rebwerebwe, and if you say that word quickly a few times, you can hear why. It copies the sound of the engine.",
+    "kid": "In Kiribati, the word for a plane means “flying canoe”. The word for a motorbike copies the noise it makes! One island here is called Christmas, but it is spelled Kiritimati.",
+    "sources": [
+      {
+        "name": "Wikipedia, “Kiribati”",
+        "url": "https://en.wikipedia.org/wiki/Kiribati"
+      }
+    ]
+  },
+  "MH": {
+    "standard": "Sailors here made maps out of sticks. Curved sticks showed how the big ocean waves, called swells, bend when they meet an island, and small shells marked the islands themselves. But a sailor never took the map to sea. He learned it by heart on land and left it behind. Out on the water, he crouched or lay down in his canoe and felt how the swells rocked it. A change in their rhythm meant that an island was near, even when there was nothing to see. No other people is known to have mapped the swells of the sea before.",
+    "kid": "Sailors here made maps of the waves from sticks and shells. They learned the map and left it at home. At sea, they lay down in the boat to feel the waves!",
+    "sources": [
+      {
+        "name": "Wikipedia, “Marshall Islands stick chart”",
+        "url": "https://en.wikipedia.org/wiki/Marshall_Islands_stick_chart"
+      }
+    ]
+  },
+  "FM": {
+    "standard": {
+      "metric": "On the islands of Yap, the most precious money is far too heavy for any purse. Rai are huge stone discs. The biggest is 3.6 metres across, taller than a door, and weighs 4 tonnes. Yap’s sailors cut most of them from rock in Palau and brought them home across the open sea. Moving such stones is hard work, so they usually stay where they are. When one changes owner, people simply remember who it belongs to. Once, a big stone fell off a canoe and sank. Nobody ever saw it again. Everybody agreed that it must still be down there, so its owners went on spending it.",
+      "imperial": "On the islands of Yap, the most precious money is far too heavy for any purse. Rai are huge stone discs. The biggest is 12 feet across, taller than a door, and weighs more than 4 tons. Yap’s sailors cut most of them from rock in Palau and brought them home across the open sea. Moving such stones is hard work, so they usually stay where they are. When one changes owner, people simply remember who it belongs to. Once, a big stone fell off a canoe and sank. Nobody ever saw it again. Everybody agreed that it must still be down there, so its owners went on spending it."
+    },
+    "kid": "On the islands of Yap, people used giant stones as money! Some are bigger than a door. One fell in the sea, but people still used it to pay.",
+    "sources": [
+      {
+        "name": "Wikipedia, “Rai stones”",
+        "url": "https://en.wikipedia.org/wiki/Rai_stones"
+      }
+    ]
+  },
+  "NR": {
+    "standard": {
+      "metric": "The rock of this small island was worth a fortune, and that was its bad luck. It is full of phosphate, which plants need to grow, so farmers in other lands wanted it. For most of the 1900s, companies from Australia, Britain and New Zealand dug it up and shipped it away. Later the islanders ran the mines, and for a time they were among the richest people in the world. By the 1990s it had nearly all gone. About four fifths of the land had been stripped down to bare spikes of limestone, some 15 metres tall. Today most things that grow are on a narrow green ring beside the sea.",
+      "imperial": "The rock of this small island was worth a fortune, and that was its bad luck. It is full of phosphate, which plants need to grow, so farmers in other lands wanted it. For most of the 1900s, companies from Australia, Britain and New Zealand dug it up and shipped it away. Later the islanders ran the mines, and for a time they were among the richest people in the world. By the 1990s it had nearly all gone. About four fifths of the land had been stripped down to bare spikes of limestone, some 50 feet tall. Today most things that grow are on a narrow green ring beside the sea."
+    },
+    "kid": "People dug up most of this island and took the rock away. Farmers far away used it to help their plants grow. The middle of the island is now full of tall stone spikes.",
+    "sources": [
+      {
+        "name": "Wikipedia, “Nauru”",
+        "url": "https://en.wikipedia.org/wiki/Nauru"
+      },
+      {
+        "name": "Wikipedia, “Banaba”",
+        "url": "https://en.wikipedia.org/wiki/Banaba"
+      }
+    ]
+  },
+  "NZ": {
+    "standard": {
+      "metric": "For millions of years, birds ruled these islands. Almost the only land mammals were bats, so there was nothing furry to run from, and many birds gave up flying. The moa went furthest of all. It had no wings, not even tiny ones. The biggest could stretch up to about 3.6 metres, twice as tall as a person. Its one enemy was a giant eagle. Then, around 700 years ago, Polynesian people arrived by sea. Moa were easy to hunt, and within about 100 years they had all gone. The great eagle, which lived on them, died out too.",
+      "imperial": "For millions of years, birds ruled these islands. Almost the only land mammals were bats, so there was nothing furry to run from, and many birds gave up flying. The moa went furthest of all. It had no wings, not even tiny ones. The biggest could stretch up to about 12 feet, twice as tall as a person. Its one enemy was a giant eagle. Then, around 700 years ago, Polynesian people arrived by sea. Moa were easy to hunt, and within about 100 years they had all gone. The great eagle, which lived on them, died out too."
+    },
+    "kid": "Giant birds called moa used to live here. They had no wings at all, and some were twice as tall as a person! People hunted them, and now there are none left.",
+    "sources": [
+      {
+        "name": "Wikipedia, “New Zealand”",
+        "url": "https://en.wikipedia.org/wiki/New_Zealand"
+      },
+      {
+        "name": "Wikipedia, “Moa”",
+        "url": "https://en.wikipedia.org/wiki/Moa"
+      }
+    ]
+  },
+  "PW": {
+    "standard": "Millions of golden jellyfish live in one lake on a rocky island here, and every day they go on a journey together. In the morning they swim towards the rising sun. Later they turn around and follow it back west. They need the light, because tiny algae live inside their bodies and make food from sunshine. As they swim they slowly spin, so that every side gets its share. The lake formed about 12,000 years ago, when the rising sea filled a hollow in the rock. It still joins the ocean through cracks. The jellyfish can sting, but too weakly to hurt most swimmers.",
+    "kid": "Millions of golden jellyfish live in one lake here! Every day they swim along after the sun. People can swim with them, because their stings are very weak.",
+    "sources": [
+      {
+        "name": "Wikipedia, “Jellyfish Lake”",
+        "url": "https://en.wikipedia.org/wiki/Jellyfish_Lake"
+      }
+    ]
+  },
+  "PG": {
+    "standard": "In the 1930s, gold hunters climbed into the high valleys of New Guinea. There they found more than a million people, whose families had been farming for longer than almost anyone else on Earth. People in these highlands worked out how to grow crops by themselves about 9,000 years ago, one of the few places in the world where that happened. Bananas and sugar cane probably spread to the rest of the world from here. The steep mountains kept each valley apart from the next, and over thousands of years the people grew apart in speech as well. The country has 840 known languages, more than any other.",
+    "kid": "People here speak more than 800 languages! High mountains kept the villages far apart. People were growing food here about 9,000 years ago.",
+    "sources": [
+      {
+        "name": "Wikipedia, “Papua New Guinea”",
+        "url": "https://en.wikipedia.org/wiki/Papua_New_Guinea"
+      }
+    ]
+  },
+  "WS": {
+    "standard": "In Samoa, nobody had a birthday on 30 December 2011. That day never happened. People went to bed on Thursday and woke up on Saturday. Until then, Samoa had been on the same side as America of the date line, the imaginary line in the Pacific where one day turns into the next. But its trade was mostly with Australia and New Zealand, where Friday in Samoa was already the weekend. So Samoa hopped across the line. It had already copied those neighbours two years before, when every driver in the country had to change from the right side of the road to the left.",
+    "kid": "Samoa once missed out a whole day! People went to bed on Thursday and woke up on Saturday. They did it to have the same days as their neighbours.",
+    "sources": [
+      {
+        "name": "Wikipedia, “Samoa”",
+        "url": "https://en.wikipedia.org/wiki/Samoa"
+      },
+      {
+        "name": "Wikipedia, “International Date Line”",
+        "url": "https://en.wikipedia.org/wiki/International_Date_Line"
+      }
+    ]
+  },
+  "SB": {
+    "standard": "On the island of Malaita, some families live on islands that their ancestors made. They were escaping from headhunters, warriors who attacked villages on the mainland, so they built up sandbanks in a lagoon until there was enough dry land for houses. There was no room for big gardens. Instead, the lagoon people became famous for making money. They cut small discs from red, white and black shells and thread them into long strings. People still use shell money for important moments, such as a wedding, or to say sorry for doing something wrong. In some faraway places it can still buy things too.",
+    "kid": "Some people here live on islands that their families built. They make money out of seashells! People give shell money at weddings.",
+    "sources": [
+      {
+        "name": "Wikipedia, “Langa Langa Lagoon”",
+        "url": "https://en.wikipedia.org/wiki/Langa_Langa_Lagoon"
+      },
+      {
+        "name": "Wikipedia, “Solomon Islands”",
+        "url": "https://en.wikipedia.org/wiki/Solomon_Islands"
+      }
+    ]
+  },
+  "TO": {
+    "standard": "Tonga has an island that will not stay put. Its name, Fonuafo‘ou, means new land. In 1885 an underwater volcano threw up so much lava and rock that an island rose out of the sea in three days. Tonga’s government raised a flag on it and planted 2,000 coconut plants. But the new land was made of loose stuff, and the waves gnawed it away. By 1894 it had gone. In 1927 the volcano built another one, and Tonga claimed that too. By 1946 the sea had taken it back. The volcano is still down there, along a line where one huge plate of the Earth’s crust slides under another.",
+    "kid": "A volcano under the sea made a new island here. People put a flag on it and planted coconuts. Then the waves washed the whole island away!",
+    "sources": [
+      {
+        "name": "Wikipedia, “Fonuafoʻou”",
+        "url": "https://en.wikipedia.org/wiki/Fonuafo%CA%BBou"
+      }
+    ]
+  },
+  "TV": {
+    "standard": "An old story tells how an eel and a flounder made these islands. The flounder, a very flat fish, became the flat islands. The long, thin eel became the coconut palm. There are nine islands, but Tuvalu means eight standing together, because only eight of them had people living on them. The country has hardly any soil, but it has had one great piece of luck. In the 1980s it was given the letters “tv” for the end of its website names. They look like the word for television, so people all over the world pay to use them. In 2019 that made about a twelfth of the government’s money.",
+    "kid": "In a story, a flat fish became these flat islands. A long eel became the first coconut tree! The name means “eight standing together”.",
+    "sources": [
+      {
+        "name": "Wikipedia, “Tuvalu”",
+        "url": "https://en.wikipedia.org/wiki/Tuvalu"
+      },
+      {
+        "name": "Wikipedia, “.tv”",
+        "url": "https://en.wikipedia.org/wiki/.tv"
+      }
+    ]
+  },
+  "VU": {
+    "standard": {
+      "metric": "Every year, on Pentecost Island, men climb a wooden tower up to 30 metres high, tie vines around their ankles and jump. A village elder picks the vines to match each man’s weight. If a vine is a little too long, the diver hits the ground. The best dive ends with his shoulders just brushing the soil. Boys start when they are about seven or eight, from the lowest platform. People believe that good dives bring a good harvest of yams, a root vegetable a bit like a potato. The islanders have said that bungee jumping was stolen from them.",
+      "imperial": "Every year, on Pentecost Island, men climb a wooden tower up to 100 feet high, tie vines around their ankles and jump. A village elder picks the vines to match each man’s weight. If a vine is a little too long, the diver hits the ground. The best dive ends with his shoulders just brushing the soil. Boys start when they are about seven or eight, from the lowest platform. People believe that good dives bring a good harvest of yams, a root vegetable a bit like a potato. The islanders have said that bungee jumping was stolen from them."
+    },
+    "kid": "Men here jump off tall towers with vines tied to their ankles! They hope it will help their vegetables grow well. It is very dangerous, so an elder chooses the vines with care.",
+    "sources": [
+      {
+        "name": "Wikipedia, “Land diving”",
+        "url": "https://en.wikipedia.org/wiki/Land_diving"
+      }
+    ]
+  },
+  "AS": {
+    "standard": {
+      "metric": "One of the oldest corals in the world sits on the sea floor near the island of Ta‘ū. People call it Big Momma. It is a single giant lump of coral, 6.4 metres tall, and it would take more than 20 people holding hands to reach around it. Coral looks like rock, but it is built by tiny animals, each adding a little more. Big Momma has been growing for more than 500 years, so it was already alive long before the first Europeans saw these islands. Close by, the coast of Ta‘ū rises into some of the highest sea cliffs in the world.",
+      "imperial": "One of the oldest corals in the world sits on the sea floor near the island of Ta‘ū. People call it Big Momma. It is a single giant lump of coral, 21 feet tall, and it would take more than 20 people holding hands to reach around it. Coral looks like rock, but it is built by tiny animals, each adding a little more. Big Momma has been growing for more than 500 years, so it was already alive long before the first Europeans saw these islands. Close by, the coast of Ta‘ū rises into some of the highest sea cliffs in the world."
+    },
+    "kid": "Under the sea here is a giant ball of coral called Big Momma! It is taller than a giraffe. Tiny animals built it over more than 500 years.",
+    "sources": [
+      {
+        "name": "Wikipedia, “Taʻū”",
+        "url": "https://en.wikipedia.org/wiki/Ta%CA%BB%C5%AB"
+      },
+      {
+        "name": "Wikipedia, “American Samoa”",
+        "url": "https://en.wikipedia.org/wiki/American_Samoa"
+      },
+      {
+        "name": "Wikipedia, “Coral”",
+        "url": "https://en.wikipedia.org/wiki/Coral"
+      }
+    ]
+  },
+  "CX": {
+    "standard": {
+      "metric": "When the rains begin, usually in October or November, the forest floor on Christmas Island turns red and starts to walk. Tens of millions of red crabs leave their burrows and set off for the sea, where they will mate and lay their eggs. The march takes at least a week. People close roads, put up low fences to guide the crabs to little tunnels, and have even built them a bridge five metres high. The mother crabs wait for exactly the right moment, when the high tide turns in the last quarter of the Moon. Then they drop their eggs into the water, and the eggs hatch at once.",
+      "imperial": "When the rains begin, usually in October or November, the forest floor on Christmas Island turns red and starts to walk. Tens of millions of red crabs leave their burrows and set off for the sea, where they will mate and lay their eggs. The march takes at least a week. People close roads, put up low fences to guide the crabs to little tunnels, and have even built them a bridge 16 feet high. The mother crabs wait for exactly the right moment, when the high tide turns in the last quarter of the Moon. Then they drop their eggs into the water, and the eggs hatch at once."
+    },
+    "kid": "Every year, millions of red crabs walk to the sea! People close the roads to keep them safe. The crabs even have their own bridge.",
+    "sources": [
+      {
+        "name": "Wikipedia, “Christmas Island red crab”",
+        "url": "https://en.wikipedia.org/wiki/Christmas_Island_red_crab"
+      }
+    ]
+  },
+  "CC": {
+    "standard": "For almost 150 years, one family ran these islands like a private kingdom. Nobody lived here until the 1820s, when an Englishman, Alexander Hare, brought 40 enslaved Malay women. A Scottish trader, John Clunies-Ross, soon took control of the islands and the people. He brought in more Malay workers for his coconut plantation, and paid them with money that he made himself. It could be spent in only one shop, and the shop was his. In 1978 Australia made the family sell the land. Six years later the islanders, now known as the Cocos Malays, voted to become fully part of Australia.",
+    "kid": "Long ago, people were brought here as slaves, which was very wrong. Then one family ruled the islands and even made its own money. In 1984 the people here got to vote about their future.",
+    "sources": [
+      {
+        "name": "Wikipedia, “Cocos (Keeling) Islands”",
+        "url": "https://en.wikipedia.org/wiki/Cocos_(Keeling)_Islands"
+      }
+    ]
+  },
+  "CK": {
+    "standard": "In 1989 there were fewer than 30 kakerori left on Earth. This little bird lived only on the island of Rarotonga, and black rats and cats that had come with people were killing it. Rats climbed to the nests and caught the parents on their eggs. So each year, before the birds began to breed, local people and volunteers put out poison for the rats in the forest where the kakerori nest. More chicks lived. In 2001, 30 young birds were taken to another island, Atiu, so that a single storm could never destroy them all. By 2022 there were about 500 adults.",
+    "kid": "A little bird called the kakerori lives here. Rats ate so many that fewer than 30 birds were left. People stopped the rats, and now there are hundreds of birds!",
+    "sources": [
+      {
+        "name": "Wikipedia, “Rarotonga monarch”",
+        "url": "https://en.wikipedia.org/wiki/Rarotonga_monarch"
+      }
+    ]
+  },
+  "PF": {
+    "standard": "In 1769 James Cook’s ship took on a very useful passenger. Tupaia came from the island of Ra‘iatea, and he was a master navigator, someone who can find the way at sea. What he knew had been passed down from his grandfather and his father. He could tell of 130 islands. For Cook he drew a map that named 74 of them, scattered over a huge stretch of ocean, although he had only sailed to 13 himself. The ship’s scientist, Joseph Banks, wrote that Cook took little notice of the map. Years later, though, Cook wrote with admiration about how far the Polynesian people had spread across the ocean.",
+    "kid": "A man called Tupaia knew the way to lots and lots of islands. His father and grandfather taught him about them. He drew a map for Captain Cook with 74 islands on it.",
+    "sources": [
+      {
+        "name": "Wikipedia, “Polynesian navigation”",
+        "url": "https://en.wikipedia.org/wiki/Polynesian_navigation"
+      },
+      {
+        "name": "Wikipedia, “Taputapuatea marae”",
+        "url": "https://en.wikipedia.org/wiki/Taputapuatea_marae"
+      }
+    ]
+  },
+  "GU": {
+    "standard": "Guam’s forests fell silent because of a stowaway. Soon after the Second World War, brown tree snakes reached the island, probably hidden in a ship’s cargo or the wheels of a plane. Almost nothing on Guam hunted them, and there was plenty to eat. They spread everywhere, fed on birds and their eggs, and wiped out most of the native forest birds. They even caused thousands of power cuts. In 2021 scientists found out how they climb wide, smooth poles. A snake makes a loop around the pole with its own body, like a lasso, and shuffles upwards.",
+    "kid": "Snakes came to Guam by accident, hiding on a ship or a plane. They ate most of the forest birds. They can climb a smooth pole by making a loop with their body!",
+    "sources": [
+      {
+        "name": "Wikipedia, “Brown tree snake”",
+        "url": "https://en.wikipedia.org/wiki/Brown_tree_snake"
+      }
+    ]
+  },
+  "HM": {
+    "standard": "Nobody lives in this land of ice and fire. Heard Island is really one enormous volcano called Big Ben. Glaciers, which are slow rivers of ice, cover about 70 per cent of the land and slide down to the sea, while steam and sometimes lava come out at the top. The McDonald Islands next door had been quiet for about 75,000 years. Then, in the 1990s, their volcano woke up. It threw out so much new rock that the main island more than doubled in size. The neighbours did not seem to mind. More than a million pairs of macaroni penguins raise their chicks on Heard Island.",
+    "kid": "Heard Island is a volcano covered in ice! No people live here, but there are more than two million penguins. A volcano next door made its island twice as big.",
+    "sources": [
+      {
+        "name": "Wikipedia, “Heard Island and McDonald Islands”",
+        "url": "https://en.wikipedia.org/wiki/Heard_Island_and_McDonald_Islands"
+      }
+    ]
+  },
+  "NC": {
+    "standard": "Crows here make their own tools. A New Caledonian crow wants the fat grubs that hide deep inside rotten logs, where its beak cannot reach. So it breaks off a twig, trims it, and pushes it into the hole. The grub gets cross and bites the stick, and the crow pulls it out like a fish on a line. Some crows tear neat strips from the spiky edges of leaves and use the spikes as hooks. Others carve a hook out of a forked twig, taking off a little at a time. Apart from humans, no animal that scientists have studied makes such complicated tools.",
+    "kid": "Crows here make tools out of twigs! They poke a twig in a hole, and a grub bites it. Then they pull out the grub and eat it.",
+    "sources": [
+      {
+        "name": "Wikipedia, “New Caledonian crow”",
+        "url": "https://en.wikipedia.org/wiki/New_Caledonian_crow"
+      },
+      {
+        "name": "Wikipedia, “New Caledonia”",
+        "url": "https://en.wikipedia.org/wiki/New_Caledonia"
+      }
+    ]
+  },
+  "NU": {
+    "standard": "When night falls on Niue, it is properly dark. In 2020 it became the first whole country to be named an International Dark Sky Sanctuary, a place that keeps its skies free of glare so that everybody can see the stars. The ground beneath the stargazers has a strange past. Niue was once a ring of coral at sea level, and it now stands high out of the water, with cliffs all around and caves along the coast. People call it The Rock. In the sea below lives the katuali, a venomous sea snake. It swims in the waters around Niue and is found nowhere else in the world.",
+    "kid": "Niue has very dark nights, so you can see lots of stars! The island is made of old coral. A sea snake called the katuali lives only here.",
+    "sources": [
+      {
+        "name": "Wikipedia, “Niue”",
+        "url": "https://en.wikipedia.org/wiki/Niue"
+      },
+      {
+        "name": "Wikipedia, “Katuali”",
+        "url": "https://en.wikipedia.org/wiki/Katuali"
+      }
+    ]
+  },
+  "NF": {
+    "standard": "By 1986 there was just one Norfolk Island owl left in the world. She was a small brown bird called Miamiti. The big old trees with holes for nesting had been cut down, and bees and parrots from other places had moved into the holes that remained. With no male of her own kind, she would be the last. So people brought two male owls from New Zealand, her closest relatives, and put up nest boxes. One of them became her mate, and chicks flew from the nest in 1989 and 1990. Miamiti was last seen in 1996, but dozens of her descendants now live in the island’s forest.",
+    "kid": "Once there was only one owl left on this island. People brought her a mate from New Zealand. They had chicks, and now her family lives in the forest!",
+    "sources": [
+      {
+        "name": "Wikipedia, “Norfolk boobook”",
+        "url": "https://en.wikipedia.org/wiki/Norfolk_boobook"
+      }
+    ]
+  },
+  "MP": {
+    "standard": "The megapode of these islands has found a clever way to keep its eggs warm. Most birds sit on them. This one, a plump brown bird with big yellow legs, builds a mound to do the job, and some of its kind bury their eggs in ground heated by a volcano. Apart from some close relatives, no other birds are known to do that. There is plenty of heat here. The volcano on Pagan erupted in 1981, and everybody living there had to leave. The birds are rare now. Rats, cats and dogs that came with people hunt them, and most live on small islands with no towns.",
+    "kid": "A bird here does not sit on its eggs. Some of these birds use the heat of a volcano to keep them warm! It is brown and plump, with big yellow legs.",
+    "sources": [
+      {
+        "name": "Wikipedia, “Micronesian megapode”",
+        "url": "https://en.wikipedia.org/wiki/Micronesian_megapode"
+      },
+      {
+        "name": "Wikipedia, “Pagan (island)”",
+        "url": "https://en.wikipedia.org/wiki/Pagan_(island)"
+      }
+    ]
+  },
+  "PN": {
+    "standard": "Pitcairn was a perfect hiding place, because it was in the wrong place on the map. In 1789 sailors on the British ship Bounty rebelled and threw out their captain. The next year nine of them reached Pitcairn with a group of men and women from Tahiti. They burned the ship, so that nobody could find them, or leave. Life was not peaceful. Most of the men died, and some were murdered. Not until 1808 did a ship’s crew come ashore and learn the secret. By then only one of the rebels was still alive, living with the women and their children. Most islanders are descended from them.",
+    "kid": "Sailors who had stolen a ship hid on this island. They burned the ship so that no one could find them! Nobody found out for 18 years.",
+    "sources": [
+      {
+        "name": "Wikipedia, “HMS Bounty”",
+        "url": "https://en.wikipedia.org/wiki/HMS_Bounty"
+      },
+      {
+        "name": "Wikipedia, “Pitcairn Islands”",
+        "url": "https://en.wikipedia.org/wiki/Pitcairn_Islands"
+      }
+    ]
+  },
+  "WF": {
+    "standard": {
+      "metric": "Hidden in the forest on Wallis is a lake that hardly anyone can touch. Lake Lalolalo fills the crater of an old volcano. It is almost a perfect circle, and red cliffs 30 metres high drop straight down to the water on every side. The water is very deep, and eels live in it. Flying foxes, which are large fruit bats, skim low over the surface. Old stories of the island tell of this lake. A newer one said that American soldiers threw things in at the end of the Second World War. Divers went to look, and found old ammunition.",
+      "imperial": "Hidden in the forest on Wallis is a lake that hardly anyone can touch. Lake Lalolalo fills the crater of an old volcano. It is almost a perfect circle, and red cliffs 100 feet high drop straight down to the water on every side. The water is very deep, and eels live in it. Flying foxes, which are large fruit bats, skim low over the surface. Old stories of the island tell of this lake. A newer one said that American soldiers threw things in at the end of the Second World War. Divers went to look, and found old ammunition."
+    },
+    "kid": "There is a round lake here inside an old volcano. High red cliffs go all the way around it. Eels live in the water, and huge bats fly over the top!",
+    "sources": [
+      {
+        "name": "Wikipedia, “Lake Lalolalo”",
+        "url": "https://en.wikipedia.org/wiki/Lake_Lalolalo"
+      }
+    ]
+  },
+  "TK": {
+    "standard": {
+      "metric": "Tokelau is three rings of coral, and hardly any of the land is more than 2 metres above the high tide. It has no city, and each ring runs many of its own affairs through a council of elders. That goes back to a terrible year. In 1863 slave traders came from Peru and kidnapped nearly all of the strong young men, 253 people. The elders took charge of those who were left, and newcomers from other islands and from Europe helped to fill the villages again. In our own time Tokelau was the first place in the world to get all of its electricity from the sun, with 4,032 solar panels.",
+      "imperial": "Tokelau is three rings of coral, and hardly any of the land is more than 7 feet above the high tide. It has no city, and each ring runs many of its own affairs through a council of elders. That goes back to a terrible year. In 1863 slave traders came from Peru and kidnapped nearly all of the strong young men, 253 people. The elders took charge of those who were left, and newcomers from other islands and from Europe helped to fill the villages again. In our own time Tokelau was the first place in the world to get all of its electricity from the sun, with 4,032 solar panels."
+    },
+    "kid": "These are three rings of tiny, low islands. Long ago, cruel people came in ships and took many of the men away. Today, the sun makes the electricity here!",
+    "sources": [
+      {
+        "name": "Wikipedia, “Tokelau”",
+        "url": "https://en.wikipedia.org/wiki/Tokelau"
+      }
+    ]
+  },
+  "city:2172517": {
+    "standard": "Sydney and Melbourne both wanted to be the capital, and the argument went on for years. In the end nobody won. A new city would be built between them, and the world was invited to send in plans. The winners were Walter Burley Griffin and Marion Mahony Griffin, two architects from Chicago, who drew a city around a great lake. The lake took far longer than anyone expected. Officials changed the plans, money ran short, and Walter left in 1920 with little built. Workers finally closed the dam in 1963. Then came a drought, and the city had to wait until the next April for its lake to fill.",
+    "kid": "Two big cities both wanted to be the capital. So people built a brand new city instead! Its big lake was made by people, and it took years and years.",
+    "sources": [
+      {
+        "name": "Wikipedia, “Canberra”",
+        "url": "https://en.wikipedia.org/wiki/Canberra"
+      },
+      {
+        "name": "Wikipedia, “Lake Burley Griffin”",
+        "url": "https://en.wikipedia.org/wiki/Lake_Burley_Griffin"
+      }
+    ]
+  },
+  "city:2147714": {
+    "standard": "In 1957 a Danish architect, Jørn Utzon, won a contest to design an opera house beside Sydney Harbour. His drawings showed roofs like huge white shells. There was one problem: nobody knew how to build them. The team tried one shape after another. The answer, found in 1961, was beautifully simple. Every shell could be cut from the same giant ball, so the curved pieces could all be made in the same moulds. Even so, the building opened ten years late, in 1973, and cost many times more than planned. From far away the roofs look plain white, but they are covered with more than a million tiles in two colours.",
+    "kid": "Sydney has a famous building with roofs like giant shells. The shells are all pieces of one huge ball shape. More than a million tiles cover them!",
+    "sources": [
+      {
+        "name": "Wikipedia, “Sydney Opera House”",
+        "url": "https://en.wikipedia.org/wiki/Sydney_Opera_House"
+      }
+    ]
+  },
+  "city:2158177": {
+    "standard": "Penguins live in this big city. In 1955, workers in the suburb of St Kilda replaced an old wooden breakwater with a long bank of rough stones to shelter the boats behind it. They were not thinking about birds. But in 1974 people noticed little penguins, the smallest penguins in the world, raising their chicks among the rocks. By 1989, 100 of them had been counted. Since then the colony has grown to about 1,200 birds. They live at the end of a busy pier, where people come to stroll and look back at the towers of the city.",
+    "kid": "Wild penguins live in the big city of Melbourne! They are the smallest penguins in the world. They make their homes between the rocks beside a pier.",
+    "sources": [
+      {
+        "name": "Wikipedia, “St Kilda Pier”",
+        "url": "https://en.wikipedia.org/wiki/St_Kilda_Pier"
+      },
+      {
+        "name": "Wikipedia, “Little penguin”",
+        "url": "https://en.wikipedia.org/wiki/Little_penguin"
+      }
+    ]
+  },
+  "city:2073124": {
+    "standard": "On Christmas Eve 1974, families in Darwin were busy with presents and parties. The radio warned of a cyclone, but another storm had missed the city that same month, so few people worried. In the early hours of Christmas Day, Cyclone Tracy hit Darwin directly. It was a small storm, but very fierce, and by morning it had wrecked most of the city’s homes. Sixty-six people died. More than 30,000 had to leave, many of them by plane, and some never came back. The government decided to rebuild Darwin in the same place, with stronger rules for buildings, so that the new houses could stand up to a cyclone.",
+    "kid": "A terrible storm hit Darwin on Christmas Day in 1974. It broke most of the houses, and many people had to leave. People built the city again, and made the houses stronger.",
+    "sources": [
+      {
+        "name": "Wikipedia, “Cyclone Tracy”",
+        "url": "https://en.wikipedia.org/wiki/Cyclone_Tracy"
+      },
+      {
+        "name": "Wikipedia, “Darwin, Northern Territory”",
+        "url": "https://en.wikipedia.org/wiki/Darwin,_Northern_Territory"
+      }
+    ]
+  },
+  "city:2198148": {
+    "standard": "In 1928, a plane called the Southern Cross landed in a city park. On board were Charles Kingsford Smith and his crew, who were trying to make the first flight right across the Pacific Ocean. They had left Hawaii more than 34 hours earlier, and near the equator they had flown through a huge storm full of lightning. It was the longest and hardest of the three parts of their journey. Then they took off again and flew on to Australia, and into the record books. The park where they landed, Albert Park, is still in the centre of Suva, and a building there carries the pilot’s name.",
+    "kid": "In 1928, a plane landed in a park in Suva! It had flown for more than a day without stopping. It was the first plane to fly all the way across the Pacific Ocean.",
+    "sources": [
+      {
+        "name": "Wikipedia, “Charles Kingsford Smith”",
+        "url": "https://en.wikipedia.org/wiki/Charles_Kingsford_Smith"
+      },
+      {
+        "name": "Wikipedia, “Suva”",
+        "url": "https://en.wikipedia.org/wiki/Suva"
+      }
+    ]
+  },
+  "city:2110257": {
+    "standard": "An old story told here says that before there was land, ocean or sky, there was only Tarawa. Then came Nareau the spider, who pulled the world into its parts. Another god, Riiki, stood on a rock to lift up the sky, and Nareau gave that rock the name Tarawa. After that he made the other islands. The real Tarawa is a string of narrow islets around a wide lagoon, a calm lake of seawater. In the south, roads built over the water have joined the islets into one long strip. In the north, people still wait for low tide to cross the channels between them.",
+    "kid": "In an old story, a spider god made the land, the sea and the sky. Another god stood on a rock here to lift up the sky! Tarawa is a ring of thin islands around calm water.",
+    "sources": [
+      {
+        "name": "Wikipedia, “Tarawa”",
+        "url": "https://en.wikipedia.org/wiki/Tarawa"
+      }
+    ]
+  },
+  "city:2113779": {
+    "standard": {
+      "metric": "Majuro is a thin loop of more than 60 islands around a lagoon, an enclosed piece of sea about 30 times bigger than all the land. With salt water on both sides, where does a city get enough to drink? Look at the airport. Rain that falls on the runway is collected and sent to people’s homes, so the planes land on part of the city’s water supply. Luckily, plenty of rain falls here. The land is so low that the highest spot stands less than 3 metres above the sea. During the Second World War, though, this quiet lagoon was for a time the busiest port in the world.",
+      "imperial": "Majuro is a thin loop of more than 60 islands around a lagoon, an enclosed piece of sea about 30 times bigger than all the land. With salt water on both sides, where does a city get enough to drink? Look at the airport. Rain that falls on the runway is collected and sent to people’s homes, so the planes land on part of the city’s water supply. Luckily, plenty of rain falls here. The land is so low that the highest spot stands less than 10 feet above the sea. During the Second World War, though, this quiet lagoon was for a time the busiest port in the world."
+    },
+    "kid": "This city is on a thin ring of land with sea on both sides. Rain lands on the airport runway, and people save it to use at home!",
+    "sources": [
+      {
+        "name": "Wikipedia, “Majuro”",
+        "url": "https://en.wikipedia.org/wiki/Majuro"
+      }
+    ]
+  },
+  "city:2081986": {
+    "standard": "Palikir was a tiny village in a rainy forest until it was picked to be the capital in the 1980s. It is the wettest capital city in the world. But the island it stands on, Pohnpei, had a grand capital long before. On the opposite shore lie the ruins of Nan Madol, 92 small islands that people built by hand on a coral reef, with canals between them. From about 1180 they brought enormous stones there from the other side of Pohnpei. How did they do it? An old legend says that twin brothers who knew magic made the stones fly, with the help of a dragon.",
+    "kid": "Palikir is the rainiest capital city in the world. On the same island, people long ago built a stone city on the sea. A story says a flying dragon helped lift the stones!",
+    "sources": [
+      {
+        "name": "Wikipedia, “Palikir”",
+        "url": "https://en.wikipedia.org/wiki/Palikir"
+      },
+      {
+        "name": "Wikipedia, “Nan Madol”",
+        "url": "https://en.wikipedia.org/wiki/Nan_Madol"
+      }
+    ]
+  },
+  "city:7626461": {
+    "standard": "Lists of capitals always give Yaren, but Nauru has no official capital, and no cities at all. Yaren is a district where the parliament, the police station and the airport happen to stand close together. The strangest thing about it is under the ground. Below Yaren are caves and a small hidden lake, called the Moqua Well. Nauru has no streams, and during the Second World War this lake gave the islanders most of their drinking water. That is why people call it a well. The district itself used to be called Moqua, so it shared its old name with the water beneath it.",
+    "kid": "Yaren is a place with a secret lake under the ground! People once got their drinking water from it. There are caves down there too.",
+    "sources": [
+      {
+        "name": "Wikipedia, “Yaren”",
+        "url": "https://en.wikipedia.org/wiki/Yaren"
+      },
+      {
+        "name": "Wikipedia, “Moqua Well”",
+        "url": "https://en.wikipedia.org/wiki/Moqua_Well"
+      },
+      {
+        "name": "Wikipedia, “Nauru”",
+        "url": "https://en.wikipedia.org/wiki/Nauru"
+      }
+    ]
+  },
+  "city:2179537": {
+    "standard": "Under Wellington, the ground has a secret. About every five years an earthquake begins that lasts for a whole year. It lets out as much energy as a very strong quake, yet it does no damage at all, because the land slides so slowly. Scientists first measured one in 2003. The city knows fast earthquakes too. After a huge one in 1855, people here built nearly everything from wood for years. The air is just as restless as the ground. Winds squeeze through Cook Strait, the narrow sea between the two main islands, and make this the windiest city in the world.",
+    "kid": "Wellington is the windiest city in the world. Sometimes the ground under it moves for a whole year! It moves so slowly that nothing breaks.",
+    "sources": [
+      {
+        "name": "Wikipedia, “Wellington”",
+        "url": "https://en.wikipedia.org/wiki/Wellington"
+      }
+    ]
+  },
+  "city:2193733": {
+    "standard": "Auckland is built on top of at least 53 volcanoes. Many are now grassy hills in parks, with houses all around. These volcanoes behave in an unusual way: each one erupts only once, for weeks or perhaps years, and never again. The youngest, Rangitoto, rose near the city about 600 years ago, and Māori people living nearby saw it happen. On older cones they built villages with strong defences, where they could see who was coming, and they grew sweet potatoes in the rich volcanic soil. Another volcano may appear one day, but probably in a new spot, and nobody knows where.",
+    "kid": "This city sits on more than 50 volcanoes! Each one erupts once and then stops for ever. Some of the old ones are now grassy parks.",
+    "sources": [
+      {
+        "name": "Wikipedia, “Auckland”",
+        "url": "https://en.wikipedia.org/wiki/Auckland"
+      }
+    ]
+  },
+  "city:2192362": {
+    "standard": "Look for Antarctica’s front door and you may end up here. Since 1901, explorers heading for the frozen south have set off from Christchurch and its port, Lyttelton. Their animals had to wait first. On little Quail Island in the harbour, the huskies, ponies and mules of Robert Falcon Scott and Ernest Shackleton were kept apart from other animals, to stop diseases from spreading, and the dogs were trained there. Scott left for the last time in 1910 and died on his way back from the South Pole, and the city put up a statue of him. Scientists still leave from here, but now they fly from the airport.",
+    "kid": "Explorers left from here to go to icy Antarctica. Their dogs and ponies stayed on a little island first. Today, scientists fly to Antarctica from this city.",
+    "sources": [
+      {
+        "name": "Wikipedia, “Christchurch”",
+        "url": "https://en.wikipedia.org/wiki/Christchurch"
+      },
+      {
+        "name": "Wikipedia, “Ōtamahua / Quail Island”",
+        "url": "https://en.wikipedia.org/wiki/%C5%8Ctamahua_/_Quail_Island"
+      },
+      {
+        "name": "Wikipedia, “Robert Falcon Scott”",
+        "url": "https://en.wikipedia.org/wiki/Robert_Falcon_Scott"
+      }
+    ]
+  },
+  "city:8063361": {
+    "standard": "Nobody lives in this capital. Ngerulmud is a group of government buildings on a hill, with no houses at all. People come here to work and then go home again. It opened in 2006, because the country’s constitution, its set of most important laws, had ordered a new capital on the biggest island. The hill was special long before that. Its name comes from words meaning the place of fermented angelfish. Angelfish are small, flat fish of the coral reef, and fermented food is food that has been left to turn sour. Women used to gather on the hilltop, high above the ocean, and offer the fish to the gods.",
+    "kid": "No one lives in this capital city! It is just a few big buildings on a hill. Long ago, women brought fish here as a gift for the gods.",
+    "sources": [
+      {
+        "name": "Wikipedia, “Ngerulmud”",
+        "url": "https://en.wikipedia.org/wiki/Ngerulmud"
+      }
+    ]
+  },
+  "city:2088122": {
+    "standard": "Too little rain falls on this coast for sago, a starchy food that comes from palm trees. But the Motu people, who have lived here for centuries, were experts at making clay pots. So every year they went shopping by sea. The women shaped and baked the pots, and the men loaded them on to huge canoes. The south-east wind blew them to villages far along the coast, where people had plenty of sago and wanted pots. Then the crews had to wait two or three months until the wind changed and could carry them home. The voyages, called hiri, ended in the 1950s, but a festival still celebrates them.",
+    "kid": "Long ago, people here made pots and took them away in big canoes. They swapped the pots for food. They had to wait months for the wind to blow them home!",
+    "sources": [
+      {
+        "name": "Wikipedia, “Hiri trade cycle”",
+        "url": "https://en.wikipedia.org/wiki/Hiri_trade_cycle"
+      },
+      {
+        "name": "Wikipedia, “Motu people”",
+        "url": "https://en.wikipedia.org/wiki/Motu_people"
+      }
+    ]
+  },
+  "city:2092740": {
+    "standard": {
+      "metric": "Lae grew up around an airstrip. In the 1920s there was gold in the mountains inland, so in 1927 miners cleared a runway by the sea and flew everything in. Ships brought goods to Lae, and planes took them on to the goldfields. Even giant digging machines went by air, in pieces that weighed as much as 3 tonnes each. It was one of the largest airlifts in the world. Ten years later the little town was suddenly in the news. The American pilot Amelia Earhart, who was trying to fly around the world, took off from here in July 1937. She was never seen again.",
+      "imperial": "Lae grew up around an airstrip. In the 1920s there was gold in the mountains inland, so in 1927 miners cleared a runway by the sea and flew everything in. Ships brought goods to Lae, and planes took them on to the goldfields. Even giant digging machines went by air, in pieces that weighed as much as 3 tons each. It was one of the largest airlifts in the world. Ten years later the little town was suddenly in the news. The American pilot Amelia Earhart, who was trying to fly around the world, took off from here in July 1937. She was never seen again."
+    },
+    "kid": "This city began with a runway, so planes could carry things to gold mines. A famous pilot called Amelia Earhart took off from here. She was never seen again.",
+    "sources": [
+      {
+        "name": "Wikipedia, “Lae”",
+        "url": "https://en.wikipedia.org/wiki/Lae"
+      },
+      {
+        "name": "Wikipedia, “Lae Airfield”",
+        "url": "https://en.wikipedia.org/wiki/Lae_Airfield"
+      },
+      {
+        "name": "Wikipedia, “Amelia Earhart”",
+        "url": "https://en.wikipedia.org/wiki/Amelia_Earhart"
+      }
+    ]
+  },
+  "city:4035413": {
+    "standard": "In March 1889, warships from Germany, the United States and Britain sat in Apia’s harbour, each keeping an eye on the others. Their governments all wanted power over Samoa. A cyclone was coming, and the local people told the captains so and moved to safety. Every captain knew that he ought to head for the open sea, but none wanted to look scared by going first. When the storm struck, it was too late. Only one warship got out, the British Calliope, creeping forwards against the wind and passing very close to a reef. The rest were sunk or thrown ashore. More than 200 sailors died, mostly because of pride.",
+    "kid": "Long ago, a big storm was coming to this harbour. The captains did not want to look scared, so their ships stayed. Only one warship got away, and many sailors died.",
+    "sources": [
+      {
+        "name": "Wikipedia, “1889 Apia cyclone”",
+        "url": "https://en.wikipedia.org/wiki/1889_Apia_cyclone"
+      },
+      {
+        "name": "Wikipedia, “Apia”",
+        "url": "https://en.wikipedia.org/wiki/Apia"
+      }
+    ]
+  },
+  "city:2108502": {
+    "standard": "Honiara’s name comes from one of the languages of Guadalcanal, the island it stands on, and means something like “facing the south-east wind”. The city is young. In 1942, during the Second World War, American and Japanese forces fought a terrible battle over an airfield just to the east. Ten years later, the British, who ruled the islands, made Honiara their capital, and a town grew. The war has left its marks. The old airfield is now the international airport. You can see a wrecked Japanese ship in the shallow sea. And many people call the hospital Number Nine, because that is close to the name American soldiers gave it.",
+    "kid": "This city’s name means it faces the wind. There was a big battle here in a war long ago. Planes still land at the airport the two sides fought over.",
+    "sources": [
+      {
+        "name": "Wikipedia, “Honiara”",
+        "url": "https://en.wikipedia.org/wiki/Honiara"
+      }
+    ]
+  },
+  "city:4032402": {
+    "standard": "For more than 40 years, one of the grandest residents of the wooden Royal Palace was a tortoise. Her name was Tu‘i Malila, which means King Malila, because everyone thought she was a male. The story goes that Captain James Cook gave her to Tonga’s royal family in 1777. His diary says nothing about it, so nobody can be sure. A horse kicked her, she was run over several times, and she went blind, but she plodded on. In 1953 she was one of the first animals to meet Queen Elizabeth II. When she died in 1966, people believed that she was about 188 years old.",
+    "kid": "A very old tortoise used to live at the king’s palace. Everyone thought she was a boy, so her name was King Malila! She may have lived for 188 years.",
+    "sources": [
+      {
+        "name": "Wikipedia, “Tu'i Malila”",
+        "url": "https://en.wikipedia.org/wiki/Tu%27i_Malila"
+      },
+      {
+        "name": "Wikipedia, “Royal Palace, Tonga”",
+        "url": "https://en.wikipedia.org/wiki/Royal_Palace,_Tonga"
+      }
+    ]
+  },
+  "city:2110394": {
+    "standard": {
+      "metric": "The best playground in Funafuti is the airport. The land is a thin strip between the ocean and a lagoon, in places only 20 metres wide, so there is little room for a sports field. But only a few planes come, and the rest of the time people use the runway for games, exercise and meeting friends. When a plane is about to land, a fire engine sounds its siren and everybody moves off. American forces built the runway in 1943, during the Second World War. The land is so low that in one cyclone, sea water bubbled up through the runway from the coral below.",
+      "imperial": "The best playground in Funafuti is the airport. The land is a thin strip between the ocean and a lagoon, in places only 65 feet wide, so there is little room for a sports field. But only a few planes come, and the rest of the time people use the runway for games, exercise and meeting friends. When a plane is about to land, a fire engine sounds its siren and everybody moves off. American forces built the runway in 1943, during the Second World War. The land is so low that in one cyclone, sea water bubbled up through the runway from the coral below."
+    },
+    "kid": "People play games on the airport runway here! A fire engine makes a loud noise when a plane is coming. Then everyone gets out of the way.",
+    "sources": [
+      {
+        "name": "Wikipedia, “Funafuti International Airport”",
+        "url": "https://en.wikipedia.org/wiki/Funafuti_International_Airport"
+      },
+      {
+        "name": "Wikipedia, “Funafuti”",
+        "url": "https://en.wikipedia.org/wiki/Funafuti"
+      }
+    ]
+  },
+  "city:2135171": {
+    "standard": "For more than 70 years, Port Vila had two of nearly everything. Britain and France had agreed to rule these islands together, but neither would give way to the other. So there were two groups of police in two different uniforms, two kinds of prison, two school systems and two sorts of money. Every letter from one side to the other had to be translated, and so did the answer. This arrangement was called a condominium, but people joked that it was a pandemonium, which means noisy chaos. For the islanders it was no joke. They belonged officially to no country at all until they won independence in 1980.",
+    "kid": "Two countries, Britain and France, once ruled this place together. So it had two kinds of police and two kinds of money! In 1980 the people here began to rule themselves.",
+    "sources": [
+      {
+        "name": "Wikipedia, “New Hebrides”",
+        "url": "https://en.wikipedia.org/wiki/New_Hebrides"
+      },
+      {
+        "name": "Wikipedia, “Port Vila”",
+        "url": "https://en.wikipedia.org/wiki/Port_Vila"
+      },
+      {
+        "name": "Wikipedia, “Vanuatu”",
+        "url": "https://en.wikipedia.org/wiki/Vanuatu"
+      }
+    ]
+  },
+  "city:5881576": {
+    "standard": "Ships that shelter in Pago Pago are floating inside a volcano. About 1.27 million years ago its top fell in, leaving a huge hollow. Later one side wore away and the sea poured in, making one of the deepest and safest harbours in the South Pacific. The mountains around it catch the clouds, so more rain falls here than on any other harbour in the world. One peak is even called Rainmaker Mountain. In the 1960s and 1970s the port had some unusual visitors. Astronauts coming back from the Moon splashed down nearby, then flew home from here. A small museum in the town still keeps some Moon rock.",
+    "kid": "This harbour is inside a very old volcano! A mountain here is called Rainmaker, because it rains so much. Astronauts came here on their way home from the Moon.",
+    "sources": [
+      {
+        "name": "Wikipedia, “Pago Pago, American Samoa”",
+        "url": "https://en.wikipedia.org/wiki/Pago_Pago,_American_Samoa"
+      }
+    ]
+  },
+  "city:2078127": {
+    "standard": "The fish in this name was a ship. Christmas Island’s steep cliffs kept explorers out for a long time. One crew landed in 1857 but could not find a way up. Then, in 1886, a British ship called Flying Fish found a bay where it could safely anchor, and the captain named it after her. The next year visitors found that the rocks were rich in phosphate, which feeds crops. From 1899, workers from China, Malaya and Singapore were brought here to dig it out, tied to their jobs by strict contracts. Some of their old terraced houses still stand, and many islanders have Chinese or Malay roots.",
+    "kid": "This town is named after a ship called Flying Fish. The ship found a safe place to stop, below the steep cliffs. Workers came here from Asia to dig up a useful rock.",
+    "sources": [
+      {
+        "name": "Wikipedia, “Christmas Island”",
+        "url": "https://en.wikipedia.org/wiki/Christmas_Island"
+      },
+      {
+        "name": "Wikipedia, “Flying Fish Cove”",
+        "url": "https://en.wikipedia.org/wiki/Flying_Fish_Cove"
+      },
+      {
+        "name": "Wikipedia, “Banaba”",
+        "url": "https://en.wikipedia.org/wiki/Banaba"
+      }
+    ]
+  },
+  "city:7304591": {
+    "standard": "In 1945, near the end of the Second World War, British army engineers cut down 21,900 coconut trees on this quiet island. They needed room for an airfield, and they made its two runways out of steel plates. Within a few years the steel had rusted. So in 1952 builders tried something found all around them. They crushed coral and made a new runway from that. It worked so well that airliners flying between Australia and South Africa could stop here to fill up with fuel, on a dot of land in the middle of the Indian Ocean. Planes still land in the same place today.",
+    "kid": "Builders cut down thousands of coconut trees to make a runway here. They made the next runway out of crushed coral! Planes stopped here for fuel on long trips over the sea.",
+    "sources": [
+      {
+        "name": "Wikipedia, “Cocos (Keeling) Islands Airport”",
+        "url": "https://en.wikipedia.org/wiki/Cocos_(Keeling)_Islands_Airport"
+      }
+    ]
+  },
+  "city:4035715": {
+    "standard": "Two roads run around this island, and one is about a thousand years old. The newer road follows the beach. A little way inland is the Ara Metua, the ancient road, said to have been ordered by a chief called Toi. Its builders laid big flat slabs of stone for most of the way, and it passes several marae, open spaces that were sacred meeting places. It still goes around three quarters of the island. The name Avarua means two harbours. Catching a bus is easy. There are only two sorts, the ones that go clockwise and the ones that go the other way.",
+    "kid": "There is a road here that is about a thousand years old! People made it with big flat stones. The buses go round and round the island.",
+    "sources": [
+      {
+        "name": "Wikipedia, “Rarotonga”",
+        "url": "https://en.wikipedia.org/wiki/Rarotonga"
+      },
+      {
+        "name": "Wikipedia, “Avarua”",
+        "url": "https://en.wikipedia.org/wiki/Avarua"
+      }
+    ]
+  },
+  "city:4033936": {
+    "standard": "Papeete, or Pape‘ete in Tahitian, means “water from a basket”, but it used to be a different word. The town was once called Vai‘ete, and vai was the Tahitian for water. Then a king called Pōmare came to power, and under an old custom certain words became forbidden. Vai was one of them. People had to say pape instead, and the town’s name changed too. In 1902 the town itself did some moving. The post office was needed elsewhere, so instead of pulling it down, workers lifted the whole building, put it on a little railway and rolled it away.",
+    "kid": "Long ago, a king’s rule changed the word for water. So this town had to change its name too! Once, people moved a whole post office on a tiny train track.",
+    "sources": [
+      {
+        "name": "Wikipedia, “Papeete”",
+        "url": "https://en.wikipedia.org/wiki/Papeete"
+      }
+    ]
+  },
+  "city:4044012": {
+    "standard": "Hagåtña has a park named after a kind of stone pillar, the latte, which has a round stone on top like the cap of a mushroom. The Chamorro people, the first people of these islands, began to make them more than 1,000 years ago. Spanish visitors wrote that houses stood on top. The caps were often great lumps of coral from the reef, and their shape was clever, because a climbing rat could not get past the overhang. After Spain took over in the 1600s, people stopped using them. Today they are a sign of being Chamorro, and one even appears on a coin.",
+    "kid": "Long ago, people here put their houses on tall stone legs! Each leg had a round stone on top. Rats could not climb past it and get in.",
+    "sources": [
+      {
+        "name": "Wikipedia, “Latte stone”",
+        "url": "https://en.wikipedia.org/wiki/Latte_stone"
+      },
+      {
+        "name": "Wikipedia, “Hagåtña, Guam”",
+        "url": "https://en.wikipedia.org/wiki/Hag%C3%A5t%C3%B1a,_Guam"
+      }
+    ]
+  },
+  "city:2139521": {
+    "standard": {
+      "metric": "Nouméa’s lighthouse stood in Paris before it ever saw the sea. In the 1850s ships kept needing help to find one of the few gaps in the reef around these islands. France had planned to send prisoners here, but the new town had few skilled builders. So workers in Paris made a lighthouse out of iron, 56 metres tall, and put it up in the city to test it. Two years later they took it to pieces, sent it down the River Seine by boat, and shipped it to the other side of the world. It first shone in 1865, on a tiny island near the town.",
+      "imperial": "Nouméa’s lighthouse stood in Paris before it ever saw the sea. In the 1850s ships kept needing help to find one of the few gaps in the reef around these islands. France had planned to send prisoners here, but the new town had few skilled builders. So workers in Paris made a lighthouse out of iron, 184 feet tall, and put it up in the city to test it. Two years later they took it to pieces, sent it down the River Seine by boat, and shipped it to the other side of the world. It first shone in 1865, on a tiny island near the town."
+    },
+    "kid": "This city has a lighthouse that was first built in Paris! People took it to bits and sent it here by ship. It shows ships the way through the reef.",
+    "sources": [
+      {
+        "name": "Wikipedia, “Amédée Lighthouse”",
+        "url": "https://en.wikipedia.org/wiki/Am%C3%A9d%C3%A9e_Lighthouse"
+      }
+    ]
+  },
+  "city:4036284": {
+    "standard": {
+      "metric": "Alofi is here because of a gap. A coral reef surrounds the whole island, and the only big opening is beside the town. Even so, large ships cannot come close. They stop near the reef, and flat-bottomed boats carry the cargo ashore. Living so near the sea has its dangers. In January 2004 a fierce storm called Cyclone Heta smashed many of the town’s buildings, including the hospital. Afterwards the islanders moved their government offices about 3 km inland, to a safer place. The wharf was damaged in another cyclone in 2020, and they set about making it longer and stronger.",
+      "imperial": "Alofi is here because of a gap. A coral reef surrounds the whole island, and the only big opening is beside the town. Even so, large ships cannot come close. They stop near the reef, and flat-bottomed boats carry the cargo ashore. Living so near the sea has its dangers. In January 2004 a fierce storm called Cyclone Heta smashed many of the town’s buildings, including the hospital. Afterwards the islanders moved their government offices about 2 miles inland, to a safer place. The wharf was damaged in another cyclone in 2020, and they set about making it longer and stronger."
+    },
+    "kid": "Big ships cannot get close to this town. Little flat boats bring everything to the shore. After a big storm, people moved some buildings away from the sea.",
+    "sources": [
+      {
+        "name": "Wikipedia, “Alofi”",
+        "url": "https://en.wikipedia.org/wiki/Alofi"
+      },
+      {
+        "name": "Wikipedia, “Niue”",
+        "url": "https://en.wikipedia.org/wiki/Niue"
+      }
+    ]
+  },
+  "city:2161314": {
+    "standard": "Kingston began a little over a month after Sydney, in 1788, and at first it was even called Sydney too. Britain sent prisoners here, and later kept the ones it thought were the worst on this lonely island. You can still see stone bridges and walls from those days. The prison closed in 1855, and the next year a very different group sailed in. They were families from tiny Pitcairn Island, far away across the Pacific, which had become too crowded for them, and the empty town was their new home. Many islanders are descended from them, and speak Norf’k, a mixture of old English and Tahitian.",
+    "kid": "Britain once sent prisoners to this island, far from home. You can still see their stone walls and bridges. Later, families came from another island to live in the empty town.",
+    "sources": [
+      {
+        "name": "Wikipedia, “Kingston, Norfolk Island”",
+        "url": "https://en.wikipedia.org/wiki/Kingston,_Norfolk_Island"
+      },
+      {
+        "name": "Wikipedia, “Norfolk Island”",
+        "url": "https://en.wikipedia.org/wiki/Norfolk_Island"
+      },
+      {
+        "name": "Wikipedia, “Norfuk language”",
+        "url": "https://en.wikipedia.org/wiki/Norfuk_language"
+      }
+    ]
+  },
+  "city:7828758": {
+    "standard": "Around 1815, canoes full of people came over the horizon towards an almost empty island. The people were Carolinians from tiny Satawal, far to the south, where a typhoon had destroyed all their food plants. They found their way by sea routes learned by heart from their parents. Their leader, Chief Aghurubw, had asked Spain, which ruled Saipan, to let them stay. But the island was empty for a sad reason. The Chamorro people had lived there for thousands of years until Spain forced them to move to Guam about a century before. Later they were allowed to return, and both peoples call Saipan home today.",
+    "kid": "A big storm broke the farms on a tiny island. So the families sailed here in canoes to find a new home. Other people had lived here before, but Spain had made them leave.",
+    "sources": [
+      {
+        "name": "Wikipedia, “Saipan, Northern Mariana Islands”",
+        "url": "https://en.wikipedia.org/wiki/Saipan,_Northern_Mariana_Islands"
+      },
+      {
+        "name": "Wikipedia, “Carolinian people”",
+        "url": "https://en.wikipedia.org/wiki/Carolinian_people"
+      },
+      {
+        "name": "Wikipedia, “Northern Mariana Islands”",
+        "url": "https://en.wikipedia.org/wiki/Northern_Mariana_Islands"
+      }
+    ]
+  },
+  "city:4030723": {
+    "standard": "Adamstown is the only village in the whole territory, and you cannot fly there. The island has no airport, and big ships cannot get close to its rocky shore. When one arrives, islanders go out through the waves in strong open boats called longboats, and bring people and parcels back to a small landing place. Then comes a climb to the village up a steep road with an honest name, the Hill of Difficulty. A ship is a good reason for a party. Everybody comes to the village square, where the tables are covered with fish, breadfruit, pies and pineapples, and visitors eat with the entire population.",
+    "kid": "This is the only village on the island, and no planes can land here. People ride small boats out to meet the big ships. Then the whole village has a party!",
+    "sources": [
+      {
+        "name": "Wikipedia, “Adamstown, Pitcairn Islands”",
+        "url": "https://en.wikipedia.org/wiki/Adamstown,_Pitcairn_Islands"
+      },
+      {
+        "name": "Wikipedia, “Pitcairn Islands”",
+        "url": "https://en.wikipedia.org/wiki/Pitcairn_Islands"
+      }
+    ]
+  },
+  "city:4034821": {
+    "standard": "Mata-Utu has something that France itself does not: a king’s palace with a king. This is a French territory, but it is made up of three old kingdoms, and each still has its own king, who helps to run things and to settle some arguments by local custom. The palace here is a simple house with two storeys of verandas. It stands beside a huge cathedral, built of blue volcanic stones that were shaped by hand. Between its towers is a blue Maltese cross, with arms that grow wider at the ends. It is the royal sign of the island, so church and king share the same front.",
+    "kid": "This town is in a French territory, but it has a king! His palace is next to a very big church. The church is made of blue stones from a volcano.",
+    "sources": [
+      {
+        "name": "Wikipedia, “Mata Utu”",
+        "url": "https://en.wikipedia.org/wiki/Mata_Utu"
+      },
+      {
+        "name": "Wikipedia, “Cathedral of Our Lady of the Assumption, Mata-Utu”",
+        "url": "https://en.wikipedia.org/wiki/Cathedral_of_Our_Lady_of_the_Assumption,_Mata-Utu"
+      },
+      {
+        "name": "Wikipedia, “Wallis and Futuna”",
+        "url": "https://en.wikipedia.org/wiki/Wallis_and_Futuna"
+      }
+    ]
+  }
+}

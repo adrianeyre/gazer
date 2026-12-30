@@ -1,0 +1,15 @@
+dist
+dist-public
+dist-performance
+coverage
+pnpm-lock.yaml
+# Wide tables here are easier to edit unaligned.
+docs
+# Made by scripts/convert-stars.ts, with one item to a line.
+src/data/catalogs/*.json
+# Made by scripts/gather-facts.ts, with one land to a line.
+src/data/landmarks/facts.json
+# Made by scripts/copy-orbital-data.ts.
+public/orbital-data
+# semantic-release writes it.
+CHANGELOG.md

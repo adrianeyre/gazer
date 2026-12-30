@@ -1,0 +1,54 @@
+# On every push to main, semantic-release reads the Conventional Commits since the last tag. If there
+# is anything new for whoever uses the site, it chooses the next version, updates CHANGELOG.md and the
+# version in package.json, commits and tags them, and publishes a GitHub release. The site is then
+# deployed, whether or not there was a new version.
+name: Release
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+# One at a time. One that has started is never stopped between its tag and its commit.
+concurrency:
+  group: release
+  cancel-in-progress: false
+
+jobs:
+  # Never release what does not pass. The browser tests ran on the pull request.
+  checks:
+    # Nothing is released until the repository is public. `workflow_dispatch` can be run on any branch.
+    if: ${{ !github.event.repository.private && github.ref == 'refs/heads/main' }}
+    uses: ./.github/workflows/checks.yml
+    with:
+      browser: false
+
+  release:
+    needs: checks
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      # To push the commit and the tag, and to publish the release.
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          # All of the history and its tags.
+          fetch-depth: 0
+          # semantic-release brings the token itself.
+          persist-credentials: false
+      - uses: ./.github/actions/setup
+      - run: pnpm exec semantic-release
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+
+  deploy:
+    needs: release
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    uses: ./.github/workflows/deploy.yml

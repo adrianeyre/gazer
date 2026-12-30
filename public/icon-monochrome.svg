@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <mask id="gap">
+    <rect width="512" height="512" fill="#fff" />
+    <path d="M106 262a150 48 0 0 0 300 0" fill="none" stroke="#000" stroke-width="44" transform="rotate(-24 256 262)" />
+  </mask>
+  <g transform="rotate(-24 256 262)">
+    <path d="M106 262a150 48 0 0 0 300 0" fill="none" stroke="#fff" stroke-width="18" stroke-linecap="round" />
+    <path d="M106 262a150 48 0 0 1 48-34M406 262a150 48 0 0 0-48-34" fill="none" stroke="#fff" stroke-width="18" stroke-linecap="round" />
+  </g>
+  <circle cx="256" cy="262" r="92" fill="#fff" mask="url(#gap)" />
+  <path d="M366 116c4 28 11 36 39 40-28 4-35 12-39 40-4-28-11-36-39-40 28-4 35-12 39-40z" fill="#fff" />
+</svg>
