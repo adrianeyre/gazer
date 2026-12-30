@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.1.0](https://github.com/adrianeyre/gazer/compare/v1.0.0...v1.1.0) (2026-12-30)
+
+### Features
+
+* show live planes on the public site, with a notice about their source ([ef02c0c](https://github.com/adrianeyre/gazer/commit/ef02c0c0e22bafa9446aabd1db729128c7d5fa93))
+
 ## 1.0.0 (2026-12-30)
 
 ### Features
