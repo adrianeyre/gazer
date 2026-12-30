@@ -1,0 +1,82 @@
+import type { QuizContinent, QuizCountry } from './quiz.ts'
+
+const make = (
+  name: string,
+  continent: QuizContinent,
+  capitals: readonly string[],
+  [latitude, longitude]: readonly [number, number],
+  neighbours: readonly string[] = [],
+  areaKm2 = 300_000,
+): QuizCountry => ({
+  id: name.toLowerCase().replaceAll(' ', '-'),
+  name,
+  continent,
+  capitals,
+  latitude,
+  longitude,
+  neighbours,
+  areaKm2,
+})
+
+/** Two whole continents' worth, and a few others. The real list has its own tests. */
+export const SOME_COUNTRIES: readonly QuizCountry[] = [
+  make(
+    'Argentina',
+    'south-america',
+    ['Buenos Aires'],
+    [-35, -65],
+    ['Chile', 'Bolivia', 'Paraguay', 'Brazil', 'Uruguay'],
+    2_780_000,
+  ),
+  make(
+    'Bolivia',
+    'south-america',
+    ['Sucre', 'La Paz'],
+    [-17, -64],
+    ['Peru', 'Chile', 'Argentina', 'Paraguay', 'Brazil'],
+    1_098_581,
+  ),
+  make(
+    'Brazil',
+    'south-america',
+    ['Brasília'],
+    [-10, -53],
+    ['Bolivia', 'Peru', 'Uruguay'],
+    8_515_767,
+  ),
+  make('Chile', 'south-america', ['Santiago'], [-33, -71], ['Peru', 'Bolivia', 'Argentina']),
+  make(
+    'Colombia',
+    'south-america',
+    ['Bogotá'],
+    [4, -73],
+    ['Venezuela', 'Brazil', 'Peru', 'Ecuador'],
+  ),
+  make('Ecuador', 'south-america', ['Quito'], [-1, -78], ['Colombia', 'Peru']),
+  make('Guyana', 'south-america', ['Georgetown'], [5, -59], ['Venezuela', 'Brazil', 'Suriname']),
+  make('Paraguay', 'south-america', ['Asunción'], [-23, -58], ['Bolivia', 'Brazil', 'Argentina']),
+  make(
+    'Peru',
+    'south-america',
+    ['Lima'],
+    [-10, -76],
+    ['Ecuador', 'Colombia', 'Brazil', 'Bolivia', 'Chile'],
+  ),
+  make('Suriname', 'south-america', ['Paramaribo'], [4, -56], ['Guyana', 'Brazil']),
+  make('Uruguay', 'south-america', ['Montevideo'], [-33, -56], ['Argentina', 'Brazil']),
+  make('Venezuela', 'south-america', ['Caracas'], [7, -66], ['Colombia', 'Brazil', 'Guyana']),
+  make('Kenya', 'africa', ['Nairobi'], [0, 38], ['Ethiopia', 'Somalia', 'Tanzania', 'Uganda']),
+  make(
+    'South Africa',
+    'africa',
+    ['Pretoria', 'Cape Town', 'Bloemfontein'],
+    [-29, 25],
+    ['Lesotho', 'Namibia'],
+    1_221_037,
+  ),
+  make('Lesotho', 'africa', ['Maseru'], [-29.5, 28.2], ['South Africa'], 30_355),
+  make('Seychelles', 'africa', ['Victoria'], [-4.7, 55.5], [], 455),
+  make('North Korea', 'asia', ['Pyongyang'], [40, 127], ['China', 'Russia', 'South Korea']),
+  make('South Korea', 'asia', ['Seoul'], [36, 128], ['North Korea'], 100_210),
+  make('Australia', 'oceania', ['Canberra'], [-25, 134], [], 7_692_024),
+]

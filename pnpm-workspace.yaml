@@ -1,0 +1,7 @@
+# Exact versions in package.json; Dependabot raises them.
+savePrefix: ''
+
+# Workbox asks for an old glob with known security problems. It is used only in the build. Remove this
+# once `pnpm audit` is clean without it.
+overrides:
+  workbox-build>glob: 14.0.9

@@ -1,0 +1,27 @@
+{
+  "antarctica": {
+    "standard": {
+      "metric": "Antarctica lies under a sheet of ice that is about 2 km thick on average. It holds more than half of the world’s fresh water, and yet so little snow falls inland that much of the land is a desert. The coldest temperature ever recorded on the Earth’s surface was here: −89.2 °C, at Vostok station in July 1983. Antarctica has no people of its own, only visitors, such as scientists. Since 1961, a treaty has kept it for peace and science. In the dark of winter, male emperor penguins stay and keep their eggs warm on their feet. They huddle so tightly that it can reach 24 °C in the middle.",
+      "imperial": "Antarctica lies under a sheet of ice that is over a mile thick on average. It holds more than half of the world’s fresh water, and yet so little snow falls inland that much of the land is a desert. The coldest temperature ever recorded on the Earth’s surface was here: −128.6 °F, at Vostok station in July 1983. Antarctica has no people of its own, only visitors, such as scientists. Since 1961, a treaty has kept it for peace and science. In the dark of winter, male emperor penguins stay and keep their eggs warm on their feet. They huddle so tightly that it can reach 75 °F in the middle."
+    },
+    "kid": "Antarctica is the coldest place on Earth, and nearly all of it is under thick ice. In winter, emperor penguin dads keep their eggs warm on their feet. They huddle so close together that it gets as warm as a summer’s day in the middle!",
+    "sources": [
+      {
+        "name": "British Antarctic Survey: Antarctica",
+        "url": "https://www.bas.ac.uk/about/where-we-work/antarctica/"
+      },
+      {
+        "name": "Australian Antarctic Program: Antarctic weather",
+        "url": "https://www.antarctica.gov.au/about-antarctica/weather-and-climate/weather/"
+      },
+      {
+        "name": "Australian Antarctic Program: Emperor penguin",
+        "url": "https://www.antarctica.gov.au/about-antarctica/animals/penguins/emperor-penguin/"
+      },
+      {
+        "name": "Secretariat of the Antarctic Treaty",
+        "url": "https://www.ats.aq/e/antarctictreaty.html"
+      }
+    ]
+  }
+}

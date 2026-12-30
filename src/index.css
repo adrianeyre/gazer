@@ -1,0 +1,437 @@
+@import 'tailwindcss';
+
+/* For what is larger in Kid mode. */
+@custom-variant kid (&:is([data-kid] *));
+/* For what gives up its spacing when text is so large that a phone has no room for both. */
+@custom-variant cramped (@media (width < 18rem));
+/*
+ * For the window of an Onboard Camera, whose picture may not be small. `roomy` has room to move it, and
+ * `squat` is a phone on its side. `CameraWindow.tsx` has the first of them too.
+ */
+@custom-variant roomy (@media (width >= 40rem) and (height >= 30rem));
+@custom-variant squat (@media (width >= 40rem) and (height < 30rem));
+
+/* Drawn for the screens in Airbus cockpits. Only headings use it, so only its bold is here. */
+@font-face {
+  font-family: 'B612';
+  font-weight: 700;
+  font-display: swap;
+  src: url('@fontsource/b612/files/b612-latin-700-normal.woff2') format('woff2');
+}
+
+/*
+ * The interface uses `surface`, `raised`, `ink`, `muted`, `accent`, `on-accent` and `problem`, which
+ * change with the theme and the mode. What is drawn on the sky uses `white`, `night` and
+ * `constellation`, because the sky is dark whatever the mode is. Only the red theme changes those.
+ * Use no other colours. `theme.test.ts` checks that text in each stands out enough.
+ */
+@theme {
+  --font-display: 'B612', ui-sans-serif, system-ui, sans-serif;
+  --color-*: initial;
+  --color-white: #ffffff;
+  --color-night: #0b1026;
+  /* What dims the page behind a dialog, and space itself. */
+  --color-black: #000000;
+  --color-constellation: #dff2fe;
+  --color-surface: #0b1026;
+  --color-raised: #131a38;
+  --color-ink: #ffffff;
+  --color-muted: #c3c9da;
+  --color-accent: #74d4ff;
+  --color-on-accent: #06142a;
+  --color-problem: #fee685;
+  /* Everything that floats over the sky has this one shadow. */
+  --shadow-window:
+    0 0 0 1px rgb(0 0 0 / 0.12), 0 2px 6px rgb(0 0 0 / 0.2), 0 16px 48px rgb(0 0 0 / 0.36);
+}
+
+/*
+ * Any element can have a theme and a mode, not only the page, so that the settings can show each one
+ * in its own colours. Midnight is what the page has before anything is chosen.
+ */
+[data-theme='midnight'] {
+  --color-surface: #0b1026;
+  --color-raised: #131a38;
+  --color-ink: #ffffff;
+  --color-muted: #c3c9da;
+  --color-accent: #74d4ff;
+  --color-on-accent: #06142a;
+  --color-problem: #fee685;
+}
+[data-theme='midnight'][data-mode='light'] {
+  --color-surface: #f7f9ff;
+  --color-raised: #e9eefb;
+  --color-ink: #0b1026;
+  --color-muted: #465069;
+  --color-accent: #0a5fa8;
+  --color-on-accent: #ffffff;
+  --color-problem: #a12a12;
+}
+[data-theme='aurora'] {
+  --color-surface: #061a17;
+  --color-raised: #0c2622;
+  --color-ink: #f1fffa;
+  --color-muted: #b8d3ca;
+  --color-accent: #5eeab5;
+  --color-on-accent: #03201a;
+  --color-problem: #fee685;
+}
+[data-theme='aurora'][data-mode='light'] {
+  --color-surface: #f4fbf8;
+  --color-raised: #e2f3ec;
+  --color-ink: #06231d;
+  --color-muted: #3e5a52;
+  --color-accent: #0b6b50;
+  --color-on-accent: #ffffff;
+  --color-problem: #a12a12;
+}
+[data-theme='nebula'] {
+  --color-surface: #160d2b;
+  --color-raised: #20143d;
+  --color-ink: #faf7ff;
+  --color-muted: #cdc2e4;
+  --color-accent: #c4a5ff;
+  --color-on-accent: #1d0b3f;
+  --color-problem: #fee685;
+}
+[data-theme='nebula'][data-mode='light'] {
+  --color-surface: #faf8ff;
+  --color-raised: #eee8fb;
+  --color-ink: #1d1036;
+  --color-muted: #574a72;
+  --color-accent: #6a3fc0;
+  --color-on-accent: #ffffff;
+  --color-problem: #a12a12;
+}
+[data-theme='solstice'] {
+  --color-surface: #1b1408;
+  --color-raised: #281e0d;
+  --color-ink: #fffaf0;
+  --color-muted: #dccfb4;
+  --color-accent: #ffc857;
+  --color-on-accent: #2a1c00;
+  --color-problem: #ffb4a2;
+}
+[data-theme='solstice'][data-mode='light'] {
+  --color-surface: #fffbf2;
+  --color-raised: #f8eeda;
+  --color-ink: #2a1d05;
+  --color-muted: #5f5233;
+  --color-accent: #8a5200;
+  --color-on-accent: #ffffff;
+  --color-problem: #a12a12;
+}
+[data-theme='mars'] {
+  --color-surface: #1f0f0c;
+  --color-raised: #2d1712;
+  --color-ink: #fff7f4;
+  --color-muted: #e2c6bd;
+  --color-accent: #ff9e80;
+  --color-on-accent: #330f04;
+  --color-problem: #fee685;
+}
+[data-theme='mars'][data-mode='light'] {
+  --color-surface: #fff8f5;
+  --color-raised: #fbe8e1;
+  --color-ink: #2e100a;
+  --color-muted: #6b4a41;
+  --color-accent: #a83a1a;
+  --color-on-accent: #ffffff;
+  --color-problem: #a12a12;
+}
+[data-theme='eclipse'] {
+  --color-surface: #000000;
+  --color-raised: #0d0d0d;
+  --color-ink: #ffffff;
+  --color-muted: #e6e6e6;
+  --color-accent: #ffe600;
+  --color-on-accent: #000000;
+  --color-problem: #ffb3b3;
+}
+[data-theme='eclipse'][data-mode='light'] {
+  --color-surface: #ffffff;
+  --color-raised: #f0f0f0;
+  --color-ink: #000000;
+  --color-muted: #262626;
+  --color-accent: #0000c8;
+  --color-on-accent: #ffffff;
+  --color-problem: #a00000;
+}
+
+/* Almost only red light, which spoils night vision least. Pure red could not be both dim and clear. */
+:root[data-theme='red'] {
+  --color-white: #ff5a48;
+  --color-night: #0d0000;
+  --color-constellation: #ff5a48;
+  --color-surface: #0d0000;
+  --color-raised: #180000;
+  --color-ink: #ff5a48;
+  --color-muted: #e04c3c;
+  --color-accent: #ff5a48;
+  --color-on-accent: #0d0000;
+  --color-problem: #ff7a5c;
+}
+
+/* Keeps only the red in the 3D sky under it, and dims that. */
+.red-tint {
+  display: none;
+}
+:root[data-theme='red'] .red-tint {
+  display: block;
+  background: #b00000;
+  mix-blend-mode: multiply;
+}
+
+/* The same for a picture on a page, with nothing drawn over it. */
+.red-picture {
+  isolation: isolate;
+}
+:root[data-theme='red'] .red-picture {
+  background: #b00000;
+}
+:root[data-theme='red'] .red-picture img {
+  mix-blend-mode: multiply;
+}
+
+/* A browser draws these itself, with grey and blue in them. */
+:root[data-theme='red'] {
+  scrollbar-color: var(--color-muted) var(--color-surface);
+  -webkit-tap-highlight-color: transparent;
+
+  ::selection {
+    background: var(--color-ink);
+    color: var(--color-surface);
+  }
+
+  /* Browsers insist on their own blue for the part of a date that is being typed, so cover it. */
+  .date-field {
+    position: relative;
+    isolation: isolate;
+    /* Multiplying needs something solid behind it. */
+    background: var(--color-surface);
+  }
+  /* The blue is not bright enough to read black text on once it is red. */
+  .date-field input {
+    filter: brightness(1.65);
+    outline-color: #ff0000;
+  }
+  .date-field::after {
+    position: absolute;
+    inset: 0;
+    background: #ff0000;
+    mix-blend-mode: multiply;
+    pointer-events: none;
+    content: '';
+  }
+
+  input[type='range'] {
+    appearance: none;
+    background: linear-gradient(var(--color-muted), var(--color-muted)) center / 100% 4px no-repeat;
+  }
+  input[type='range']::-webkit-slider-thumb {
+    appearance: none;
+    width: 1.5rem;
+    height: 1.5rem;
+    border-radius: 50%;
+    background: var(--color-ink);
+  }
+  input[type='range']::-moz-range-thumb {
+    width: 1.5rem;
+    height: 1.5rem;
+    border: none;
+    border-radius: 50%;
+    background: var(--color-ink);
+  }
+}
+
+/* The browser's own calendar cannot be made red. The date can still be typed. */
+:root[data-theme='red'] ::-webkit-calendar-picker-indicator {
+  display: none;
+}
+
+:root {
+  color-scheme: dark;
+  scrollbar-color: color-mix(in srgb, var(--color-ink) 35%, transparent) transparent;
+}
+:root[data-mode='light'] {
+  color-scheme: light;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-display);
+  text-wrap: balance;
+}
+
+/* The sky fills the screen, so the page itself never scrolls or bounces. */
+html,
+body,
+#root {
+  height: 100%;
+  overflow: hidden;
+  overscroll-behavior: none;
+}
+#root {
+  position: relative;
+}
+
+body {
+  background: var(--color-surface);
+  color: var(--color-ink);
+}
+
+/* With reduced motion, a view fades in, where it would otherwise fly or turn. */
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .fade-if-still {
+    animation: fade-in 0.4s ease-out;
+  }
+}
+:root[data-still] .fade-if-still {
+  animation: fade-in 0.4s ease-out;
+}
+
+/* From one view to the next, the last picture of the old one fades into the new one. */
+::view-transition {
+  pointer-events: none;
+}
+::view-transition-group(root) {
+  animation-duration: 0.45s;
+}
+
+/* The fade would draw a still picture over an Onboard Camera, so its window stays out of it. */
+.camera-window {
+  view-transition-name: camera;
+}
+::view-transition-group(camera),
+::view-transition-new(camera) {
+  animation: none;
+}
+::view-transition-old(camera) {
+  display: none;
+}
+
+/* A dialog rises into place, and the page behind it dims. */
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(1.5rem);
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  :root:not([data-still]) dialog[open] {
+    animation: rise 0.22s cubic-bezier(0.2, 0.8, 0.2, 1);
+  }
+  :root:not([data-still]) dialog[open]::backdrop {
+    animation: fade-in 0.2s ease-out;
+  }
+}
+
+/* The demonstration in the tour. What is here outside the animations is how it ends. */
+.tap-demo-orion {
+  transform: translate(120px, 90px) scale(1.5);
+}
+.tap-demo-card {
+  transform: translate(222px, 66px);
+}
+.tap-demo-ring,
+.tap-demo-pointer {
+  opacity: 0;
+}
+@keyframes tap-demo-orion {
+  0%,
+  30% {
+    transform: translate(150px, 84px) scale(0.55);
+  }
+  52% {
+    transform: translate(120px, 90px) scale(1.5);
+  }
+}
+@keyframes tap-demo-card {
+  0%,
+  46% {
+    opacity: 0;
+    transform: translate(276px, 20px);
+  }
+  54%,
+  68% {
+    opacity: 1;
+    transform: translate(276px, 12px);
+  }
+  88% {
+    transform: translate(222px, 66px);
+  }
+}
+@keyframes tap-demo-ring {
+  0%,
+  24% {
+    opacity: 0;
+    transform: translate(150px, 84px) scale(0.4);
+  }
+  27% {
+    opacity: 1;
+  }
+  38%,
+  100% {
+    opacity: 0;
+    transform: translate(150px, 84px) scale(1.6);
+  }
+}
+@keyframes tap-demo-pointer {
+  0% {
+    opacity: 1;
+    transform: translate(300px, 150px);
+  }
+  22%,
+  44% {
+    transform: translate(150px, 84px);
+  }
+  62%,
+  68% {
+    transform: translate(340px, 26px);
+  }
+  88%,
+  94% {
+    opacity: 1;
+    transform: translate(286px, 80px);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(286px, 80px);
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  :root:not([data-still]) .tap-demo-orion {
+    animation: tap-demo-orion 4.8s cubic-bezier(0.4, 0, 0.2, 1) backwards;
+  }
+  :root:not([data-still]) .tap-demo-card {
+    animation: tap-demo-card 4.8s cubic-bezier(0.4, 0, 0.2, 1) backwards;
+  }
+  :root:not([data-still]) .tap-demo-ring {
+    animation: tap-demo-ring 4.8s cubic-bezier(0.4, 0, 0.2, 1) backwards;
+  }
+  :root:not([data-still]) .tap-demo-pointer {
+    animation: tap-demo-pointer 4.8s cubic-bezier(0.4, 0, 0.2, 1) backwards;
+  }
+}
+
+/* A new Badge. */
+@keyframes celebrate {
+  0% {
+    opacity: 0;
+    transform: scale(0.6);
+  }
+  60% {
+    transform: scale(1.06);
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  :root:not([data-still]) .celebrate {
+    animation: celebrate 0.6s ease-out;
+  }
+}

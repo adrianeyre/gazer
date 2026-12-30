@@ -1,0 +1,80 @@
+# Every check, each on a machine of its own, so that all of them take as long as the slowest. "CI" runs
+# it on a pull request, and "Release" runs it again on main, without the browser.
+name: Checks
+
+on:
+  workflow_call:
+    inputs:
+      browser:
+        description: Whether to run the browser tests too, which take the longest.
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+
+jobs:
+  static:
+    name: ${{ matrix.check }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    strategy:
+      # One fault should not hide the others.
+      fail-fast: false
+      matrix:
+        check: ['lint', 'format:check', 'typecheck']
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: ./.github/actions/setup
+      - run: pnpm run ${{ matrix.check }}
+
+  test:
+    name: test ${{ matrix.part }} of 2
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [1, 2]
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: ./.github/actions/setup
+      - run: pnpm test --shard=${{ matrix.part }}/2
+
+  size:
+    name: bundle-size
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: ./.github/actions/setup
+      - run: pnpm build
+      - run: pnpm bundle-size
+
+  browser:
+    name: test:browser ${{ matrix.part }} of 4
+    if: ${{ inputs.browser }}
+    runs-on: ubuntu-latest
+    # The slowest part takes over 4 minutes, and some machines are slower than others.
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [1, 2, 3, 4]
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: ./.github/actions/setup
+      # Each builds the site for itself. That takes seconds, and waiting for one build would take longer.
+      - run: pnpm build
+      # What the public site gets. Its smoke test runs with the others.
+      - run: pnpm build:public
+      - run: pnpm exec playwright install --with-deps --only-shell chromium
+      - run: pnpm test:browser --shard=${{ matrix.part }}/4

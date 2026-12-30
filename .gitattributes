@@ -1,0 +1,14 @@
+# The same line endings on Windows, or Prettier would refuse every file.
+* text=auto eol=lf
+# Recorded files, kept as they were received (CSV from CelesTrak ends its lines with CRLF).
+src/data/satellites/*.csv -text
+# Made by scripts/convert-cities.ts.
+src/data/cities/cities.txt text eol=lf linguist-generated
+# Made by scripts/convert-stars.ts.
+src/data/catalogs/*.json text eol=lf linguist-generated
+src/data/catalogs/stars.bin binary linguist-generated
+# Made by scripts/convert-coastlines.ts.
+src/data/earth/coastlines.bin binary linguist-generated
+src/data/earth/*.webp binary
+# Made by scripts/convert-borders.ts.
+src/data/landmarks/shapes.bin binary linguist-generated

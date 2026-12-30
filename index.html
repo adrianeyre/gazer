@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en-GB">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Gazer: live 3D sky map of satellites, planets and stars</title>
+    <meta
+      name="description"
+      content="See what is above you right now. Gazer is a free, live 3D sky map of the ISS, satellites, planets, stars and constellations. No account needed, and it works offline."
+    />
+    <link rel="canonical" href="https://gazer.adrianeyre.co.uk/" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+    <meta name="application-name" content="Gazer" />
+    <meta name="author" content="Adrian Eyre" />
+
+    <!-- What shows when someone posts a link to the site. These need whole addresses. -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Gazer" />
+    <meta property="og:locale" content="en_GB" />
+    <meta property="og:url" content="https://gazer.adrianeyre.co.uk/" />
+    <meta property="og:title" content="Gazer: see everything overhead" />
+    <meta
+      property="og:description"
+      content="A free, live 3D map of the sky above you. Spot the ISS, zoom in to planets, and find satellites, stars and constellations."
+    />
+    <meta property="og:image" content="https://gazer.adrianeyre.co.uk/social-card.png" />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="Gazer, see everything overhead: Saturn and its rings, close up in front of the stars."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Gazer: see everything overhead" />
+    <meta
+      name="twitter:description"
+      content="A free, live 3D map of the sky above you. Spot the ISS, zoom in to planets, and find satellites, stars and constellations."
+    />
+    <meta name="twitter:image" content="https://gazer.adrianeyre.co.uk/social-card.png" />
+    <meta
+      name="twitter:image:alt"
+      content="Gazer, see everything overhead: Saturn and its rings, close up in front of the stars."
+    />
+
+    <meta name="color-scheme" content="dark light" />
+    <!-- So that no other site learns which page someone came from. -->
+    <meta name="referrer" content="no-referrer" />
+    <meta name="theme-color" content="#0b1026" />
+    <!-- Before anything is drawn, so that nothing starts with a flash of other colours. -->
+    <script>
+      try {
+        const { mode, theme, isRed } = JSON.parse(localStorage.getItem('gazer:appearance')) ?? {}
+        const isLight =
+          mode === 'light' ||
+          (mode !== 'dark' && matchMedia('(prefers-color-scheme: light)').matches)
+        const { dataset } = document.documentElement
+        dataset.theme = isRed === true ? 'red' : (theme ?? 'midnight')
+        dataset.mode = isLight && isRed !== true ? 'light' : 'dark'
+      } catch {}
+    </script>
+
+    <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" sizes="any" />
+    <link rel="icon" type="image/png" href="/favicon-96.png" sizes="96x96" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Gazer" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+
+    <!-- The same for search engines, in the way that they read best (schema.org). -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": "https://gazer.adrianeyre.co.uk/#site",
+            "url": "https://gazer.adrianeyre.co.uk/",
+            "name": "Gazer",
+            "inLanguage": "en-GB",
+            "description": "See everything overhead."
+          },
+          {
+            "@type": "WebApplication",
+            "@id": "https://gazer.adrianeyre.co.uk/#app",
+            "url": "https://gazer.adrianeyre.co.uk/",
+            "name": "Gazer",
+            "description": "A free, live 3D sky map of satellites, planets, stars and constellations, with facts about each.",
+            "applicationCategory": "EducationalApplication",
+            "operatingSystem": "Any",
+            "browserRequirements": "Needs JavaScript and WebGL 2",
+            "inLanguage": "en-GB",
+            "isAccessibleForFree": true,
+            "image": "https://gazer.adrianeyre.co.uk/social-card.png",
+            "offers": { "@type": "Offer", "price": "0", "priceCurrency": "GBP" },
+            "author": { "@type": "Person", "name": "Adrian Eyre" },
+            "license": "https://opensource.org/license/mit",
+            "sameAs": "https://github.com/adrianeyre/gazer",
+            "featureList": [
+              "The sky above any place, at any time from 1900 to 2100",
+              "The International Space Station and thousands of other satellites, live",
+              "When to go outside and see satellites pass over",
+              "Close-up 3D views of the Sun, the Moon, the planets and satellites",
+              "The 88 constellations and about 8,900 stars",
+              "Point a phone at the sky to see what is there"
+            ]
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root">
+      <!-- What shows until the site has loaded, which then takes its place. -->
+      <main class="h-full overflow-y-auto bg-surface px-6 py-10 text-ink">
+        <div class="mx-auto flex max-w-xl flex-col items-center gap-5 text-center">
+          <img src="/favicon.svg" alt="" width="96" height="96" />
+          <h1 class="text-4xl font-bold">Gazer</h1>
+          <p class="text-xl text-muted">See everything overhead.</p>
+          <p>
+            Gazer is a free, live 3D map of the sky above you. See where the International Space
+            Station is now, find planets, stars, constellations and thousands of satellites, and
+            learn about each one.
+          </p>
+          <ul class="flex list-disc flex-col gap-1 pl-5 text-left text-muted">
+            <li>The sky above any place, at any time from 1900 to 2100</li>
+            <li>When to go outside and watch satellites pass over</li>
+            <li>The Sun, the Moon, planets and satellites, close up in 3D</li>
+            <li>Point your phone at the sky to see what is there</li>
+            <li>No account, and no adverts or cookies of its own</li>
+          </ul>
+          <noscript>
+            <p>Gazer needs JavaScript to draw the sky. Please switch it on, and reload the page.</p>
+          </noscript>
+        </div>
+      </main>
+    </div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

@@ -1,0 +1,4345 @@
+{
+  "AF": {
+    "population": {
+      "count": 41454761,
+      "year": 2023
+    },
+    "areaKm2": 652230,
+    "capitals": [
+      {
+        "name": "Kabul",
+        "geonameId": 1138958
+      }
+    ],
+    "languages": [
+      "Arabic",
+      "Balochi",
+      "Dari",
+      "Nuristani",
+      "Pamir",
+      "Pashayi",
+      "Pashto",
+      "Turkmen",
+      "Uzbek"
+    ],
+    "currencies": ["Afghan afghani"],
+    "highest": {
+      "name": "Noshaq",
+      "heightM": 7492
+    }
+  },
+  "AL": {
+    "population": {
+      "count": 2811655,
+      "year": 2023
+    },
+    "areaKm2": 28748,
+    "capitals": [
+      {
+        "name": "Tirana",
+        "geonameId": 3183875
+      }
+    ],
+    "languages": ["Albanian"],
+    "currencies": ["Albanian lek"],
+    "highest": {
+      "name": "Korab",
+      "heightM": 2764
+    }
+  },
+  "DZ": {
+    "population": {
+      "count": 46164219,
+      "year": 2023
+    },
+    "areaKm2": 2381741,
+    "capitals": [
+      {
+        "name": "Algiers",
+        "geonameId": 2507480
+      }
+    ],
+    "languages": ["Arabic", "Tamazight"],
+    "currencies": ["Algerian dinar"],
+    "highest": {
+      "name": "Mount Tahat",
+      "heightM": 3003
+    }
+  },
+  "AD": {
+    "population": {
+      "count": 89752,
+      "year": 2026
+    },
+    "areaKm2": 468,
+    "capitals": [
+      {
+        "name": "Andorra la Vella",
+        "geonameId": 3041563
+      }
+    ],
+    "languages": ["Catalan"],
+    "currencies": ["euro"],
+    "highest": {
+      "name": "Coma Pedrosa",
+      "heightM": 2942
+    }
+  },
+  "AO": {
+    "population": {
+      "count": 36749906,
+      "year": 2023
+    },
+    "areaKm2": 1246700,
+    "capitals": [
+      {
+        "name": "Luanda",
+        "geonameId": 2240449
+      }
+    ],
+    "languages": ["Portuguese"],
+    "currencies": ["Angolan kwanza"],
+    "highest": {
+      "name": "Mount Moco",
+      "heightM": 2619
+    }
+  },
+  "AG": {
+    "population": {
+      "count": 101489,
+      "year": 2023
+    },
+    "areaKm2": 440.29,
+    "capitals": [
+      {
+        "name": "St. John's",
+        "geonameId": 3576022
+      }
+    ],
+    "languages": ["English", "Spanish"],
+    "currencies": ["East Caribbean dollar"],
+    "highest": {
+      "name": "Mount Obama",
+      "heightM": 402
+    }
+  },
+  "AR": {
+    "population": {
+      "count": 47327407,
+      "year": 2022
+    },
+    "areaKm2": 2780085,
+    "capitals": [
+      {
+        "name": "Buenos Aires",
+        "geonameId": 3435910
+      }
+    ],
+    "languages": ["Spanish"],
+    "currencies": ["Argentine peso"],
+    "highest": {
+      "name": "Aconcagua",
+      "heightM": 6962
+    }
+  },
+  "AM": {
+    "areaKm2": 29743.42,
+    "capitals": [
+      {
+        "name": "Yerevan",
+        "geonameId": 616051
+      }
+    ],
+    "languages": ["Armenian"],
+    "currencies": ["Armenian dram"],
+    "highest": {
+      "name": "Mount Aragats",
+      "heightM": 4090
+    }
+  },
+  "AU": {
+    "population": {
+      "count": 27614411,
+      "year": 2025
+    },
+    "areaKm2": 7688287,
+    "capitals": [
+      {
+        "name": "Canberra",
+        "geonameId": 2172517
+      }
+    ],
+    "languages": ["English"],
+    "currencies": ["Australian dollar"],
+    "highest": {
+      "name": "Mawson Peak",
+      "heightM": 2745
+    }
+  },
+  "AT": {
+    "population": {
+      "count": 8979894,
+      "year": 2022
+    },
+    "areaKm2": 83878.99,
+    "capitals": [
+      {
+        "name": "Vienna",
+        "geonameId": 2761369
+      }
+    ],
+    "languages": ["Austrian Sign Language", "German"],
+    "currencies": ["euro"],
+    "highest": {
+      "name": "Grossglockner",
+      "heightM": 3798
+    }
+  },
+  "AZ": {
+    "population": {
+      "count": 10180770,
+      "year": 2023
+    },
+    "areaKm2": 86600,
+    "capitals": [
+      {
+        "name": "Baku",
+        "geonameId": 587081
+      }
+    ],
+    "languages": ["Azerbaijani", "Azerbaijani Sign Language"],
+    "currencies": ["Azerbaijani manat"]
+  },
+  "BS": {
+    "population": {
+      "count": 399440,
+      "year": 2023
+    },
+    "areaKm2": 13878,
+    "capitals": [
+      {
+        "name": "Nassau",
+        "geonameId": 3571824
+      }
+    ],
+    "languages": ["English"],
+    "currencies": ["Bahamian dollar"],
+    "highest": {
+      "name": "Mount Alvernia",
+      "heightM": 63
+    }
+  },
+  "BH": {
+    "population": {
+      "count": 1569666,
+      "year": 2023
+    },
+    "areaKm2": 786.5,
+    "capitals": [
+      {
+        "name": "Manama",
+        "geonameId": 290340
+      }
+    ],
+    "languages": ["Arabic"],
+    "currencies": ["Bahraini dinar"],
+    "highest": {
+      "name": "Mountain of Smoke",
+      "heightM": 134
+    }
+  },
+  "BD": {
+    "population": {
+      "count": 171466990,
+      "year": 2023
+    },
+    "areaKm2": 147570,
+    "capitals": [
+      {
+        "name": "Dhaka",
+        "geonameId": 1185241
+      }
+    ],
+    "languages": ["Bengali"],
+    "currencies": ["Bangladeshi taka"],
+    "highest": {
+      "name": "Mowdok tiang",
+      "heightM": 1054
+    }
+  },
+  "BB": {
+    "population": {
+      "count": 303431,
+      "year": 2023
+    },
+    "areaKm2": 439,
+    "capitals": [
+      {
+        "name": "Bridgetown",
+        "geonameId": 3374036
+      }
+    ],
+    "languages": ["Bajan Creole", "English"],
+    "currencies": ["Barbadian dollar"],
+    "highest": {
+      "name": "Mount Hillaby",
+      "heightM": 340
+    }
+  },
+  "BY": {
+    "population": {
+      "count": 9056080,
+      "year": 2026
+    },
+    "areaKm2": 207596.8,
+    "capitals": [
+      {
+        "name": "Minsk",
+        "geonameId": 625144
+      }
+    ],
+    "languages": ["Belarusian", "Russian"],
+    "currencies": ["Belarusian rouble"],
+    "highest": {
+      "name": "Dziaržynkaja hara",
+      "heightM": 345
+    }
+  },
+  "BE": {
+    "population": {
+      "count": 11825551,
+      "year": 2025
+    },
+    "areaKm2": 30688,
+    "capitals": [
+      {
+        "name": "Brussels",
+        "geonameId": 2800866
+      }
+    ],
+    "languages": ["Dutch", "French", "German"],
+    "currencies": ["euro"],
+    "highest": {
+      "name": "Signal de Botrange",
+      "heightM": 694
+    }
+  },
+  "BZ": {
+    "population": {
+      "count": 411106,
+      "year": 2023
+    },
+    "areaKm2": 22966,
+    "capitals": [
+      {
+        "name": "Belmopan",
+        "geonameId": 3582672
+      }
+    ],
+    "languages": ["English"],
+    "currencies": ["Belize dollar"],
+    "highest": {
+      "name": "Doyle's Delight",
+      "heightM": 1124
+    }
+  },
+  "BJ": {
+    "population": {
+      "count": 14111034,
+      "year": 2023
+    },
+    "areaKm2": 114763,
+    "capitals": [
+      {
+        "name": "Porto-Novo",
+        "geonameId": 2392087
+      }
+    ],
+    "languages": ["French"],
+    "currencies": ["West African CFA franc"],
+    "highest": {
+      "name": "Mont Sokbaro",
+      "heightM": 658
+    }
+  },
+  "BT": {
+    "population": {
+      "count": 787424,
+      "year": 2023
+    },
+    "areaKm2": 38394,
+    "capitals": [
+      {
+        "name": "Thimphu",
+        "geonameId": 1252416
+      }
+    ],
+    "languages": ["Dzongkha"],
+    "currencies": ["Bhutanese ngultrum"],
+    "highest": {
+      "name": "Gangkhar Puensum",
+      "heightM": 7570
+    }
+  },
+  "BO": {
+    "population": {
+      "count": 12244159,
+      "year": 2023
+    },
+    "areaKm2": 1098581,
+    "capitals": [
+      {
+        "name": "La Paz",
+        "geonameId": 3911925
+      },
+      {
+        "name": "Sucre",
+        "geonameId": 3903987
+      }
+    ],
+    "languages": ["Aymara", "Guarani", "Quechua", "Spanish"],
+    "currencies": ["Bolivian boliviano"],
+    "highest": {
+      "name": "Nevado Sajama",
+      "heightM": 6542
+    }
+  },
+  "BA": {
+    "population": {
+      "count": 3816459,
+      "year": 2022
+    },
+    "capitals": [
+      {
+        "name": "Sarajevo",
+        "geonameId": 3191281
+      }
+    ],
+    "languages": ["Bosnian", "Croatian", "Serbian"],
+    "currencies": ["Bosnia-Herzegovina convertible mark"],
+    "highest": {
+      "name": "Maglić",
+      "heightM": 2386
+    }
+  },
+  "BW": {
+    "population": {
+      "count": 2480244,
+      "year": 2023
+    },
+    "areaKm2": 581737,
+    "capitals": [
+      {
+        "name": "Gaborone",
+        "geonameId": 933773
+      }
+    ],
+    "languages": ["English"],
+    "currencies": ["Botswana pula"],
+    "highest": {
+      "name": "Otse Hill",
+      "heightM": 1491
+    }
+  },
+  "BR": {
+    "population": {
+      "count": 214211951,
+      "year": 2026
+    },
+    "areaKm2": 8509361,
+    "capitals": [
+      {
+        "name": "Brasília",
+        "geonameId": 3469058
+      }
+    ],
+    "languages": ["Portuguese"],
+    "currencies": ["Brazilian real"],
+    "highest": {
+      "name": "Pico da Neblina",
+      "heightM": 2994
+    }
+  },
+  "BN": {
+    "population": {
+      "count": 458949,
+      "year": 2023
+    },
+    "areaKm2": 5765.314,
+    "capitals": [
+      {
+        "name": "Bandar Seri Begawan",
+        "geonameId": 1820906
+      }
+    ],
+    "languages": ["English", "Malay"],
+    "currencies": ["Brunei dollar"],
+    "highest": {
+      "name": "Bukit Pagon",
+      "heightM": 1850
+    }
+  },
+  "BG": {
+    "population": {
+      "count": 6423207,
+      "year": 2025
+    },
+    "areaKm2": 110993.6,
+    "capitals": [
+      {
+        "name": "Sofia",
+        "geonameId": 727011
+      }
+    ],
+    "languages": ["Bulgarian"],
+    "currencies": ["euro"],
+    "highest": {
+      "name": "Musala",
+      "heightM": 2925
+    }
+  },
+  "BF": {
+    "population": {
+      "count": 23025776,
+      "year": 2023
+    },
+    "areaKm2": 274200,
+    "capitals": [
+      {
+        "name": "Ouagadougou",
+        "geonameId": 2357048
+      }
+    ],
+    "languages": ["Bissa", "Dioula", "Mooré"],
+    "currencies": ["West African CFA franc"],
+    "highest": {
+      "name": "Mount Tenakourou",
+      "heightM": 749
+    }
+  },
+  "BI": {
+    "population": {
+      "count": 13689450,
+      "year": 2023
+    },
+    "areaKm2": 27834,
+    "capitals": [
+      {
+        "name": "Gitega",
+        "geonameId": 426272
+      }
+    ],
+    "languages": ["English", "French", "Kirundi"],
+    "currencies": ["Burundian franc"],
+    "highest": {
+      "name": "Mount Heha",
+      "heightM": 2684
+    }
+  },
+  "CV": {
+    "population": {
+      "count": 555988,
+      "year": 2020
+    },
+    "areaKm2": 4033,
+    "capitals": [
+      {
+        "name": "Praia",
+        "geonameId": 3374333
+      }
+    ],
+    "languages": ["Cape Verdean Creole", "Portuguese"],
+    "currencies": ["Cape Verdean escudo"],
+    "highest": {
+      "name": "Pico do Fogo",
+      "heightM": 2829
+    }
+  },
+  "KH": {
+    "population": {
+      "count": 17423880,
+      "year": 2023
+    },
+    "areaKm2": 181035,
+    "capitals": [
+      {
+        "name": "Phnom Penh",
+        "geonameId": 1821306
+      }
+    ],
+    "languages": ["Khmer"],
+    "currencies": ["Cambodian riel"],
+    "highest": {
+      "name": "Phnom Aural",
+      "heightM": 1813
+    }
+  },
+  "CM": {
+    "population": {
+      "count": 28372687,
+      "year": 2023
+    },
+    "areaKm2": 475442,
+    "capitals": [
+      {
+        "name": "Yaoundé",
+        "geonameId": 2220957
+      }
+    ],
+    "languages": ["English", "French"],
+    "currencies": ["Central African CFA franc"]
+  },
+  "CA": {
+    "population": {
+      "count": 36991981,
+      "year": 2021
+    },
+    "areaKm2": 9984670,
+    "capitals": [
+      {
+        "name": "Ottawa",
+        "geonameId": 6094817
+      }
+    ],
+    "languages": ["English", "French"],
+    "currencies": ["Canadian dollar"],
+    "highest": {
+      "name": "Mount Logan",
+      "heightM": 5959
+    }
+  },
+  "CF": {
+    "population": {
+      "count": 5152421,
+      "year": 2023
+    },
+    "areaKm2": 622984,
+    "capitals": [
+      {
+        "name": "Bangui",
+        "geonameId": 2389853
+      }
+    ],
+    "languages": ["French", "Sango"],
+    "currencies": ["Central African CFA franc"],
+    "highest": {
+      "name": "Mont Ngaoui",
+      "heightM": 1410
+    }
+  },
+  "TD": {
+    "population": {
+      "count": 19319064,
+      "year": 2023
+    },
+    "areaKm2": 1284000,
+    "capitals": [
+      {
+        "name": "N'Djamena",
+        "geonameId": 2427123
+      }
+    ],
+    "languages": ["Arabic", "French"],
+    "currencies": ["Central African CFA franc"],
+    "highest": {
+      "name": "Emi Koussi",
+      "heightM": 3445
+    }
+  },
+  "CL": {
+    "population": {
+      "count": 19458000,
+      "year": 2021
+    },
+    "areaKm2": 756102,
+    "capitals": [
+      {
+        "name": "Santiago",
+        "geonameId": 3871336
+      }
+    ],
+    "languages": ["Spanish"],
+    "currencies": ["Chilean peso"],
+    "highest": {
+      "name": "Ojos del Salado",
+      "heightM": 6893
+    }
+  },
+  "CN": {
+    "population": {
+      "count": 1404890000,
+      "year": 2025
+    },
+    "areaKm2": 9562910,
+    "capitals": [
+      {
+        "name": "Beijing",
+        "geonameId": 1816670
+      }
+    ],
+    "languages": ["Mandarin Chinese"],
+    "currencies": ["Chinese yuan"]
+  },
+  "CO": {
+    "population": {
+      "count": 52321152,
+      "year": 2023
+    },
+    "areaKm2": 1141748,
+    "capitals": [
+      {
+        "name": "Bogotá",
+        "geonameId": 3688689
+      }
+    ],
+    "languages": ["Spanish"],
+    "currencies": ["Colombian peso"]
+  },
+  "KM": {
+    "population": {
+      "count": 902348,
+      "year": 2022
+    },
+    "areaKm2": 2034,
+    "capitals": [
+      {
+        "name": "Moroni",
+        "geonameId": 921772
+      }
+    ],
+    "languages": ["Arabic", "Comorian", "French"],
+    "currencies": ["Comorian franc"],
+    "highest": {
+      "name": "Mount Karthala",
+      "heightM": 2361
+    }
+  },
+  "CR": {
+    "population": {
+      "count": 5265575,
+      "year": 2024
+    },
+    "areaKm2": 51179.92,
+    "capitals": [
+      {
+        "name": "San José",
+        "geonameId": 3621849
+      }
+    ],
+    "languages": ["Spanish"],
+    "currencies": ["Costa Rican colón"],
+    "highest": {
+      "name": "Cerro Chirripó",
+      "heightM": 3820
+    }
+  },
+  "CI": {
+    "population": {
+      "count": 31165654,
+      "year": 2023
+    },
+    "areaKm2": 322463,
+    "capitals": [
+      {
+        "name": "Yamoussoukro",
+        "geonameId": 2279755
+      }
+    ],
+    "languages": ["French"],
+    "currencies": ["West African CFA franc"],
+    "highest": {
+      "name": "Mount Richard-Molard",
+      "heightM": 1752
+    }
+  },
+  "HR": {
+    "population": {
+      "count": 3871833,
+      "year": 2021
+    },
+    "areaKm2": 56594,
+    "capitals": [
+      {
+        "name": "Zagreb",
+        "geonameId": 3186886
+      }
+    ],
+    "languages": ["Croatian"],
+    "currencies": ["euro"],
+    "highest": {
+      "name": "Dinara",
+      "heightM": 1831
+    }
+  },
+  "CU": {
+    "population": {
+      "count": 10985974,
+      "year": 2023
+    },
+    "areaKm2": 109884,
+    "capitals": [
+      {
+        "name": "Havana",
+        "geonameId": 3553478
+      }
+    ],
+    "languages": ["Spanish"],
+    "currencies": ["Cuban peso"],
+    "highest": {
+      "name": "Pico Turquino",
+      "heightM": 1974
+    }
+  },
+  "CY": {
+    "population": {
+      "count": 1344976,
+      "year": 2023
+    },
+    "areaKm2": 9242.45,
+    "capitals": [
+      {
+        "name": "Nicosia",
+        "geonameId": 146268
+      }
+    ],
+    "languages": ["Greek", "Turkish"],
+    "currencies": ["euro"],
+    "highest": {
+      "name": "Mount Olympus",
+      "heightM": 1952
+    }
+  },
+  "CZ": {
+    "population": {
+      "count": 10909500,
+      "year": 2025
+    },
+    "areaKm2": 78871,
+    "capitals": [
+      {
+        "name": "Prague",
+        "geonameId": 3067696
+      }
+    ],
+    "languages": ["Czech"],
+    "highest": {
+      "name": "Sněžka",
+      "heightM": 1603
+    }
+  },
+  "DK": {
+    "population": {
+      "count": 5822863,
+      "year": 2020
+    },
+    "areaKm2": 42925.46,
+    "capitals": [
+      {
+        "name": "Copenhagen",
+        "geonameId": 2618425
+      }
+    ],
+    "languages": ["Danish"],
+    "currencies": ["Danish krone"],
+    "highest": {
+      "name": "Møllehøj",
+      "heightM": 171
+    }
+  },
+  "DJ": {
+    "population": {
+      "count": 1152944,
+      "year": 2023
+    },
+    "areaKm2": 23200,
+    "capitals": [
+      {
+        "name": "Djibouti",
+        "geonameId": 223817
+      }
+    ],
+    "languages": ["Arabic", "French"],
+    "currencies": ["Djiboutian franc"],
+    "highest": {
+      "name": "Mousa Ali",
+      "heightM": 2028
+    }
+  },
+  "DM": {
+    "population": {
+      "count": 74656,
+      "year": 2023
+    },
+    "areaKm2": 751.0966,
+    "capitals": [
+      {
+        "name": "Roseau",
+        "geonameId": 3575635
+      }
+    ],
+    "languages": ["English"],
+    "currencies": ["East Caribbean dollar"],
+    "highest": {
+      "name": "Morne Diablotins",
+      "heightM": 1447
+    }
+  },
+  "DO": {
+    "population": {
+      "count": 10760028,
+      "year": 2022
+    },
+    "areaKm2": 48670.82,
+    "capitals": [
+      {
+        "name": "Santo Domingo",
+        "geonameId": 3492908
+      }
+    ],
+    "languages": ["Spanish"],
+    "currencies": ["Dominican peso"],
+    "highest": {
+      "name": "Pico Duarte",
+      "heightM": 3101
+    }
+  },
+  "CD": {
+    "population": {
+      "count": 105789731,
+      "year": 2023
+    },
+    "areaKm2": 2345410,
+    "capitals": [
+      {
+        "name": "Kinshasa",
+        "geonameId": 2314302
+      }
+    ],
+    "languages": ["French"],
+    "currencies": ["Congolese franc"],
+    "highest": {
+      "name": "Mount Stanley",
+      "heightM": 5109
+    }
+  },
+  "EC": {
+    "population": {
+      "count": 16938986,
+      "year": 2022
+    },
+    "areaKm2": 257204.3,
+    "capitals": [
+      {
+        "name": "Quito",
+        "geonameId": 3652462
+      }
+    ],
+    "languages": ["Northern Quichua", "Shuar", "Spanish"],
+    "currencies": ["US dollar"],
+    "highest": {
+      "name": "Chimborazo",
+      "heightM": 6263
+    }
+  },
+  "EG": {
+    "population": {
+      "count": 114535772,
+      "year": 2023
+    },
+    "areaKm2": 1010408,
+    "capitals": [
+      {
+        "name": "Cairo",
+        "geonameId": 360630
+      }
+    ],
+    "languages": ["Arabic"],
+    "currencies": ["Egyptian pound"]
+  },
+  "SV": {
+    "population": {
+      "count": 6029976,
+      "year": 2024
+    },
+    "areaKm2": 21041,
+    "capitals": [
+      {
+        "name": "San Salvador",
+        "geonameId": 3583361
+      }
+    ],
+    "languages": ["Spanish"],
+    "highest": {
+      "name": "Cerro El Pital",
+      "heightM": 2730
+    }
+  },
+  "GQ": {
+    "population": {
+      "count": 1847549,
+      "year": 2023
+    },
+    "areaKm2": 28051,
+    "capitals": [
+      {
+        "name": "Ciudad de la Paz",
+        "geonameId": 2306898
+      }
+    ],
+    "languages": ["French", "Portuguese", "Spanish"],
+    "currencies": ["Central African CFA franc"],
+    "highest": {
+      "name": "Pico Basilé",
+      "heightM": 3011
+    }
+  },
+  "ER": {
+    "areaKm2": 117600,
+    "capitals": [
+      {
+        "name": "Asmara",
+        "geonameId": 343300
+      }
+    ],
+    "languages": ["Arabic", "English", "Tigrinya"],
+    "currencies": ["Eritrean nakfa"]
+  },
+  "EE": {
+    "population": {
+      "count": 1369995,
+      "year": 2025
+    },
+    "areaKm2": 45335,
+    "capitals": [
+      {
+        "name": "Tallinn",
+        "geonameId": 588409
+      }
+    ],
+    "languages": ["Estonian"],
+    "currencies": ["euro"],
+    "highest": {
+      "name": "Suur Munamägi",
+      "heightM": 317
+    }
+  },
+  "SZ": {
+    "population": {
+      "count": 1230506,
+      "year": 2023
+    },
+    "areaKm2": 17364,
+    "capitals": [
+      {
+        "name": "Lobamba",
+        "geonameId": 935048
+      },
+      {
+        "name": "Mbabane",
+        "geonameId": 934985
+      }
+    ],
+    "languages": ["English", "Swazi"],
+    "currencies": ["Swazi lilangeni"],
+    "highest": {
+      "name": "Emlembe",
+      "heightM": 1862
+    }
+  },
+  "ET": {
+    "population": {
+      "count": 128691692,
+      "year": 2023
+    },
+    "areaKm2": 1129819,
+    "capitals": [
+      {
+        "name": "Addis Ababa",
+        "geonameId": 444178
+      }
+    ],
+    "languages": ["Amharic"],
+    "currencies": ["Ethiopian birr"],
+    "highest": {
+      "name": "Ras Dashen",
+      "heightM": 4533
+    }
+  },
+  "FJ": {
+    "areaKm2": 18274,
+    "capitals": [
+      {
+        "name": "Suva",
+        "geonameId": 2198148
+      }
+    ],
+    "languages": ["English", "Fiji Hindi", "Fijian"],
+    "currencies": ["Fijian dollar"],
+    "highest": {
+      "name": "Mount Tomanivi",
+      "heightM": 1324
+    }
+  },
+  "FI": {
+    "population": {
+      "count": 5652881,
+      "year": 2025
+    },
+    "areaKm2": 338478.3,
+    "capitals": [
+      {
+        "name": "Helsinki",
+        "geonameId": 658225
+      }
+    ],
+    "languages": ["Finnish", "Swedish"],
+    "currencies": ["euro"],
+    "highest": {
+      "name": "Halti",
+      "heightM": 1361
+    }
+  },
+  "FR": {
+    "population": {
+      "count": 68605616,
+      "year": 2025
+    },
+    "areaKm2": 643801,
+    "capitals": [
+      {
+        "name": "Paris",
+        "geonameId": 2968815
+      }
+    ],
+    "languages": ["French"],
+    "currencies": ["CFP franc", "euro"]
+  },
+  "GA": {
+    "areaKm2": 267667,
+    "capitals": [
+      {
+        "name": "Libreville",
+        "geonameId": 2399697
+      }
+    ],
+    "languages": ["French"],
+    "currencies": ["Central African CFA franc"],
+    "highest": {
+      "name": "Mont Bengoué",
+      "heightM": 1070
+    }
+  },
+  "GM": {
+    "population": {
+      "count": 2639916,
+      "year": 2021
+    },
+    "areaKm2": 11300,
+    "capitals": [
+      {
+        "name": "Banjul",
+        "geonameId": 2413876
+      }
+    ],
+    "languages": ["English"],
+    "currencies": ["Gambian dalasi"]
+  },
+  "GE": {
+    "population": {
+      "count": 3929581,
+      "year": 2024
+    },
+    "areaKm2": 69700,
+    "capitals": [
+      {
+        "name": "Tbilisi",
+        "geonameId": 611717
+      }
+    ],
+    "languages": ["Georgian"],
+    "currencies": ["Georgian lari"],
+    "highest": {
+      "name": "Shkhara",
+      "heightM": 5193
+    }
+  },
+  "DE": {
+    "population": {
+      "count": 83467117,
+      "year": 2025
+    },
+    "areaKm2": 357587.8,
+    "capitals": [
+      {
+        "name": "Berlin",
+        "geonameId": 6547539
+      }
+    ],
+    "languages": ["German"],
+    "currencies": ["euro"],
+    "highest": {
+      "name": "Zugspitze",
+      "heightM": 2962
+    }
+  },
+  "GH": {
+    "population": {
+      "count": 32833031,
+      "year": 2021
+    },
+    "areaKm2": 238535,
+    "capitals": [
+      {
+        "name": "Accra",
+        "geonameId": 2306104
+      }
+    ],
+    "languages": ["English"],
+    "currencies": ["Ghanaian cedi"]
+  },
+  "GR": {
+    "population": {
+      "count": 10482487,
+      "year": 2021
+    },
+    "areaKm2": 131957,
+    "capitals": [
+      {
+        "name": "Athens",
+        "geonameId": 264371
+      }
+    ],
+    "languages": ["Greek"],
+    "currencies": ["euro"],
+    "highest": {
+      "name": "Mount Olympus",
+      "heightM": 2918
+    }
+  },
+  "GD": {
+    "population": {
+      "count": 114299,
+      "year": 2023
+    },
+    "areaKm2": 348.5,
+    "capitals": [
+      {
+        "name": "St. George's",
+        "geonameId": 3579925
+      }
+    ],
+    "languages": ["English", "Grenadian Creole English"],
+    "currencies": ["East Caribbean dollar"],
+    "highest": {
+      "name": "Mount Saint Catherine",
+      "heightM": 840
+    }
+  },
+  "GT": {
+    "areaKm2": 108889,
+    "capitals": [
+      {
+        "name": "Guatemala City",
+        "geonameId": 3595529
+      }
+    ],
+    "languages": ["Spanish"],
+    "currencies": ["Guatemalan quetzal"]
+  },
+  "GN": {
+    "population": {
+      "count": 17521167,
+      "year": 2025
+    },
+    "areaKm2": 245857,
+    "capitals": [
+      {
+        "name": "Conakry",
+        "geonameId": 2422465
+      }
+    ],
+    "languages": ["French", "languages of Guinea"],
+    "currencies": ["Guinean franc"],
+    "highest": {
+      "name": "Mount Richard-Molard",
+      "heightM": 1752
+    }
+  },
+  "GW": {
+    "areaKm2": 36125,
+    "capitals": [
+      {
+        "name": "Bissau",
+        "geonameId": 2374776
+      }
+    ],
+    "languages": ["Portuguese"],
+    "currencies": ["West African CFA franc"],
+    "highest": {
+      "name": "Monte Torin",
+      "heightM": 262
+    }
+  },
+  "GY": {
+    "population": {
+      "count": 878674,
+      "year": 2022
+    },
+    "areaKm2": 214970,
+    "capitals": [
+      {
+        "name": "Georgetown",
+        "geonameId": 3378644
+      }
+    ],
+    "languages": ["English"],
+    "currencies": ["Guyanese dollar"],
+    "highest": {
+      "name": "Mount Roraima",
+      "heightM": 2810
+    }
+  },
+  "HT": {
+    "areaKm2": 27750,
+    "capitals": [
+      {
+        "name": "Port-au-Prince",
+        "geonameId": 3718427
+      }
+    ],
+    "languages": ["French", "Haitian Creole"],
+    "currencies": ["Haitian gourde"],
+    "highest": {
+      "name": "Pic la Selle",
+      "heightM": 2674
+    }
+  },
+  "HN": {
+    "areaKm2": 112492,
+    "capitals": [
+      {
+        "name": "Tegucigalpa",
+        "geonameId": 3600949
+      }
+    ],
+    "languages": ["Spanish"],
+    "currencies": ["Honduran lempira"],
+    "highest": {
+      "name": "Cerro Las Minas",
+      "heightM": 2849
+    }
+  },
+  "HU": {
+    "population": {
+      "count": 9603634,
+      "year": 2022
+    },
+    "areaKm2": 93011.4,
+    "capitals": [
+      {
+        "name": "Budapest",
+        "geonameId": 3054643
+      }
+    ],
+    "languages": ["Hungarian"],
+    "currencies": ["Hungarian forint"],
+    "highest": {
+      "name": "Kékes",
+      "heightM": 1014
+    }
+  },
+  "IS": {
+    "areaKm2": 103004,
+    "capitals": [
+      {
+        "name": "Reykjavík",
+        "geonameId": 3413831
+      }
+    ],
+    "languages": ["Icelandic"],
+    "currencies": ["Icelandic króna"],
+    "highest": {
+      "name": "Hvannadalshnúkur",
+      "heightM": 2110
+    }
+  },
+  "IN": {
+    "population": {
+      "count": 1326093247,
+      "year": 2020
+    },
+    "areaKm2": 3287593,
+    "capitals": [
+      {
+        "name": "New Delhi",
+        "geonameId": 1261481
+      }
+    ],
+    "languages": ["English", "Hindi"],
+    "currencies": ["Indian rupee"],
+    "highest": {
+      "name": "Kanchenjunga",
+      "heightM": 8586
+    }
+  },
+  "ID": {
+    "population": {
+      "count": 275439000,
+      "year": 2021
+    },
+    "areaKm2": 1916907,
+    "capitals": [
+      {
+        "name": "Jakarta",
+        "geonameId": 1642907
+      }
+    ],
+    "languages": ["Indonesian"],
+    "currencies": ["Indonesian rupiah"],
+    "highest": {
+      "name": "Puncak Jaya",
+      "heightM": 4884
+    }
+  },
+  "IR": {
+    "population": {
+      "count": 92417700,
+      "year": 2025
+    },
+    "areaKm2": 1648195,
+    "capitals": [
+      {
+        "name": "Tehran",
+        "geonameId": 112931
+      }
+    ],
+    "languages": ["Persian"],
+    "currencies": ["Iranian rial"]
+  },
+  "IQ": {
+    "areaKm2": 437072,
+    "capitals": [
+      {
+        "name": "Baghdad",
+        "geonameId": 98182
+      }
+    ],
+    "languages": ["Arabic", "Kurdish"],
+    "currencies": ["Iraqi dinar"],
+    "highest": {
+      "name": "Cheekha Dar",
+      "heightM": 3611
+    }
+  },
+  "IE": {
+    "population": {
+      "count": 5149139,
+      "year": 2022
+    },
+    "areaKm2": 69797,
+    "capitals": [
+      {
+        "name": "Dublin",
+        "geonameId": 2964574
+      }
+    ],
+    "languages": ["English", "Irish"],
+    "currencies": ["euro"],
+    "highest": {
+      "name": "Carrauntoohil",
+      "heightM": 1039
+    }
+  },
+  "IL": {
+    "population": {
+      "count": 9840000,
+      "year": 2023
+    },
+    "areaKm2": 20770,
+    "capitals": [
+      {
+        "name": "Jerusalem",
+        "geonameId": 281184
+      }
+    ],
+    "languages": ["Hebrew"],
+    "currencies": ["Israeli new shekel"],
+    "highest": {
+      "name": "Meron",
+      "heightM": 1208
+    }
+  },
+  "IT": {
+    "population": {
+      "count": 58850717,
+      "year": 2023
+    },
+    "areaKm2": 302068,
+    "capitals": [
+      {
+        "name": "Rome",
+        "geonameId": 3169070
+      }
+    ],
+    "languages": ["Italian"],
+    "currencies": ["euro"]
+  },
+  "JM": {
+    "areaKm2": 10991.91,
+    "capitals": [
+      {
+        "name": "Kingston",
+        "geonameId": 3489854
+      }
+    ],
+    "languages": ["English", "Jamaican Patois"],
+    "currencies": ["Jamaican dollar"],
+    "highest": {
+      "name": "Blue Mountain Peak",
+      "heightM": 2256
+    }
+  },
+  "JP": {
+    "population": {
+      "count": 123802000,
+      "year": 2024
+    },
+    "areaKm2": 377973.7,
+    "capitals": [
+      {
+        "name": "Tokyo",
+        "geonameId": 1850144
+      }
+    ],
+    "languages": ["Japanese"],
+    "currencies": ["Japanese yen"],
+    "highest": {
+      "name": "Mount Fuji",
+      "heightM": 3777
+    }
+  },
+  "JO": {
+    "areaKm2": 89341,
+    "capitals": [
+      {
+        "name": "Amman",
+        "geonameId": 250441
+      }
+    ],
+    "languages": ["Arabic"],
+    "currencies": ["Jordanian dinar"],
+    "highest": {
+      "name": "Jabal Umm ad Dami",
+      "heightM": 1854
+    }
+  },
+  "KZ": {
+    "population": {
+      "count": 20139914,
+      "year": 2024
+    },
+    "areaKm2": 2724910,
+    "capitals": [
+      {
+        "name": "Astana",
+        "geonameId": 1526273
+      }
+    ],
+    "languages": ["Kazakh", "Russian"],
+    "currencies": ["Kazakhstani tenge"],
+    "highest": {
+      "name": "Khan Tengri",
+      "heightM": 7010
+    }
+  },
+  "KE": {
+    "areaKm2": 581309,
+    "capitals": [
+      {
+        "name": "Nairobi",
+        "geonameId": 184745
+      }
+    ],
+    "languages": ["English", "Swahili"],
+    "currencies": ["Kenyan shilling"],
+    "highest": {
+      "name": "Mount Kenya",
+      "heightM": 5199
+    }
+  },
+  "KI": {
+    "population": {
+      "count": 134518,
+      "year": 2024
+    },
+    "areaKm2": 811,
+    "capitals": [
+      {
+        "name": "South Tarawa"
+      }
+    ],
+    "languages": ["English", "Gilbertese"],
+    "highest": {
+      "name": "Banaba Island",
+      "heightM": 81
+    }
+  },
+  "KW": {
+    "population": {
+      "count": 4464000,
+      "year": 2020
+    },
+    "areaKm2": 17818,
+    "capitals": [
+      {
+        "name": "Kuwait City",
+        "geonameId": 285787
+      }
+    ],
+    "languages": ["Arabic"],
+    "currencies": ["Kuwaiti dinar"],
+    "highest": {
+      "name": "Mutla Ridge",
+      "heightM": 140
+    }
+  },
+  "KG": {
+    "population": {
+      "count": 7281800,
+      "year": 2025
+    },
+    "areaKm2": 199951,
+    "capitals": [
+      {
+        "name": "Bishkek",
+        "geonameId": 1528334
+      }
+    ],
+    "languages": ["Kyrgyz"],
+    "currencies": ["Kyrgyz som"],
+    "highest": {
+      "name": "Jengish Chokusu",
+      "heightM": 7439
+    }
+  },
+  "LA": {
+    "areaKm2": 236800,
+    "capitals": [
+      {
+        "name": "Vientiane",
+        "geonameId": 1651944
+      }
+    ],
+    "languages": ["Lao"],
+    "currencies": ["Lao kip"],
+    "highest": {
+      "name": "Phou Bia",
+      "heightM": 2819
+    }
+  },
+  "LV": {
+    "population": {
+      "count": 1845096,
+      "year": 2026
+    },
+    "capitals": [
+      {
+        "name": "Riga",
+        "geonameId": 456172
+      }
+    ],
+    "languages": ["Latvian"],
+    "currencies": ["euro"],
+    "highest": {
+      "name": "Gaiziņkalns",
+      "heightM": 312
+    }
+  },
+  "LB": {
+    "areaKm2": 10452,
+    "capitals": [
+      {
+        "name": "Beirut",
+        "geonameId": 276781
+      }
+    ],
+    "languages": ["Arabic"],
+    "currencies": ["Lebanese pound"],
+    "highest": {
+      "name": "Qurnat as Sawda'",
+      "heightM": 3088
+    }
+  },
+  "LS": {
+    "areaKm2": 30355,
+    "capitals": [
+      {
+        "name": "Maseru",
+        "geonameId": 932505
+      }
+    ],
+    "languages": ["English", "Sesotho"],
+    "currencies": ["Lesotho loti", "South African rand"],
+    "highest": {
+      "name": "Thabana Ntlenyana",
+      "heightM": 3482
+    }
+  },
+  "LR": {
+    "population": {
+      "count": 5214030,
+      "year": 2021
+    },
+    "areaKm2": 111369,
+    "capitals": [
+      {
+        "name": "Monrovia",
+        "geonameId": 2274895
+      }
+    ],
+    "languages": ["English"],
+    "currencies": ["Liberian dollar"],
+    "highest": {
+      "name": "Mount Wuteve",
+      "heightM": 1440
+    }
+  },
+  "LY": {
+    "population": {
+      "count": 9328631,
+      "year": 2026
+    },
+    "areaKm2": 1759540,
+    "capitals": [
+      {
+        "name": "Tripoli",
+        "geonameId": 2210247
+      }
+    ],
+    "languages": ["Arabic"],
+    "currencies": ["Libyan dinar"],
+    "highest": {
+      "name": "Bikku Bitti",
+      "heightM": 2267
+    }
+  },
+  "LI": {
+    "areaKm2": 160.5,
+    "capitals": [
+      {
+        "name": "Vaduz",
+        "geonameId": 3042031
+      }
+    ],
+    "languages": ["German"],
+    "currencies": ["Swiss franc"],
+    "highest": {
+      "name": "Grauspitz",
+      "heightM": 2599
+    }
+  },
+  "LT": {
+    "population": {
+      "count": 2860002,
+      "year": 2023
+    },
+    "areaKm2": 65300,
+    "capitals": [
+      {
+        "name": "Vilnius",
+        "geonameId": 593116
+      }
+    ],
+    "languages": ["Lithuanian"],
+    "currencies": ["euro"],
+    "highest": {
+      "name": "Aukštojas Hill",
+      "heightM": 294
+    }
+  },
+  "LU": {
+    "population": {
+      "count": 690959,
+      "year": 2026
+    },
+    "areaKm2": 2593.05,
+    "capitals": [
+      {
+        "name": "Luxembourg",
+        "geonameId": 2960316
+      }
+    ],
+    "languages": ["French", "German", "Luxembourgish"],
+    "currencies": ["euro"],
+    "highest": {
+      "name": "Kneiff",
+      "heightM": 560
+    }
+  },
+  "MG": {
+    "population": {
+      "count": 31964956,
+      "year": 2024
+    },
+    "areaKm2": 587295,
+    "capitals": [
+      {
+        "name": "Antananarivo",
+        "geonameId": 1070940
+      }
+    ],
+    "languages": ["French", "Malagasy"],
+    "currencies": ["Malagasy ariary"],
+    "highest": {
+      "name": "Maromokotro",
+      "heightM": 2876
+    }
+  },
+  "MW": {
+    "areaKm2": 118484,
+    "capitals": [
+      {
+        "name": "Lilongwe",
+        "geonameId": 927967
+      }
+    ],
+    "languages": ["Chichewa", "English", "Tumbuka"],
+    "currencies": ["Malawian kwacha"],
+    "highest": {
+      "name": "Mulanje Massif",
+      "heightM": 3002
+    }
+  },
+  "MY": {
+    "population": {
+      "count": 34231700,
+      "year": 2025
+    },
+    "areaKm2": 330803,
+    "capitals": [
+      {
+        "name": "Kuala Lumpur",
+        "geonameId": 1735161
+      }
+    ],
+    "languages": ["Malay"],
+    "currencies": ["Malaysian ringgit"],
+    "highest": {
+      "name": "Mount Kinabalu",
+      "heightM": 4095
+    }
+  },
+  "MV": {
+    "areaKm2": 298,
+    "capitals": [
+      {
+        "name": "Malé",
+        "geonameId": 1282027
+      }
+    ],
+    "languages": ["Dhivehi"],
+    "currencies": ["Maldivian rufiyaa"]
+  },
+  "ML": {
+    "population": {
+      "count": 22395489,
+      "year": 2022
+    },
+    "areaKm2": 1241231,
+    "capitals": [
+      {
+        "name": "Bamako",
+        "geonameId": 2460594
+      }
+    ],
+    "languages": [
+      "Bambara",
+      "Bobo",
+      "Bozo",
+      "Dogon",
+      "Fula",
+      "Hassaniya Arabic",
+      "Kassonke",
+      "Maninka",
+      "Minyanka",
+      "Senufo",
+      "Songhay",
+      "Soninke",
+      "Tamasheq"
+    ],
+    "currencies": ["West African CFA franc"],
+    "highest": {
+      "name": "Mount Hombori",
+      "heightM": 1153
+    }
+  },
+  "MT": {
+    "population": {
+      "count": 553214,
+      "year": 2023
+    },
+    "areaKm2": 316,
+    "capitals": [
+      {
+        "name": "Valletta",
+        "geonameId": 8334638
+      }
+    ],
+    "languages": ["English", "Maltese"],
+    "currencies": ["euro"],
+    "highest": {
+      "name": "Ta' Dmejrek",
+      "heightM": 253
+    }
+  },
+  "MH": {
+    "areaKm2": 181,
+    "capitals": [
+      {
+        "name": "Majuro",
+        "geonameId": 2113779
+      }
+    ],
+    "languages": ["English", "Marshallese"],
+    "highest": {
+      "name": "Likiep Atoll",
+      "heightM": 10
+    }
+  },
+  "MR": {
+    "population": {
+      "count": 4736139,
+      "year": 2022
+    },
+    "areaKm2": 1030700,
+    "capitals": [
+      {
+        "name": "Nouakchott",
+        "geonameId": 2377450
+      }
+    ],
+    "languages": ["Arabic", "French"],
+    "currencies": ["Mauritanian ouguiya"],
+    "highest": {
+      "name": "Kediet ej Jill",
+      "heightM": 915
+    }
+  },
+  "MU": {
+    "areaKm2": 2040,
+    "capitals": [
+      {
+        "name": "Port Louis",
+        "geonameId": 934154
+      }
+    ],
+    "languages": ["English", "French"],
+    "currencies": ["Mauritian rupee"],
+    "highest": {
+      "name": "Piton de la Petite Rivière Noire",
+      "heightM": 828
+    }
+  },
+  "MX": {
+    "population": {
+      "count": 132274416,
+      "year": 2024
+    },
+    "areaKm2": 1960647,
+    "capitals": [
+      {
+        "name": "Mexico City",
+        "geonameId": 3527646
+      }
+    ],
+    "languages": ["Nahuatl", "Spanish", "Yucatec Maya"],
+    "currencies": ["Mexican peso"],
+    "highest": {
+      "name": "Pico de Orizaba",
+      "heightM": 5636
+    }
+  },
+  "FM": {
+    "population": {
+      "count": 75817,
+      "year": 2023
+    },
+    "areaKm2": 702,
+    "capitals": [
+      {
+        "name": "Palikir",
+        "geonameId": 2081986
+      }
+    ],
+    "languages": ["English"],
+    "currencies": ["US dollar"],
+    "highest": {
+      "name": "Dolohmwar",
+      "heightM": 791
+    }
+  },
+  "MD": {
+    "population": {
+      "count": 2409207,
+      "year": 2024
+    },
+    "areaKm2": 33843.5,
+    "capitals": [
+      {
+        "name": "Chișinău",
+        "geonameId": 618426
+      }
+    ],
+    "languages": ["Romanian"],
+    "currencies": ["Moldovan leu"],
+    "highest": {
+      "name": "Bălănești Hill",
+      "heightM": 430
+    }
+  },
+  "MC": {
+    "population": {
+      "count": 38857,
+      "year": 2025
+    },
+    "areaKm2": 2.08,
+    "capitals": [
+      {
+        "name": "Monaco",
+        "geonameId": 2993457
+      }
+    ],
+    "languages": ["French"],
+    "currencies": ["euro"],
+    "highest": {
+      "name": "Chemin des Révoires",
+      "heightM": 162
+    }
+  },
+  "MN": {
+    "population": {
+      "count": 3409939,
+      "year": 2021
+    },
+    "areaKm2": 1564116,
+    "capitals": [
+      {
+        "name": "Ulaanbaatar",
+        "geonameId": 2028462
+      }
+    ],
+    "languages": ["Mongolian"],
+    "currencies": ["Mongolian tugrik"],
+    "highest": {
+      "name": "Hüiten Peak",
+      "heightM": 4374
+    }
+  },
+  "ME": {
+    "population": {
+      "count": 617213,
+      "year": 2022
+    },
+    "areaKm2": 13883,
+    "capitals": [
+      {
+        "name": "Podgorica",
+        "geonameId": 3193044
+      }
+    ],
+    "languages": ["Montenegrin"],
+    "currencies": ["euro"],
+    "highest": {
+      "name": "Zla Kolata",
+      "heightM": 2534
+    }
+  },
+  "MA": {
+    "population": {
+      "count": 36828330,
+      "year": 2024
+    },
+    "areaKm2": 446550,
+    "capitals": [
+      {
+        "name": "Rabat",
+        "geonameId": 2538475
+      }
+    ],
+    "languages": ["Arabic", "Tamazight"],
+    "currencies": ["Moroccan dirham"],
+    "highest": {
+      "name": "Toubkal",
+      "heightM": 4167
+    }
+  },
+  "MZ": {
+    "areaKm2": 801590,
+    "capitals": [
+      {
+        "name": "Maputo",
+        "geonameId": 1040652
+      }
+    ],
+    "languages": ["Portuguese"],
+    "currencies": ["Mozambican metical"],
+    "highest": {
+      "name": "Monte Binga",
+      "heightM": 2436
+    }
+  },
+  "MM": {
+    "areaKm2": 676577.2,
+    "capitals": [
+      {
+        "name": "Naypyidaw",
+        "geonameId": 6611854
+      }
+    ],
+    "languages": ["Burmese"],
+    "currencies": ["Myanmar kyat"],
+    "highest": {
+      "name": "Hkakabo Razi",
+      "heightM": 5881
+    }
+  },
+  "NA": {
+    "areaKm2": 825615,
+    "capitals": [
+      {
+        "name": "Windhoek",
+        "geonameId": 3352136
+      }
+    ],
+    "languages": ["English"],
+    "currencies": ["Namibian dollar", "South African rand"],
+    "highest": {
+      "name": "Brandberg",
+      "heightM": 2573
+    }
+  },
+  "NR": {
+    "areaKm2": 21.2,
+    "capitals": [
+      {
+        "name": "Yaren District",
+        "geonameId": 2110418
+      }
+    ],
+    "languages": ["English", "Nauruan"],
+    "currencies": ["Australian dollar"],
+    "highest": {
+      "name": "Command Ridge",
+      "heightM": 71
+    }
+  },
+  "NP": {
+    "population": {
+      "count": 29164578,
+      "year": 2021
+    },
+    "areaKm2": 147181.3,
+    "capitals": [
+      {
+        "name": "Kathmandu",
+        "geonameId": 1283240
+      }
+    ],
+    "languages": ["Nepali"],
+    "currencies": ["Nepalese rupee"]
+  },
+  "NL": {
+    "areaKm2": 42201,
+    "capitals": [
+      {
+        "name": "Amsterdam",
+        "geonameId": 2759794
+      }
+    ],
+    "languages": ["Dutch"],
+    "currencies": ["Aruban florin", "Caribbean guilder", "euro", "US dollar"]
+  },
+  "NZ": {
+    "population": {
+      "count": 5307800,
+      "year": 2024
+    },
+    "areaKm2": 268021,
+    "capitals": [
+      {
+        "name": "Wellington",
+        "geonameId": 2179537
+      }
+    ],
+    "languages": ["English", "Māori", "New Zealand Sign Language"],
+    "currencies": ["New Zealand dollar"],
+    "highest": {
+      "name": "Aoraki / Mount Cook",
+      "heightM": 3724
+    }
+  },
+  "NI": {
+    "areaKm2": 120340,
+    "capitals": [
+      {
+        "name": "Managua",
+        "geonameId": 3617763
+      }
+    ],
+    "languages": ["Spanish"],
+    "currencies": ["Nicaraguan córdoba"],
+    "highest": {
+      "name": "Cerro Mogotón",
+      "heightM": 2107
+    }
+  },
+  "NE": {
+    "areaKm2": 1267000,
+    "capitals": [
+      {
+        "name": "Niamey",
+        "geonameId": 2440485
+      }
+    ],
+    "languages": ["Hausa"],
+    "currencies": ["West African CFA franc"],
+    "highest": {
+      "name": "Mont Idoukal-n-Taghès",
+      "heightM": 2022
+    }
+  },
+  "NG": {
+    "population": {
+      "count": 211400708,
+      "year": 2021
+    },
+    "areaKm2": 923768,
+    "capitals": [
+      {
+        "name": "Abuja",
+        "geonameId": 2352778
+      }
+    ],
+    "languages": ["English"],
+    "currencies": ["Nigerian naira"],
+    "highest": {
+      "name": "Chappal Waddi",
+      "heightM": 2419
+    }
+  },
+  "KP": {
+    "population": {
+      "count": 26418204,
+      "year": 2023
+    },
+    "areaKm2": 120540,
+    "capitals": [
+      {
+        "name": "Pyongyang",
+        "geonameId": 1871856
+      }
+    ],
+    "languages": ["Korean", "North Korean standard language"],
+    "currencies": ["North Korean won"],
+    "highest": {
+      "name": "Mount Paektu",
+      "heightM": 2744
+    }
+  },
+  "MK": {
+    "population": {
+      "count": 1836713,
+      "year": 2021
+    },
+    "areaKm2": 25713,
+    "capitals": [
+      {
+        "name": "Skopje",
+        "geonameId": 785842
+      }
+    ],
+    "languages": ["Albanian", "Macedonian"],
+    "currencies": ["Macedonian denar"],
+    "highest": {
+      "name": "Korab",
+      "heightM": 2764
+    }
+  },
+  "NO": {
+    "population": {
+      "count": 5627400,
+      "year": 2026
+    },
+    "areaKm2": 385207,
+    "capitals": [
+      {
+        "name": "Oslo",
+        "geonameId": 3143244
+      }
+    ],
+    "languages": ["Norwegian Bokmål", "Norwegian Nynorsk", "Sami"],
+    "currencies": ["Norwegian krone"],
+    "highest": {
+      "name": "Galdhøpiggen",
+      "heightM": 2469
+    }
+  },
+  "OM": {
+    "areaKm2": 309500,
+    "capitals": [
+      {
+        "name": "Muscat",
+        "geonameId": 287286
+      }
+    ],
+    "languages": ["Arabic"],
+    "currencies": ["Omani rial"],
+    "highest": {
+      "name": "Jebel Shams",
+      "heightM": 3018
+    }
+  },
+  "PK": {
+    "population": {
+      "count": 255219554,
+      "year": 2025
+    },
+    "areaKm2": 881913,
+    "capitals": [
+      {
+        "name": "Islamabad",
+        "geonameId": 1176615
+      }
+    ],
+    "languages": ["English", "Urdu"],
+    "currencies": ["Pakistani rupee"],
+    "highest": {
+      "name": "K2",
+      "heightM": 8611
+    }
+  },
+  "PW": {
+    "areaKm2": 465.5504,
+    "capitals": [
+      {
+        "name": "Ngerulmud",
+        "geonameId": 8063361
+      }
+    ],
+    "languages": ["English", "Japanese", "Palauan"],
+    "currencies": ["US dollar"],
+    "highest": {
+      "name": "Mount Ngerchelchuus",
+      "heightM": 242
+    }
+  },
+  "PS": {
+    "population": {
+      "count": 5227193,
+      "year": 2021
+    },
+    "areaKm2": 6020,
+    "capitals": [
+      {
+        "name": "East Jerusalem",
+        "geonameId": 7303419
+      },
+      {
+        "name": "Ramallah",
+        "geonameId": 282239
+      }
+    ],
+    "languages": ["Arabic"],
+    "currencies": ["Israeli new shekel"],
+    "highest": {
+      "name": "Mount Nabi Yunis",
+      "heightM": 1026
+    }
+  },
+  "PA": {
+    "population": {
+      "count": 4570133,
+      "year": 2025
+    },
+    "areaKm2": 74177.3,
+    "capitals": [
+      {
+        "name": "Panama City",
+        "geonameId": 3703443
+      }
+    ],
+    "languages": ["Spanish"],
+    "currencies": ["Panamanian balboa", "US dollar"],
+    "highest": {
+      "name": "Volcán Barú",
+      "heightM": 3475
+    }
+  },
+  "PG": {
+    "population": {
+      "count": 8935000,
+      "year": 2020
+    },
+    "areaKm2": 462840,
+    "capitals": [
+      {
+        "name": "Port Moresby",
+        "geonameId": 2088122
+      }
+    ],
+    "languages": ["English", "Hiri Motu", "Papua New Guinean Sign Language", "Tok Pisin"],
+    "currencies": ["Papua New Guinean kina"],
+    "highest": {
+      "name": "Mount Wilhelm",
+      "heightM": 4509
+    }
+  },
+  "PY": {
+    "areaKm2": 406756,
+    "capitals": [
+      {
+        "name": "Asunción",
+        "geonameId": 3439389
+      }
+    ],
+    "languages": ["Guarani", "Spanish"],
+    "currencies": ["Paraguayan guarani"],
+    "highest": {
+      "name": "Cerro Tres Kandú",
+      "heightM": 842
+    }
+  },
+  "PE": {
+    "population": {
+      "count": 34157732,
+      "year": 2025
+    },
+    "areaKm2": 1285216,
+    "capitals": [
+      {
+        "name": "Lima",
+        "geonameId": 3936456
+      }
+    ],
+    "languages": ["Aymara", "Quechua", "Spanish"],
+    "currencies": ["Peruvian sol"],
+    "highest": {
+      "name": "Huascarán",
+      "heightM": 6768
+    }
+  },
+  "PH": {
+    "population": {
+      "count": 112729484,
+      "year": 2024
+    },
+    "areaKm2": 343448,
+    "capitals": [
+      {
+        "name": "Manila",
+        "geonameId": 1701668
+      }
+    ],
+    "languages": ["English", "Filipino", "Taglish"],
+    "currencies": ["Philippine peso"],
+    "highest": {
+      "name": "Mount Apo",
+      "heightM": 2954
+    }
+  },
+  "PL": {
+    "population": {
+      "count": 37563071,
+      "year": 2024
+    },
+    "areaKm2": 312683,
+    "capitals": [
+      {
+        "name": "Warsaw",
+        "geonameId": 756135
+      }
+    ],
+    "languages": ["Polish"],
+    "currencies": ["Polish zloty", "Polish zloty (PLZ)"],
+    "highest": {
+      "name": "Rysy",
+      "heightM": 2501
+    }
+  },
+  "PT": {
+    "population": {
+      "count": 10347892,
+      "year": 2021
+    },
+    "areaKm2": 92225,
+    "capitals": [
+      {
+        "name": "Lisbon",
+        "geonameId": 2267057
+      }
+    ],
+    "languages": ["Portuguese"],
+    "currencies": ["euro"],
+    "highest": {
+      "name": "Mount Pico",
+      "heightM": 2351
+    }
+  },
+  "QA": {
+    "areaKm2": 11437,
+    "capitals": [
+      {
+        "name": "Doha",
+        "geonameId": 290030
+      }
+    ],
+    "languages": ["Arabic"],
+    "currencies": ["Qatari riyal"],
+    "highest": {
+      "name": "Qurayn Abu al Bawl",
+      "heightM": 103
+    }
+  },
+  "CG": {
+    "population": {
+      "count": 6142180,
+      "year": 2023
+    },
+    "areaKm2": 342000,
+    "capitals": [
+      {
+        "name": "Brazzaville",
+        "geonameId": 2260535
+      }
+    ],
+    "languages": ["French"],
+    "currencies": ["Central African CFA franc"],
+    "highest": {
+      "name": "Mont Nabemba",
+      "heightM": 1020
+    }
+  },
+  "RO": {
+    "population": {
+      "count": 19053815,
+      "year": 2022
+    },
+    "areaKm2": 238397,
+    "capitals": [
+      {
+        "name": "Bucharest",
+        "geonameId": 683506
+      }
+    ],
+    "languages": ["Romanian"],
+    "currencies": ["Romanian leu"],
+    "highest": {
+      "name": "Moldoveanu Peak",
+      "heightM": 2544
+    }
+  },
+  "RU": {
+    "population": {
+      "count": 146119928,
+      "year": 2025
+    },
+    "areaKm2": 17098250,
+    "capitals": [
+      {
+        "name": "Moscow",
+        "geonameId": 524894
+      }
+    ],
+    "languages": ["Russian"],
+    "currencies": ["Russian rouble"],
+    "highest": {
+      "name": "Mount Elbrus",
+      "heightM": 5642
+    }
+  },
+  "RW": {
+    "population": {
+      "count": 14569341,
+      "year": 2025
+    },
+    "areaKm2": 26338,
+    "capitals": [
+      {
+        "name": "Kigali",
+        "geonameId": 202061
+      }
+    ],
+    "languages": ["English", "French", "Kinyarwanda", "Swahili"],
+    "currencies": ["Rwandan franc"],
+    "highest": {
+      "name": "Mount Karisimbi",
+      "heightM": 4507
+    }
+  },
+  "KN": {
+    "population": {
+      "count": 46922,
+      "year": 2025
+    },
+    "areaKm2": 271.95,
+    "capitals": [
+      {
+        "name": "Basseterre",
+        "geonameId": 3575551
+      }
+    ],
+    "languages": ["English"],
+    "currencies": ["East Caribbean dollar"],
+    "highest": {
+      "name": "Mount Liamuiga",
+      "heightM": 1156
+    }
+  },
+  "LC": {
+    "population": {
+      "count": 167591,
+      "year": 2023
+    },
+    "areaKm2": 617.0129,
+    "capitals": [
+      {
+        "name": "Castries",
+        "geonameId": 3576812
+      }
+    ],
+    "languages": ["English"],
+    "currencies": ["East Caribbean dollar"],
+    "highest": {
+      "name": "Mount Gimie",
+      "heightM": 952
+    }
+  },
+  "VC": {
+    "population": {
+      "count": 109296,
+      "year": 2023
+    },
+    "areaKm2": 389,
+    "capitals": [
+      {
+        "name": "Kingstown",
+        "geonameId": 3577887
+      }
+    ],
+    "languages": ["English"],
+    "currencies": ["East Caribbean dollar"]
+  },
+  "WS": {
+    "population": {
+      "count": 200010,
+      "year": 2021
+    },
+    "areaKm2": 2842,
+    "capitals": [
+      {
+        "name": "Apia",
+        "geonameId": 4035413
+      }
+    ],
+    "languages": ["English", "Samoan"],
+    "currencies": ["Samoan tala"],
+    "highest": {
+      "name": "Silisili",
+      "heightM": 1858
+    }
+  },
+  "SM": {
+    "population": {
+      "count": 34167,
+      "year": 2026
+    },
+    "areaKm2": 61.2,
+    "capitals": [
+      {
+        "name": "San Marino",
+        "geonameId": 3345302
+      }
+    ],
+    "languages": ["Italian"],
+    "currencies": ["euro"]
+  },
+  "ST": {
+    "areaKm2": 1001,
+    "capitals": [
+      {
+        "name": "São Tomé",
+        "geonameId": 2410763
+      }
+    ],
+    "languages": ["Portuguese"],
+    "currencies": ["São Tomé and Príncipe dobra"],
+    "highest": {
+      "name": "Pico de São Tomé",
+      "heightM": 2024
+    }
+  },
+  "SA": {
+    "areaKm2": 2250000,
+    "capitals": [
+      {
+        "name": "Riyadh",
+        "geonameId": 108410
+      }
+    ],
+    "languages": ["Arabic"],
+    "currencies": ["Saudi riyal"],
+    "highest": {
+      "name": "Jabal Sawda",
+      "heightM": 3207
+    }
+  },
+  "SN": {
+    "population": {
+      "count": 16876720,
+      "year": 2021
+    },
+    "areaKm2": 196722,
+    "capitals": [
+      {
+        "name": "Dakar",
+        "geonameId": 2253354
+      }
+    ],
+    "languages": ["Badyara", "Balanta", "French", "Wolof"],
+    "currencies": ["West African CFA franc"],
+    "highest": {
+      "name": "Népin Cliff",
+      "heightM": 531
+    }
+  },
+  "RS": {
+    "population": {
+      "count": 6605168,
+      "year": 2024
+    },
+    "areaKm2": 88499,
+    "capitals": [
+      {
+        "name": "Belgrade",
+        "geonameId": 792680
+      }
+    ],
+    "languages": ["Serbian"],
+    "currencies": ["Serbian dinar"],
+    "highest": {
+      "name": "Velika Rudoka",
+      "heightM": 2658
+    }
+  },
+  "SC": {
+    "population": {
+      "count": 119773,
+      "year": 2023
+    },
+    "areaKm2": 459,
+    "capitals": [
+      {
+        "name": "Victoria",
+        "geonameId": 241131
+      }
+    ],
+    "languages": ["English", "French", "Seychellois Creole"],
+    "currencies": ["Seychellois rupee"],
+    "highest": {
+      "name": "Morne Seychellois",
+      "heightM": 905
+    }
+  },
+  "SL": {
+    "areaKm2": 71740,
+    "capitals": [
+      {
+        "name": "Freetown",
+        "geonameId": 2409306
+      }
+    ],
+    "languages": ["English", "Krio"],
+    "currencies": ["Sierra Leonean leone"],
+    "highest": {
+      "name": "Mount Bintumani",
+      "heightM": 1945
+    }
+  },
+  "SG": {
+    "population": {
+      "count": 5866139,
+      "year": 2021
+    },
+    "areaKm2": 719.1,
+    "capitals": [
+      {
+        "name": "Singapore",
+        "geonameId": 1880251
+      }
+    ],
+    "languages": ["English", "Malay", "Mandarin Chinese", "Tamil"],
+    "currencies": ["Singapore dollar"],
+    "highest": {
+      "name": "Bukit Timah",
+      "heightM": 164
+    }
+  },
+  "SK": {
+    "population": {
+      "count": 5409407,
+      "year": 2025
+    },
+    "areaKm2": 49033.72,
+    "capitals": [
+      {
+        "name": "Bratislava",
+        "geonameId": 3060972
+      }
+    ],
+    "languages": ["Slovak"],
+    "currencies": ["euro"]
+  },
+  "SI": {
+    "areaKm2": 20271,
+    "capitals": [
+      {
+        "name": "Ljubljana",
+        "geonameId": 3196359
+      }
+    ],
+    "languages": ["Slovene"],
+    "currencies": ["euro"],
+    "highest": {
+      "name": "Triglav",
+      "heightM": 2864
+    }
+  },
+  "SB": {
+    "areaKm2": 28400,
+    "capitals": [
+      {
+        "name": "Honiara",
+        "geonameId": 2108502
+      }
+    ],
+    "languages": ["English"],
+    "currencies": ["Solomon Islands dollar"],
+    "highest": {
+      "name": "Mount Popomanaseu",
+      "heightM": 2335
+    }
+  },
+  "SO": {
+    "areaKm2": 637657,
+    "capitals": [
+      {
+        "name": "Mogadishu",
+        "geonameId": 53654
+      }
+    ],
+    "languages": ["Arabic", "Maay-Maay language", "Somali"],
+    "currencies": ["Somali shilling"],
+    "highest": {
+      "name": "Shimbiris",
+      "heightM": 2460
+    }
+  },
+  "ZA": {
+    "population": {
+      "count": 62027503,
+      "year": 2022
+    },
+    "areaKm2": 1220813,
+    "capitals": [
+      {
+        "name": "Bloemfontein",
+        "geonameId": 1018725
+      },
+      {
+        "name": "Cape Town",
+        "geonameId": 3369157
+      },
+      {
+        "name": "Pretoria",
+        "geonameId": 964137
+      }
+    ],
+    "languages": [
+      "Afrikaans",
+      "English",
+      "Northern Sotho",
+      "Sesotho",
+      "South African Sign Language",
+      "Southern Ndebele",
+      "Swazi",
+      "Tsonga",
+      "Tswana",
+      "Venda",
+      "Xhosa",
+      "Zulu"
+    ],
+    "currencies": ["South African rand"],
+    "highest": {
+      "name": "Mafadi",
+      "heightM": 3450
+    }
+  },
+  "KR": {
+    "areaKm2": 100295,
+    "capitals": [
+      {
+        "name": "Seoul",
+        "geonameId": 1835848
+      }
+    ],
+    "languages": ["Korean", "Korean Sign Language"],
+    "currencies": ["South Korean won"],
+    "highest": {
+      "name": "Hallasan",
+      "heightM": 1947
+    }
+  },
+  "SS": {
+    "areaKm2": 644329,
+    "capitals": [
+      {
+        "name": "Juba",
+        "geonameId": 373303
+      }
+    ],
+    "languages": ["English"],
+    "currencies": ["South Sudanese pound"],
+    "highest": {
+      "name": "Kinyeti",
+      "heightM": 3187
+    }
+  },
+  "ES": {
+    "population": {
+      "count": 48592909,
+      "year": 2024
+    },
+    "areaKm2": 505990,
+    "capitals": [
+      {
+        "name": "Madrid",
+        "geonameId": 6359304
+      }
+    ],
+    "languages": ["Spanish"],
+    "currencies": ["euro"],
+    "highest": {
+      "name": "Teide",
+      "heightM": 3715
+    }
+  },
+  "LK": {
+    "areaKm2": 65610,
+    "capitals": [
+      {
+        "name": "Colombo",
+        "geonameId": 1248991
+      },
+      {
+        "name": "Sri Jayawardenepura Kotte",
+        "geonameId": 1238992
+      }
+    ],
+    "languages": ["Sinhala", "Tamil"],
+    "currencies": ["Sri Lankan rupee"],
+    "highest": {
+      "name": "Pidurutalagala",
+      "heightM": 2524
+    }
+  },
+  "SD": {
+    "areaKm2": 1878000,
+    "capitals": [
+      {
+        "name": "Khartoum",
+        "geonameId": 379252
+      }
+    ],
+    "languages": ["Arabic", "English"],
+    "currencies": ["Sudanese pound"],
+    "highest": {
+      "name": "Deriba Caldera",
+      "heightM": 3042
+    }
+  },
+  "SR": {
+    "areaKm2": 163270,
+    "capitals": [
+      {
+        "name": "Paramaribo",
+        "geonameId": 3383330
+      }
+    ],
+    "languages": ["Dutch"],
+    "currencies": ["Surinamese dollar"],
+    "highest": {
+      "name": "Julianatop",
+      "heightM": 1280
+    }
+  },
+  "SE": {
+    "population": {
+      "count": 10609460,
+      "year": 2025
+    },
+    "areaKm2": 447425.2,
+    "capitals": [
+      {
+        "name": "Stockholm",
+        "geonameId": 2673730
+      }
+    ],
+    "languages": ["Swedish"],
+    "currencies": ["Swedish krona"]
+  },
+  "CH": {
+    "population": {
+      "count": 9104063,
+      "year": 2025
+    },
+    "areaKm2": 41291,
+    "capitals": [
+      {
+        "name": "Bern",
+        "geonameId": 7285212
+      }
+    ],
+    "languages": ["French", "German", "Italian", "Romansh"],
+    "currencies": ["Swiss franc"],
+    "highest": {
+      "name": "Dufourspitze",
+      "heightM": 4634
+    }
+  },
+  "SY": {
+    "population": {
+      "count": 23865423,
+      "year": 2024
+    },
+    "areaKm2": 185180,
+    "capitals": [
+      {
+        "name": "Damascus",
+        "geonameId": 170654
+      }
+    ],
+    "languages": ["Arabic"],
+    "currencies": ["Syrian pound"],
+    "highest": {
+      "name": "Mount Hermon",
+      "heightM": 2814
+    }
+  },
+  "TJ": {
+    "population": {
+      "count": 9504000,
+      "year": 2021
+    },
+    "areaKm2": 143100,
+    "capitals": [
+      {
+        "name": "Dushanbe",
+        "geonameId": 1221873
+      }
+    ],
+    "languages": ["Tajik"],
+    "currencies": ["Tajikistani somoni"],
+    "highest": {
+      "name": "Ismoil Somoni Peak",
+      "heightM": 7495
+    }
+  },
+  "TZ": {
+    "areaKm2": 947303,
+    "capitals": [
+      {
+        "name": "Dodoma",
+        "geonameId": 160196
+      }
+    ],
+    "languages": ["English", "Swahili"],
+    "currencies": ["Tanzanian shilling"],
+    "highest": {
+      "name": "Mount Kibo",
+      "heightM": 5895
+    }
+  },
+  "TH": {
+    "areaKm2": 513119.5,
+    "capitals": [
+      {
+        "name": "Bangkok",
+        "geonameId": 1609348
+      }
+    ],
+    "languages": ["Thai"],
+    "currencies": ["Thai baht"],
+    "highest": {
+      "name": "Doi Inthanon",
+      "heightM": 2565
+    }
+  },
+  "TL": {
+    "population": {
+      "count": 1400638,
+      "year": 2024
+    },
+    "areaKm2": 14918.72,
+    "capitals": [
+      {
+        "name": "Dili",
+        "geonameId": 1645457
+      }
+    ],
+    "languages": ["Portuguese", "Tetum"],
+    "highest": {
+      "name": "Tatamailau",
+      "heightM": 2963
+    }
+  },
+  "TG": {
+    "areaKm2": 56785,
+    "capitals": [
+      {
+        "name": "Lomé",
+        "geonameId": 2365267
+      }
+    ],
+    "languages": ["French"],
+    "currencies": ["West African CFA franc"],
+    "highest": {
+      "name": "Mount Agou",
+      "heightM": 986
+    }
+  },
+  "TO": {
+    "areaKm2": 748.5066,
+    "capitals": [
+      {
+        "name": "Nukuʻalofa",
+        "geonameId": 4032402
+      }
+    ],
+    "languages": ["English", "Tongan"],
+    "currencies": ["Tongan paʻanga"],
+    "highest": {
+      "name": "Kao",
+      "heightM": 1030
+    }
+  },
+  "TT": {
+    "areaKm2": 5128,
+    "capitals": [
+      {
+        "name": "Port of Spain",
+        "geonameId": 3573890
+      }
+    ],
+    "languages": ["English"],
+    "currencies": ["Trinidad and Tobago dollar"],
+    "highest": {
+      "name": "El Cerro del Aripo",
+      "heightM": 940
+    }
+  },
+  "TN": {
+    "areaKm2": 163610,
+    "capitals": [
+      {
+        "name": "Tunis",
+        "geonameId": 2464470
+      }
+    ],
+    "languages": ["Arabic"],
+    "currencies": ["Tunisian dinar"],
+    "highest": {
+      "name": "Jebel ech Chambi",
+      "heightM": 1544
+    }
+  },
+  "TR": {
+    "population": {
+      "count": 85372377,
+      "year": 2023
+    },
+    "areaKm2": 783562,
+    "capitals": [
+      {
+        "name": "Ankara",
+        "geonameId": 323786
+      }
+    ],
+    "languages": ["Turkish"],
+    "currencies": ["Turkish lira"],
+    "highest": {
+      "name": "Mount Ararat",
+      "heightM": 5137
+    }
+  },
+  "TM": {
+    "population": {
+      "count": 6117933,
+      "year": 2021
+    },
+    "areaKm2": 491210,
+    "capitals": [
+      {
+        "name": "Ashgabat",
+        "geonameId": 162183
+      }
+    ],
+    "languages": ["Turkmen"],
+    "currencies": ["Turkmenistani manat"],
+    "highest": {
+      "name": "Aýrybaba",
+      "heightM": 3139
+    }
+  },
+  "TV": {
+    "population": {
+      "count": 10643,
+      "year": 2022
+    },
+    "areaKm2": 25.63,
+    "capitals": [
+      {
+        "name": "Funafuti",
+        "geonameId": 2110394
+      }
+    ],
+    "languages": ["English", "Tuvaluan"],
+    "highest": {
+      "name": "Niulakita",
+      "heightM": 5
+    }
+  },
+  "UG": {
+    "population": {
+      "count": 47123531,
+      "year": 2021
+    },
+    "areaKm2": 241038,
+    "capitals": [
+      {
+        "name": "Kampala",
+        "geonameId": 232422
+      }
+    ],
+    "languages": ["English", "Swahili"],
+    "currencies": ["Ugandan shilling"],
+    "highest": {
+      "name": "Mount Stanley",
+      "heightM": 5109
+    }
+  },
+  "UA": {
+    "population": {
+      "count": 41167335,
+      "year": 2022
+    },
+    "areaKm2": 603550,
+    "capitals": [
+      {
+        "name": "Kyiv",
+        "geonameId": 703448
+      }
+    ],
+    "languages": ["Ukrainian"],
+    "currencies": ["Ukrainian hryvnia"],
+    "highest": {
+      "name": "Hoverla",
+      "heightM": 2061
+    }
+  },
+  "AE": {
+    "population": {
+      "count": 9890400,
+      "year": 2020
+    },
+    "areaKm2": 83600,
+    "capitals": [
+      {
+        "name": "Abu Dhabi",
+        "geonameId": 292968
+      }
+    ],
+    "languages": ["Arabic"],
+    "currencies": ["UAE dirham"],
+    "highest": {
+      "name": "Jebel Jais",
+      "heightM": 1911
+    }
+  },
+  "GB": {
+    "population": {
+      "count": 67326569,
+      "year": 2021
+    },
+    "areaKm2": 242495,
+    "capitals": [
+      {
+        "name": "London",
+        "geonameId": 2643743
+      }
+    ],
+    "languages": ["English"],
+    "currencies": ["British pound"]
+  },
+  "US": {
+    "population": {
+      "count": 340110988,
+      "year": 2024
+    },
+    "areaKm2": 9833517,
+    "capitals": [
+      {
+        "name": "Washington, D.C.",
+        "geonameId": 11789030
+      }
+    ],
+    "languages": ["Carolinian", "Chamorro", "Hawaiian", "Samoan", "Spanish"],
+    "currencies": ["US dollar"],
+    "highest": {
+      "name": "Denali",
+      "heightM": 6190
+    }
+  },
+  "UY": {
+    "population": {
+      "count": 3444263,
+      "year": 2023
+    },
+    "areaKm2": 176215,
+    "capitals": [
+      {
+        "name": "Montevideo",
+        "geonameId": 3441575
+      }
+    ],
+    "currencies": ["Uruguayan peso"],
+    "highest": {
+      "name": "Cerro Catedral",
+      "heightM": 514
+    }
+  },
+  "UZ": {
+    "population": {
+      "count": 34915100,
+      "year": 2021
+    },
+    "areaKm2": 448978,
+    "capitals": [
+      {
+        "name": "Tashkent",
+        "geonameId": 1484839
+      }
+    ],
+    "languages": ["Karakalpak", "Uzbek"],
+    "currencies": ["Uzbek som"],
+    "highest": {
+      "name": "Khazret Sultan",
+      "heightM": 4643
+    }
+  },
+  "VU": {
+    "population": {
+      "count": 300019,
+      "year": 2020
+    },
+    "areaKm2": 12190,
+    "capitals": [
+      {
+        "name": "Port Vila",
+        "geonameId": 2135171
+      }
+    ],
+    "languages": ["Bislama", "English", "French"],
+    "currencies": ["Vanuatu vatu"],
+    "highest": {
+      "name": "Mount Tabwemasana",
+      "heightM": 1879
+    }
+  },
+  "VA": {
+    "population": {
+      "count": 949,
+      "year": 2024
+    },
+    "areaKm2": 0.44,
+    "capitals": [
+      {
+        "name": "Vatican City",
+        "geonameId": 3164670
+      }
+    ],
+    "languages": ["Italian", "Latin"],
+    "currencies": ["euro"],
+    "highest": {
+      "name": "Vatican Hill",
+      "heightM": 75
+    }
+  },
+  "VE": {
+    "population": {
+      "count": 31250306,
+      "year": 2024
+    },
+    "areaKm2": 912050,
+    "capitals": [
+      {
+        "name": "Caracas",
+        "geonameId": 3646738
+      }
+    ],
+    "languages": ["Spanish", "Venezuelan Sign Language"],
+    "currencies": ["Venezuelan bolívar"],
+    "highest": {
+      "name": "Pico Bolívar",
+      "heightM": 4978
+    }
+  },
+  "VN": {
+    "areaKm2": 331690,
+    "capitals": [
+      {
+        "name": "Hanoi",
+        "geonameId": 1581130
+      }
+    ],
+    "languages": ["Vietnamese"],
+    "currencies": ["Vietnamese dong"]
+  },
+  "YE": {
+    "areaKm2": 455503,
+    "capitals": [
+      {
+        "name": "Aden",
+        "geonameId": 415189
+      },
+      {
+        "name": "Sanaa",
+        "geonameId": 71137
+      }
+    ],
+    "languages": ["Arabic"],
+    "currencies": ["Yemeni rial"],
+    "highest": {
+      "name": "Jabal an Nabi Shu'ayb",
+      "heightM": 3666
+    }
+  },
+  "ZM": {
+    "population": {
+      "count": 19610769,
+      "year": 2022
+    },
+    "areaKm2": 752618,
+    "capitals": [
+      {
+        "name": "Lusaka",
+        "geonameId": 909137
+      }
+    ],
+    "languages": ["English"],
+    "currencies": ["Zambian kwacha"],
+    "highest": {
+      "name": "Mafinga Central",
+      "heightM": 2339
+    }
+  },
+  "ZW": {
+    "population": {
+      "count": 15178979,
+      "year": 2022
+    },
+    "areaKm2": 390757,
+    "capitals": [
+      {
+        "name": "Harare",
+        "geonameId": 890298
+      }
+    ],
+    "languages": [
+      "Barwe",
+      "Chichewa",
+      "English",
+      "Kalanga",
+      "Khoisan",
+      "Nambya",
+      "Ndau",
+      "Northern Ndebele",
+      "Sesotho",
+      "Shona",
+      "Tonga",
+      "Tsonga",
+      "Tswana",
+      "Venda",
+      "Xhosa",
+      "Zimbabwe Sign Language"
+    ],
+    "currencies": [
+      "Australian dollar",
+      "British pound",
+      "Chinese yuan",
+      "euro",
+      "Indian rupee",
+      "Japanese yen",
+      "South African rand",
+      "US dollar",
+      "Zimbabwean dollar (1980–2008)",
+      "Zimbabwean dollar (2008)",
+      "Zimbabwean dollar (2009–2024)",
+      "Zimbabwean gold",
+      "ZWN"
+    ],
+    "highest": {
+      "name": "Mount Nyangani",
+      "heightM": 2592
+    }
+  },
+  "AX": {
+    "population": {
+      "count": 30836,
+      "year": 2025
+    },
+    "areaKm2": 1582.93,
+    "capitals": [
+      {
+        "name": "Mariehamn",
+        "geonameId": 3041733
+      }
+    ],
+    "languages": ["Swedish"],
+    "currencies": ["euro"],
+    "highest": {
+      "name": "Orrdalsklint",
+      "heightM": 127
+    }
+  },
+  "AS": {
+    "population": {
+      "count": 49710,
+      "year": 2020
+    },
+    "areaKm2": 199,
+    "capitals": [
+      {
+        "name": "Pago Pago",
+        "geonameId": 5881576
+      }
+    ],
+    "languages": ["English", "Samoan"],
+    "currencies": ["US dollar"],
+    "highest": {
+      "name": "Lata Mountain",
+      "heightM": 963
+    }
+  },
+  "AI": {
+    "population": {
+      "count": 16293,
+      "year": 2025
+    },
+    "areaKm2": 97.55,
+    "capitals": [
+      {
+        "name": "The Valley",
+        "geonameId": 3573374
+      }
+    ],
+    "languages": ["English"],
+    "currencies": ["East Caribbean dollar"]
+  },
+  "AW": {
+    "population": {
+      "count": 106739,
+      "year": 2022
+    },
+    "areaKm2": 193,
+    "capitals": [
+      {
+        "name": "Oranjestad",
+        "geonameId": 3577154
+      }
+    ],
+    "languages": ["Dutch", "Papiamento"],
+    "currencies": ["Aruban florin"],
+    "highest": {
+      "name": "Mount Jamanota",
+      "heightM": 188
+    }
+  },
+  "BM": {
+    "population": {
+      "count": 63179,
+      "year": 2024
+    },
+    "areaKm2": 53,
+    "capitals": [
+      {
+        "name": "Hamilton",
+        "geonameId": 3573198
+      }
+    ],
+    "languages": ["English"],
+    "currencies": ["Bermudian dollar"]
+  },
+  "IO": {
+    "areaKm2": 60,
+    "languages": ["English"],
+    "currencies": ["British pound", "US dollar"]
+  },
+  "VG": {
+    "population": {
+      "count": 39369,
+      "year": 2023
+    },
+    "areaKm2": 153,
+    "capitals": [
+      {
+        "name": "Road Town",
+        "geonameId": 3577430
+      }
+    ],
+    "languages": ["English"],
+    "currencies": ["US dollar"]
+  },
+  "BQ": {
+    "population": {
+      "count": 29418,
+      "year": 2023
+    },
+    "areaKm2": 322,
+    "languages": ["Dutch", "English", "Papiamento"],
+    "currencies": ["US dollar"]
+  },
+  "KY": {
+    "population": {
+      "count": 88833,
+      "year": 2024
+    },
+    "areaKm2": 262,
+    "capitals": [
+      {
+        "name": "George Town",
+        "geonameId": 3580661
+      }
+    ],
+    "languages": ["English"],
+    "currencies": ["Cayman Islands dollar"]
+  },
+  "CX": {
+    "population": {
+      "count": 1692,
+      "year": 2021
+    },
+    "areaKm2": 135,
+    "capitals": [
+      {
+        "name": "Flying Fish Cove",
+        "geonameId": 2078127
+      }
+    ],
+    "languages": ["English"],
+    "currencies": ["Australian dollar"]
+  },
+  "CC": {
+    "population": {
+      "count": 602,
+      "year": 2021
+    },
+    "areaKm2": 14,
+    "capitals": [
+      {
+        "name": "West Island",
+        "geonameId": 1547351
+      }
+    ],
+    "languages": ["English"],
+    "currencies": ["Australian dollar"]
+  },
+  "CK": {
+    "population": {
+      "count": 14222,
+      "year": 2023
+    },
+    "areaKm2": 240,
+    "capitals": [
+      {
+        "name": "Avarua",
+        "geonameId": 4035715
+      }
+    ],
+    "languages": ["Cook Islands Maori", "English"],
+    "highest": {
+      "name": "Te Manga",
+      "heightM": 652
+    }
+  },
+  "CW": {
+    "population": {
+      "count": 152849,
+      "year": 2023
+    },
+    "areaKm2": 444,
+    "capitals": [
+      {
+        "name": "Willemstad",
+        "geonameId": 3513090
+      }
+    ],
+    "languages": ["Dutch", "English", "Papiamento"],
+    "currencies": ["Caribbean guilder"]
+  },
+  "FK": {
+    "population": {
+      "count": 3662,
+      "year": 2021
+    },
+    "areaKm2": 12173,
+    "capitals": [
+      {
+        "name": "Stanley",
+        "geonameId": 3426691
+      }
+    ],
+    "languages": ["English"],
+    "currencies": ["Falkland Islands pound"],
+    "highest": {
+      "name": "Mount Usborne",
+      "heightM": 705
+    }
+  },
+  "FO": {
+    "population": {
+      "count": 54149,
+      "year": 2023
+    },
+    "areaKm2": 1399,
+    "capitals": [
+      {
+        "name": "Tórshavn",
+        "geonameId": 2611396
+      }
+    ],
+    "languages": ["Danish", "Faroese"],
+    "highest": {
+      "name": "Slættaratindur",
+      "heightM": 880
+    }
+  },
+  "GF": {
+    "population": {
+      "count": 300343,
+      "year": 2025
+    },
+    "areaKm2": 83534,
+    "capitals": [
+      {
+        "name": "Cayenne",
+        "geonameId": 3382160
+      }
+    ],
+    "languages": ["French", "Guianan Creole"],
+    "currencies": ["euro"],
+    "highest": {
+      "name": "Bellevue de l'Inini",
+      "heightM": 831
+    }
+  },
+  "PF": {
+    "population": {
+      "count": 278786,
+      "year": 2022
+    },
+    "areaKm2": 4167,
+    "capitals": [
+      {
+        "name": "Papeete",
+        "geonameId": 4033936
+      }
+    ],
+    "languages": ["French"],
+    "currencies": ["CFP franc"],
+    "highest": {
+      "name": "Mont Orohena",
+      "heightM": 2241
+    }
+  },
+  "TF": {
+    "areaKm2": 7829,
+    "capitals": [
+      {
+        "name": "Port-aux-Français",
+        "geonameId": 1546102
+      }
+    ],
+    "languages": ["French"],
+    "currencies": ["euro"],
+    "highest": {
+      "name": "Mont Ross",
+      "heightM": 1850
+    }
+  },
+  "GL": {
+    "population": {
+      "count": 56609,
+      "year": 2023
+    },
+    "areaKm2": 2166086,
+    "capitals": [
+      {
+        "name": "Nuuk",
+        "geonameId": 3421319
+      }
+    ],
+    "languages": ["Greenlandic"],
+    "currencies": ["Danish krone"],
+    "highest": {
+      "name": "Gunnbjørn Fjeld",
+      "heightM": 3694
+    }
+  },
+  "GP": {
+    "population": {
+      "count": 386754,
+      "year": 2025
+    },
+    "areaKm2": 1628,
+    "capitals": [
+      {
+        "name": "Basse-Terre",
+        "geonameId": 3579732
+      }
+    ],
+    "currencies": ["euro"],
+    "highest": {
+      "name": "Soufrière",
+      "heightM": 1467
+    }
+  },
+  "GU": {
+    "population": {
+      "count": 153836,
+      "year": 2020
+    },
+    "areaKm2": 544,
+    "capitals": [
+      {
+        "name": "Hagåtña",
+        "geonameId": 4044012
+      }
+    ],
+    "languages": ["Chamorro", "English"],
+    "currencies": ["US dollar"]
+  },
+  "GG": {
+    "population": {
+      "count": 67787,
+      "year": 2024
+    },
+    "areaKm2": 78,
+    "capitals": [
+      {
+        "name": "Saint Peter Port",
+        "geonameId": 6417228
+      }
+    ],
+    "languages": ["English"]
+  },
+  "HM": {
+    "areaKm2": 368,
+    "languages": ["English"],
+    "currencies": ["Australian dollar"],
+    "highest": {
+      "name": "Mawson Peak",
+      "heightM": 2745
+    }
+  },
+  "HK": {
+    "population": {
+      "count": 7413070,
+      "year": 2021
+    },
+    "languages": ["Mandarin Chinese"],
+    "currencies": ["Hong Kong dollar"],
+    "highest": {
+      "name": "Tai Mo Shan",
+      "heightM": 957
+    }
+  },
+  "IM": {
+    "population": {
+      "count": 84523,
+      "year": 2024
+    },
+    "areaKm2": 572,
+    "capitals": [
+      {
+        "name": "Douglas",
+        "geonameId": 3042237
+      }
+    ],
+    "languages": ["English", "Manx"],
+    "highest": {
+      "name": "Snaefell",
+      "heightM": 621
+    }
+  },
+  "JE": {
+    "population": {
+      "count": 103267,
+      "year": 2021
+    },
+    "areaKm2": 118.2,
+    "capitals": [
+      {
+        "name": "Saint Helier",
+        "geonameId": 3042091
+      }
+    ],
+    "languages": ["English", "Jèrriais", "Jersey Legal French"]
+  },
+  "XK": {
+    "population": {
+      "count": 1586659,
+      "year": 2024
+    },
+    "areaKm2": 10909,
+    "capitals": [
+      {
+        "name": "Pristina",
+        "geonameId": 786714
+      }
+    ],
+    "languages": ["Albanian", "Serbian"],
+    "currencies": ["euro"],
+    "highest": {
+      "name": "Gjeravica",
+      "heightM": 2656
+    }
+  },
+  "MO": {
+    "population": {
+      "count": 682100,
+      "year": 2021
+    },
+    "areaKm2": 118.4,
+    "languages": ["Cantonese", "Mandarin Chinese", "Portuguese"],
+    "currencies": ["Hong Kong dollar", "Macanese pataca"],
+    "highest": {
+      "name": "Alto de Coloane",
+      "heightM": 171
+    }
+  },
+  "MQ": {
+    "population": {
+      "count": 359413,
+      "year": 2025
+    },
+    "areaKm2": 1128,
+    "capitals": [
+      {
+        "name": "Fort-de-France",
+        "geonameId": 6690660
+      }
+    ],
+    "currencies": ["euro"],
+    "highest": {
+      "name": "Mount Pelée",
+      "heightM": 1397
+    }
+  },
+  "YT": {
+    "population": {
+      "count": 320901,
+      "year": 2024
+    },
+    "areaKm2": 374,
+    "capitals": [
+      {
+        "name": "Mamoudzou",
+        "geonameId": 921815
+      }
+    ],
+    "languages": ["Bushi", "French", "Maore"],
+    "currencies": ["euro"],
+    "highest": {
+      "name": "Benara",
+      "heightM": 660
+    }
+  },
+  "MS": {
+    "population": {
+      "count": 5440,
+      "year": 2023
+    },
+    "areaKm2": 102,
+    "capitals": [
+      {
+        "name": "Brades",
+        "geonameId": 7266440
+      },
+      {
+        "name": "Plymouth",
+        "geonameId": 3578069
+      }
+    ],
+    "languages": ["English"],
+    "currencies": ["East Caribbean dollar"]
+  },
+  "NC": {
+    "areaKm2": 18576,
+    "capitals": [
+      {
+        "name": "Nouméa",
+        "geonameId": 2139521
+      }
+    ],
+    "languages": ["French"],
+    "currencies": ["CFP franc"]
+  },
+  "NU": {
+    "population": {
+      "count": 1821,
+      "year": 2025
+    },
+    "areaKm2": 260,
+    "capitals": [
+      {
+        "name": "Alofi",
+        "geonameId": 4036284
+      }
+    ],
+    "languages": ["English", "Niuean"],
+    "highest": {
+      "name": "Niue Highest Point",
+      "heightM": 68
+    }
+  },
+  "NF": {
+    "population": {
+      "count": 2188,
+      "year": 2021
+    },
+    "areaKm2": 34.6,
+    "capitals": [
+      {
+        "name": "Kingston",
+        "geonameId": 2161314
+      }
+    ],
+    "languages": ["English", "Norfuk"],
+    "currencies": ["Australian dollar"]
+  },
+  "northern-cyprus": {
+    "population": {
+      "count": 489308,
+      "year": 2024
+    },
+    "areaKm2": 3355,
+    "capitals": [
+      {
+        "name": "North Nicosia"
+      }
+    ],
+    "languages": ["Turkish"],
+    "currencies": ["Turkish lira"]
+  },
+  "MP": {
+    "population": {
+      "count": 47329,
+      "year": 2020
+    },
+    "areaKm2": 464,
+    "capitals": [
+      {
+        "name": "Saipan",
+        "geonameId": 7828758
+      }
+    ],
+    "languages": ["Carolinian", "Chamorro", "English"],
+    "currencies": ["US dollar"]
+  },
+  "PN": {
+    "areaKm2": 46.5,
+    "capitals": [
+      {
+        "name": "Adamstown",
+        "geonameId": 4030723
+      }
+    ],
+    "languages": ["English", "Pitkern"]
+  },
+  "PR": {
+    "population": {
+      "count": 3285874,
+      "year": 2020
+    },
+    "areaKm2": 9104,
+    "capitals": [
+      {
+        "name": "San Juan",
+        "geonameId": 4568127
+      }
+    ],
+    "languages": ["English", "Spanish"],
+    "currencies": ["US dollar"],
+    "highest": {
+      "name": "Cerro de Punta",
+      "heightM": 1338
+    }
+  },
+  "RE": {
+    "population": {
+      "count": 901673,
+      "year": 2025
+    },
+    "areaKm2": 2512,
+    "capitals": [
+      {
+        "name": "Saint-Denis",
+        "geonameId": 935264
+      }
+    ],
+    "languages": ["French"],
+    "currencies": ["euro"],
+    "highest": {
+      "name": "Piton des Neiges",
+      "heightM": 3070
+    }
+  },
+  "BL": {
+    "areaKm2": 25,
+    "capitals": [
+      {
+        "name": "Gustavia",
+        "geonameId": 3579132
+      }
+    ],
+    "languages": ["French"],
+    "currencies": ["euro"],
+    "highest": {
+      "name": "Morne du Vitet",
+      "heightM": 286
+    }
+  },
+  "SH": {
+    "areaKm2": 394,
+    "capitals": [
+      {
+        "name": "Jamestown",
+        "geonameId": 3370903
+      }
+    ],
+    "languages": ["English"],
+    "currencies": ["British pound", "Saint Helena pound"],
+    "highest": {
+      "name": "Queen Mary's Peak",
+      "heightM": 2062
+    }
+  },
+  "MF": {
+    "population": {
+      "count": 32358,
+      "year": 2020
+    },
+    "areaKm2": 56,
+    "capitals": [
+      {
+        "name": "Marigot",
+        "geonameId": 3578851
+      }
+    ],
+    "languages": ["French"],
+    "currencies": ["euro"],
+    "highest": {
+      "name": "Pic Paradis",
+      "heightM": 424
+    }
+  },
+  "PM": {
+    "areaKm2": 242,
+    "capitals": [
+      {
+        "name": "Saint-Pierre",
+        "geonameId": 3424934
+      }
+    ],
+    "languages": ["French"],
+    "currencies": ["euro"],
+    "highest": {
+      "name": "Morne de la Grande Montagne",
+      "heightM": 240
+    }
+  },
+  "SX": {
+    "population": {
+      "count": 43847,
+      "year": 2020
+    },
+    "areaKm2": 34,
+    "capitals": [
+      {
+        "name": "Philipsburg",
+        "geonameId": 3513392
+      }
+    ],
+    "languages": ["Dutch", "English"],
+    "currencies": ["Caribbean guilder"]
+  },
+  "somaliland": {
+    "population": {
+      "count": 6500000,
+      "year": 2024
+    },
+    "areaKm2": 177000,
+    "capitals": [
+      {
+        "name": "Hargeisa",
+        "geonameId": 57289
+      }
+    ],
+    "languages": ["Arabic", "English", "Somali"],
+    "highest": {
+      "name": "Shimbiris",
+      "heightM": 2460
+    }
+  },
+  "GS": {
+    "areaKm2": 4066,
+    "capitals": [
+      {
+        "name": "King Edward Point",
+        "geonameId": 3426414
+      }
+    ],
+    "languages": ["English"],
+    "currencies": ["British pound"],
+    "highest": {
+      "name": "Mount Paget",
+      "heightM": 2934
+    }
+  },
+  "SJ": {
+    "population": {
+      "count": 2905,
+      "year": 2022
+    },
+    "areaKm2": 61399,
+    "languages": ["Norwegian"],
+    "currencies": ["Norwegian krone"],
+    "highest": {
+      "name": "Newtontoppen",
+      "heightM": 1713
+    }
+  },
+  "TW": {
+    "population": {
+      "count": 23262544,
+      "year": 2026
+    },
+    "areaKm2": 36197,
+    "capitals": [
+      {
+        "name": "Taipei",
+        "geonameId": 1668341
+      }
+    ],
+    "languages": [
+      "Amis",
+      "Atayal",
+      "Bunun",
+      "Kanakanavu",
+      "Kavalan",
+      "Kinmen dialect",
+      "Matsu dialect",
+      "Paiwan",
+      "Puyuma",
+      "Rukai",
+      "Saaroa",
+      "Saisiyat",
+      "Sakizaya",
+      "Seediq",
+      "Standard Taiwanese Mandarin",
+      "Taiwanese Hakka",
+      "Taiwanese Hokkien",
+      "Taiwanese Sign Language",
+      "Truku",
+      "Tsou",
+      "Wuqiu dialect",
+      "Yami"
+    ],
+    "currencies": ["New Taiwan dollar"],
+    "highest": {
+      "name": "Yushan Main Peak",
+      "heightM": 3952
+    }
+  },
+  "TK": {
+    "areaKm2": 12.2,
+    "languages": ["English", "Tokelauan"],
+    "currencies": ["New Zealand dollar"]
+  },
+  "TC": {
+    "population": {
+      "count": 44542,
+      "year": 2020
+    },
+    "areaKm2": 417,
+    "capitals": [
+      {
+        "name": "Cockburn Town",
+        "geonameId": 3576994
+      }
+    ],
+    "languages": ["English"],
+    "currencies": ["US dollar"],
+    "highest": {
+      "name": "Blue Hills",
+      "heightM": 49
+    }
+  },
+  "VI": {
+    "population": {
+      "count": 87146,
+      "year": 2020
+    },
+    "capitals": [
+      {
+        "name": "Charlotte Amalie",
+        "geonameId": 4795467
+      }
+    ],
+    "languages": ["English"],
+    "currencies": ["US dollar"],
+    "highest": {
+      "name": "Crown Mountain",
+      "heightM": 473
+    }
+  },
+  "WF": {
+    "areaKm2": 142,
+    "capitals": [
+      {
+        "name": "Mata-Utu",
+        "geonameId": 4034821
+      }
+    ],
+    "languages": ["French", "Futunan", "Wallisian"],
+    "currencies": ["CFP franc"]
+  },
+  "EH": {
+    "population": {
+      "count": 612000,
+      "year": 2021
+    },
+    "areaKm2": 266000,
+    "languages": ["Arabic"]
+  }
+}

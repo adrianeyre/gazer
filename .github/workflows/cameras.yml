@@ -1,0 +1,41 @@
+name: Check the cameras
+
+# NASA can move a stream, and NOAA a picture, without telling anyone (PRD 5.7). `docs/architecture.md`
+# says what to do when this opens an issue.
+on:
+  schedule:
+    - cron: '47 7 * * *' # Every day, 07:47 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+# One at a time, so that none misses the count of another.
+concurrency:
+  group: cameras
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version-file: .node-version
+          package-manager-cache: false
+      # How many times in a row each camera has failed. A cache cannot be changed, so every run makes a
+      # new one, and starts from the latest.
+      - uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: camera-failures.json
+          key: camera-failures-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: camera-failures-
+      # It uses only what comes with Node.js, so nothing needs installing.
+      - run: node scripts/check-cameras.ts --report camera-failures.json
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}

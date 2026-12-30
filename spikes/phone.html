@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Record a phone</title>
+    <style>
+      :root {
+        color-scheme: dark;
+      }
+      body {
+        max-width: 45rem;
+        margin: 0 auto;
+        padding: 1rem;
+        font:
+          1rem/1.5 system-ui,
+          sans-serif;
+      }
+      button,
+      input {
+        padding: 0.6rem 1rem;
+        font: inherit;
+      }
+      pre {
+        white-space: pre-wrap;
+        overflow-wrap: anywhere;
+        user-select: all;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Record a phone</h1>
+      <p>
+        Records what a phone’s sensors say, for the tests of pointing it (#40). This page is not
+        part of the site. The recording holds angles, times and the browser’s name, and stays on the
+        phone until you copy it.
+      </p>
+      <ol>
+        <li>Press “Start”, and allow motion sensors if asked.</li>
+        <li>
+          Hold the phone as the box says and press “Record”. Keep it still for 2 seconds, or move it
+          as described.
+        </li>
+        <li>Do the same for each pose, all facing the same landmark. Then press “Copy”.</li>
+      </ol>
+      <p><button id="start" type="button">Start</button></p>
+      <pre id="now" role="status">Not started</pre>
+      <p>
+        <label for="pose">What you are doing</label><br />
+        <input id="pose" list="poses" size="34" value="Upright, at the landmark" />
+        <datalist id="poses">
+          <option value="Upright, at the landmark"></option>
+          <option value="Tilted up 30 degrees"></option>
+          <option value="Tilted up 60 degrees"></option>
+          <option value="Leaning 30 degrees to the left"></option>
+          <option value="Top to the left, at the landmark"></option>
+          <option value="Top to the right, at the landmark"></option>
+          <option value="Flat, top towards the landmark"></option>
+          <option value="Sweeping from the landmark to straight up"></option>
+        </datalist>
+      </p>
+      <p>
+        <button id="record" type="button" disabled>Record</button>
+        <button id="copy" type="button" disabled>Copy</button>
+      </p>
+      <pre id="recording">Nothing recorded yet</pre>
+    </main>
+    <script type="module" src="./phone.ts"></script>
+  </body>
+</html>

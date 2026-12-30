@@ -1,0 +1,17 @@
+# Gazer
+
+> A free, live 3D map of the sky above any place: satellites, the Sun, the Moon, planets, stars and constellations. It runs in the browser, with no account, and no adverts or cookies of its own.
+
+- Site: https://gazer.adrianeyre.co.uk/
+- Code and documents: https://github.com/adrianeyre/gazer
+
+What it does:
+
+- Shows the sky above any place, at any time from 1900 to 2100
+- Shows where the International Space Station and other satellites are now, from CelesTrak's orbits
+- Lists when satellites should be visible in the next 7 days
+- Shows the Sun, the Moon, the planets and satellites close up in 3D, with facts and sources
+- Shows NASA's live video from the International Space Station, and the latest pictures of the Earth from the GOES weather satellites
+- Works offline after one visit, except for new orbits
+
+It is not for navigation or anything where safety matters.

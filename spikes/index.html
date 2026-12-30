@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Gazer spikes</title>
+    <style>
+      :root {
+        color-scheme: dark;
+      }
+      body {
+        max-width: 45rem;
+        margin: 0 auto;
+        padding: 1rem;
+        font:
+          1rem/1.5 system-ui,
+          sans-serif;
+      }
+      button {
+        padding: 0.6rem 1rem;
+        font: inherit;
+      }
+      pre {
+        overflow-x: auto;
+        user-select: all;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Gazer spikes</h1>
+      <p>
+        Tests for milestone 1, seen from Greenwich. This page is not part of the site. The browser
+        gets its data straight from <a href="https://celestrak.org">CelesTrak</a> and AvioADSB.
+      </p>
+      <h2>Where the ISS is now</h2>
+      <pre id="iss">Loading</pre>
+      <h2>Aircraft near Greenwich</h2>
+      <p><button id="ask-aircraft" type="button">Ask for aircraft</button></p>
+      <pre id="aircraft" role="status">Not asked yet</pre>
+      <p>
+        Data: <a href="https://avioadsb.org">AvioADSB</a> (<a
+          href="https://creativecommons.org/licenses/by-nc/4.0/"
+          >CC BY-NC 4.0</a
+        >), shortened.
+      </p>
+      <h2>Time to work out satellite positions</h2>
+      <p>Downloads the full catalogue, about 1 MB, and takes about 20 seconds.</p>
+      <p><button id="measure" type="button">Measure</button></p>
+      <pre id="benchmark" role="status">Not measured yet</pre>
+    </main>
+    <script type="module" src="./page.ts"></script>
+  </body>
+</html>

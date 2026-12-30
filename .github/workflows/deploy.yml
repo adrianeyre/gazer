@@ -1,0 +1,57 @@
+name: Deploy
+
+# "Release" runs it after every push to main, so that the site shows the version it just made.
+on:
+  workflow_call:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+# One at a time. A deployment that has started is left to finish.
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    # Off until the repository is public and its variable DEPLOY_SITE is `true` (CONTRIBUTING.md).
+    if: ${{ !github.event.repository.private && vars.DEPLOY_SITE == 'true' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      # To read the settings of the Pages site.
+      pages: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          # The release adds a commit to what was pushed.
+          ref: main
+          persist-credentials: false
+      - uses: ./.github/actions/setup
+      # From CelesTrak, or else from the live site. Without either, the site still works, because
+      # visitors get their own from CelesTrak.
+      - name: Copy the fallback orbital data
+        run: pnpm copy-orbital-data
+        continue-on-error: true
+        timeout-minutes: 3
+      - run: pnpm build:public
+      - uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6.0.0
+      - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
+        with:
+          path: dist-public
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1

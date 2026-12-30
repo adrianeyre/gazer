@@ -1,0 +1,13 @@
+node_modules/
+dist/
+dist-public/
+dist-performance/
+coverage/
+# Made by scripts/copy-orbital-data.ts for each deploy.
+public/orbital-data/
+.env
+.env.*
+*.local
+*.pem
+*.key
+.DS_Store
