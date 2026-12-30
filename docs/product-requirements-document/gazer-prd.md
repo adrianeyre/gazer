@@ -199,7 +199,7 @@ Checked on 2026-12-29 ([results](../spikes/sources-from-a-browser.md)):
 
 | Source | Role | Findings |
 |---|---|---|
-| **AvioADSB** | Used, once they agree | Allows browser requests with no key. Per visitor's network: 1 request per 10 seconds and 100 a day, within 100 nautical miles of a point. "Personal projects, education and research", so a public site needs their agreement. Data is CC BY-NC 4.0, with a credit and link. |
+| **AvioADSB** | Used | Allows browser requests with no key. Per visitor's network: 1 request per 10 seconds and 100 a day, within 100 nautical miles of a point. "Personal projects, education and research", so whether a public site counts is still to be confirmed. Data is CC BY-NC 4.0, with a credit and link. |
 | **FlyItalyADSB** | Possible backup | Appears to allow browser requests, but needs a free key, which anyone could copy from a public page. 30 requests a minute and 300,000 a month per key. |
 | **airplanes.live** | Not used | Allows browser requests, but only with a key. The plans found start at $25 a month. |
 | **adsb.lol, adsb.fi** | Not used | No CORS header, so a browser cannot use them. |
@@ -213,7 +213,7 @@ Requirements:
 - Honour `Retry-After`, and back off exponentially on errors or 429s.
 - Show a clear "planes delayed/unavailable" status instead of silent failure. "Delayed" means that a request failed and the last update is over 75 seconds old. When the day's requests are used up, planes disappear and the message says when they return. The rest of the sky keeps working.
 - **Quota is the main limit.** Each visitor uses their own network's quota, so more visitors do not use it up for each other, but people on one network share it.
-- **Permission comes first.** AvioADSB's terms forbid getting round limits by "distributing requests across networks", so ask whether visitors each using their own quota is acceptable. Planes stay off the public site until AvioADSB agrees. If neither source agrees, Gazer launches without planes. One setting, `hasPlanes` in `src/data/public-site.ts`, puts them on the public site. Routes have their own, `hasRoutes` (5.5).
+- **Permission is still to be confirmed.** AvioADSB's terms forbid getting round limits by "distributing requests across networks", so ask whether visitors each using their own quota is acceptable. The owner put planes on the public site on 2026-12-30, before an answer ([ADR-0007](../architectural-decision-record/0007-fetch-live-data-in-the-browser.md)). One setting, `hasPlanes` in `src/data/public-site.ts`, takes them off again if AvioADSB objects. A notice says once whose the planes are and that they run out each day. Routes have their own, `hasRoutes` (5.5).
 
 ### 5.2 Satellites (straight from CelesTrak, kept for 2 hours)
 

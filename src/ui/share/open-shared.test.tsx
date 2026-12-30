@@ -6,7 +6,7 @@ import { updateTracks } from '../../data/aircraft/aircraft-track.ts'
 import { readCities } from '../../data/cities/cities.ts'
 import type { SkyObject } from '../../scene/sky-object.ts'
 import { useAimStore } from '../../store/aim-store.ts'
-import { useAircraftStore } from '../../store/aircraft-store.ts'
+import { startAircraft, useAircraftStore } from '../../store/aircraft-store.ts'
 import { useCityStore } from '../../store/city-store.ts'
 import { useClockStore } from '../../store/clock-store.ts'
 import { useDetailStore } from '../../store/detail-store.ts'
@@ -354,4 +354,17 @@ describe('a link to a Landmark', () => {
     expect(made).toMatch(new RegExp(`#v=1&view=globe&time=live&landmark=${london}$`))
     for (const secret of ['Secret', '51.4', '0.01', 'km']) expect(made).not.toContain(secret)
   })
+})
+
+test('a link that waits for a place does not keep planes from being looked for', () => {
+  useObserverStore.setState({ place: null })
+  const getAircraft = vi.fn<() => Promise<never>>(() => new Promise(() => {}))
+  const stopAircraft = startAircraft({ getAircraft })
+  try {
+    follow({ object: MOON })
+    expect(() => act(() => useObserverStore.setState({ place: GREENWICH }))).not.toThrow()
+    expect(getAircraft).toHaveBeenCalledTimes(1)
+  } finally {
+    stopAircraft()
+  }
 })

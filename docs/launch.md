@@ -2,12 +2,12 @@
 
 What is left for v1.0, in order. Each step needs a person. The code for all of it is ready and switched off.
 
-## 1. Decide where planes come from (#106)
+## 1. Settle where planes come from (#106)
 
-The public site has no planes until AvioADSB agrees. That is one setting, `hasPlanes` in [`src/data/public-site.ts`](../src/data/public-site.ts). It also controls the Content Security Policy, the messages and the policies.
+The public site has had planes since 2026-12-30, before AvioADSB has said whether that is fine ([ADR-0007](architectural-decision-record/0007-fetch-live-data-in-the-browser.md)). [Ask them](https://avioadsb.org/contact). One setting controls planes, `hasPlanes` in [`src/data/public-site.ts`](../src/data/public-site.ts), along with the Content Security Policy, the messages and the policies.
 
-- **If they agree:** set `hasPlanes` to `true`, and update PRD 5.1 and `docs/ATTRIBUTION.md`, which say that it is to be confirmed. The rate is in `src/data/aircraft/aircraft-settings.ts`. At one request every 30 seconds for 10 minutes and then every 60 seconds, 100 requests last about 90 minutes a day.
-- **If they refuse or do not reply:** launch without planes, and leave it `false`. A new source needs a provider like `src/data/aircraft/avioadsb.ts`.
+- **If they agree:** update ADR-0007, PRD 5.1 and `docs/ATTRIBUTION.md`, which say that it is to be confirmed. The rate is in `src/data/aircraft/aircraft-settings.ts`. At one request every 30 seconds for 10 minutes and then every 60 seconds, 100 requests last about 90 minutes a day.
+- **If they refuse:** set `hasPlanes` to `false` and deploy. A new source needs a provider like `src/data/aircraft/avioadsb.ts`.
 - **Airlines and routes** have a setting of their own, `hasRoutes`. Leave it off until adsbdb's free routes arrive (#73).
 
 `pnpm build:public` and `pnpm preview:public` show the result at http://localhost:5212.

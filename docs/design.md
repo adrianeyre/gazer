@@ -82,4 +82,4 @@ pnpm build:public
 pnpm preview
 ```
 
-Leave that running, and `pnpm preview:public` in another terminal. The first has planes, which the public site does not. In a third, `pnpm take-screenshots` takes the pictures in `docs/images` and draws the social card. Every picture is 1440 by 900 pixels. The three phones share one. In the README they are HTML with a set width, because GitHub makes the columns of a Markdown table as wide as their words, and the pictures with them. Give it names to take only some, such as `pnpm take-screenshots sky card`.
+Leave that running, and `pnpm preview:public` in another terminal. The first has the airlines and routes of planes, which the public site does not. In a third, `pnpm take-screenshots` takes the pictures in `docs/images` and draws the social card. Every picture is 1440 by 900 pixels. The three phones share one. In the README they are HTML with a set width, because GitHub makes the columns of a Markdown table as wide as their words, and the pictures with them. Give it names to take only some, such as `pnpm take-screenshots sky card`.

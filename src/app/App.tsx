@@ -15,6 +15,7 @@ import { useSelectionStore } from '../store/selection-store.ts'
 import { useSettingsStore } from '../store/settings-store.ts'
 import { useShareStore } from '../store/share-store.ts'
 import { useCameraStore } from '../store/camera-store.ts'
+import { useUpdateStore } from '../store/update-store.ts'
 import { useViewStore } from '../store/view-store.ts'
 import { AircraftStatus } from '../ui/AircraftStatus.tsx'
 import { BackButton } from '../ui/BackButton.tsx'
@@ -28,6 +29,7 @@ import { HudBar } from '../ui/HudBar.tsx'
 import { Heading } from '../ui/Heading.tsx'
 import { PassControl } from '../ui/passes/PassControl.tsx'
 import { PerformanceNotice } from '../ui/PerformanceNotice.tsx'
+import { PlanesNotice } from '../ui/PlanesNotice.tsx'
 import { PhoneControl } from '../ui/PhoneControl.tsx'
 import { QuizButton } from '../ui/quiz/QuizButton.tsx'
 import { SatelliteStatus } from '../ui/SatelliteStatus.tsx'
@@ -68,6 +70,7 @@ export function App() {
   const hasCamera = useCameraStore((state) => state.open !== null)
   const hasShareMessage = useShareStore(({ message }) => message !== null)
   const hasSuggestion = usePerformanceStore((state) => state.isSuggested)
+  const hasUpdate = useUpdateStore((state) => state.update !== null)
 
   useEffect(startClock, [])
   // These go on without a picture, because the list, the search and the cards use them too.
@@ -136,6 +139,9 @@ export function App() {
           {/* One at a time, so that they never fill a phone. */}
           <PerformanceNotice isWaiting={hasShareMessage} />
           <UpdateNotice isWaiting={hasShareMessage || hasSuggestion} />
+          {hasSkyObjects && (
+            <PlanesNotice isWaiting={hasShareMessage || hasSuggestion || hasUpdate} />
+          )}
         </div>
         {/* On a phone, the card is a sheet along the bottom, and the rest sits on top of it. With more
           room, it is on the right, so that the middle of the sky stays clear. With very large text,

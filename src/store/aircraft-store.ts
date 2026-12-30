@@ -63,8 +63,10 @@ export function startAircraft({ getAircraft } = avioAdsbSource): () => void {
   function update() {
     const { place } = useObserverStore.getState()
     const newSquare = place && toGridSquare(place)
-    if (newSquare !== square) useAircraftStore.setState(NOTHING_YET)
+    const isNewSquare = newSquare !== square
+    // Before anyone is told, because a shared link then turns the view, which calls this again.
     square = newSquare
+    if (isNewSquare) useAircraftStore.setState(NOTHING_YET)
     const isLive = useClockStore.getState().clock.mode === 'live'
     const { view } = useViewStore.getState()
     // The Solar System View has no aircraft, so asking would only use up the day's requests.

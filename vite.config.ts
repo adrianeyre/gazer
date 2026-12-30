@@ -7,7 +7,7 @@ import { contentSecurityPolicy } from './scripts/content-security-policy.ts'
 import { featuresOf } from './src/data/public-site.ts'
 
 const OUT_DIRS: Record<string, string> = {
-  // The public site leaves out what it has no permission for yet, so it is not mixed up with others.
+  // The public site leaves out what is not free to use there yet, so it is not mixed up with others.
   public: 'dist-public',
   // Only a page that measures the site.
   performance: 'dist-performance',

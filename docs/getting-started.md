@@ -81,7 +81,7 @@ pnpm preview
 
 Open http://localhost:5211.
 
-The public site leaves out planes until their source agrees to it. To see that version, run `pnpm build:public` and `pnpm preview:public`, and open http://localhost:5212.
+The public site leaves out the airlines and routes of planes until they are free to use. To see that version, run `pnpm build:public` and `pnpm preview:public`, and open http://localhost:5212.
 
 ## Open it on a phone
 

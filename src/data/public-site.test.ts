@@ -6,9 +6,9 @@ test('one setting switches planes on and off for the public site', () => {
   expect(featuresOf('public', { hasPlanes: false, hasRoutes: false }).hasPlanes).toBe(false)
 })
 
-test('the public site has neither until its owner agrees', () => {
+test('the public site has planes, and no routes until they are free to use', () => {
   expect(featuresOf('public')).toEqual(PUBLIC_SITE)
-  expect(PUBLIC_SITE).toEqual({ hasPlanes: false, hasRoutes: false })
+  expect(PUBLIC_SITE).toEqual({ hasPlanes: true, hasRoutes: false })
 })
 
 test('without planes, there are no routes', () => {

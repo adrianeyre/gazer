@@ -45,7 +45,7 @@ The browser smoke test needs its browser once: `pnpm exec playwright install chr
 
 ## The public site
 
-The public site leaves out what Gazer has no permission for yet. The settings are in [`src/data/public-site.ts`](src/data/public-site.ts), and `pnpm dev` and `pnpm build` ignore them. The deploy workflow uses `pnpm build:public`, after every merge into `main`. It does nothing until the repository is public and has a variable called `DEPLOY_SITE` with the value `true`. [Launch Gazer](docs/launch.md) has the steps.
+The public site leaves out the airlines and routes of planes, which are not free to use there yet. The settings are in [`src/data/public-site.ts`](src/data/public-site.ts), and `pnpm dev` and `pnpm build` ignore them. The deploy workflow uses `pnpm build:public`, after every merge into `main`. It does nothing until the repository is public and has a variable called `DEPLOY_SITE` with the value `true`. [Launch Gazer](docs/launch.md) has the steps.
 
 Each build adds a Content Security Policy, from [`scripts/content-security-policy.ts`](scripts/content-security-policy.ts). A new outside address has to be added there. The policy does not apply to `pnpm dev`, so run the smoke tests.
 

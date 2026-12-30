@@ -1,11 +1,10 @@
 /**
- * What the public site has, which `pnpm build:public` makes. Each needs someone's permission first. To
- * switch one on, change it here and nowhere else. Any other build has both, for use on one's own
- * computer.
+ * What the public site has, which `pnpm build:public` makes. To switch one on or off, change it here
+ * and nowhere else. Any other build has both, for use on one's own computer.
  */
 export const PUBLIC_SITE = {
-  /** Live planes. AvioADSB must agree first (#18, #106). */
-  hasPlanes: false,
+  /** Live planes. On by the owner's decision, before AvioADSB has answered (ADR-0007). */
+  hasPlanes: true,
   /** The airline and usual route of a plane. adsbdb's routes must be free to use first (#73). */
   hasRoutes: false,
 }
