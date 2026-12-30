@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.0 (2026-12-30)
+
+### Features
+
+* add Gazer, a live 3D map of the sky ([ddc4809](https://github.com/adrianeyre/gazer/commit/ddc4809d18e6d8691f466cf50721dc172d256bbe))
+
 ## Before the first release
 
 What Gazer had before its versions were numbered.
