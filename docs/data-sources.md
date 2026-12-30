@@ -5,7 +5,7 @@ Gazer has no server. Your browser gets live data straight from its sources, as [
 | What | From | What is sent |
 |---|---|---|
 | Satellites | [CelesTrak](https://celestrak.org) | Nothing about you |
-| Planes, when you run it yourself | [AvioADSB](https://avioadsb.org) | The middle of a square about 25 km wide that you are somewhere inside |
+| Planes | [AvioADSB](https://avioadsb.org) | The middle of a square about 25 km wide that you are somewhere inside |
 | A plane's airline and usual route | [adsbdb](https://www.adsbdb.com) | The callsign of the plane you picked out |
 | Pictures from the GOES weather satellites, once you open one | [NOAA STAR](https://www.star.nesdis.noaa.gov/goes/index.php) | Nothing about you |
 | Video from the ISS, once you press play | NASA, on [YouTube](https://www.youtube.com) | Which site you are on. YouTube also stores data on your device |
@@ -15,7 +15,7 @@ Each source can see your IP address, as any site you visit can. The Privacy Poli
 
 ## The public site
 
-The public site has no planes until AvioADSB agrees to them, and no routes until adsbdb's are free to use. [`src/data/public-site.ts`](../src/data/public-site.ts) has the two switches. `pnpm dev` and `pnpm build` ignore them.
+The public site has planes, and no routes until adsbdb's are free to use. [`src/data/public-site.ts`](../src/data/public-site.ts) has the two switches. `pnpm dev` and `pnpm build` ignore them.
 
 ## Limits
 

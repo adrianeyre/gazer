@@ -12,7 +12,7 @@
 [![Conventional Commits](https://img.shields.io/badge/Conventional%20Commits-1.0.0-FE5196?logo=conventionalcommits&logoColor=white)](https://www.conventionalcommits.org)
 [![semantic-release](https://img.shields.io/badge/semantic--release-conventionalcommits-e10079?logo=semantic-release)](https://github.com/semantic-release/semantic-release)
 
-**See everything overhead.** Gazer is a live 3D map of the sky above you: satellites, the Sun, the Moon, planets, stars and constellations, and planes when you run it yourself. Pick anything out to learn about it, and fly to a planet, a spacecraft or a plane to see it close up. It runs in your browser, is free, and needs no account.
+**See everything overhead.** Gazer is a live 3D map of the sky above you: satellites, the Sun, the Moon, planets, stars and constellations, and the planes near you. Pick anything out to learn about it, and fly to a planet, a spacecraft or a plane to see it close up. It runs in your browser, is free, and needs no account.
 
 ## What it does
 
@@ -32,7 +32,7 @@
 <table>
   <tr>
     <td width="50%"><img src="docs/images/sky.webp" width="400" alt="The night sky over Greenwich, facing Orion, with a card that explains the constellation" /><br /><b>The sky above you</b></td>
-    <td width="50%"><img src="docs/images/plane.webp" width="400" alt="An airliner above the clouds, with a card about its flight" /><br /><b>A plane</b>, when you run it yourself</td>
+    <td width="50%"><img src="docs/images/plane.webp" width="400" alt="An airliner above the clouds, with a card about its flight" /><br /><b>A plane</b>. Airlines and routes show only when you run it yourself</td>
   </tr>
   <tr>
     <td width="50%"><img src="docs/images/saturn.webp" width="400" alt="Saturn and its rings, close up, with facts beside it" /><br /><b>Saturn</b></td>

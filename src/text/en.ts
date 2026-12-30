@@ -144,6 +144,13 @@ export const en = {
     no: 'No thanks',
   },
 
+  /** Shown once, when the first planes arrive. */
+  planesNotice: {
+    about:
+      'Live planes come from AvioADSB, a free service run with volunteers. It gives each network about 90 minutes of planes a day. After that, they come back later.',
+    close: 'Got it',
+  },
+
   /** What each area that can be dragged is, and how to use it. */
   areas: {
     sky: 'Sky. Drag, or press the arrow keys, to look around. Pinch, scroll, or press plus or minus, to zoom. Tap something, or press Enter with it in the middle, to see it up close and find out about it. “What’s overhead”, in the menu, lists it all as text.',

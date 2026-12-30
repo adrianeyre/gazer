@@ -18,3 +18,11 @@ ADR-0001 assumed that no aircraft source could be used from a browser without a 
 - AvioADSB's terms may not cover a public site, so planes stay off it until AvioADSB agrees. If no source agrees, Gazer launches without planes.
 - AvioADSB and CelesTrak see visitors' IP addresses.
 - The data is CC BY-NC 4.0, so Gazer must stay non-commercial while it uses AvioADSB.
+
+## Planes on the public site
+
+On 2026-12-30 the owner switched planes on for the public site, before AvioADSB had answered. This changes the consequence above that they would wait.
+
+- AvioADSB's terms offer the free API for "personal projects, education and research", and do not say whether a public, non-commercial site counts. They forbid getting round limits by "distributing requests across networks". Each visitor uses only their own network's quota, but whether AvioADSB is content with that is still not known.
+- A notice tells each visitor once that the planes are AvioADSB's, and that they run out each day.
+- If AvioADSB objects, set `hasPlanes` to `false` in `src/data/public-site.ts` and deploy. That stops every request to it.

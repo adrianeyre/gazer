@@ -8,7 +8,7 @@ import type { BadgeId } from '../src/data/spotted/badges.ts'
  * for anything.
  */
 const SITE = process.env.SITE ?? 'http://localhost:5212'
-/** The same with planes, which the public site leaves out for now. */
+/** The same with the airlines and routes of planes, which the public site leaves out for now. */
 const SITE_WITH_PLANES = 'http://localhost:5211'
 const IMAGES = 'docs/images'
 /** Early on the evening of the day it runs, because orbits are only right for a few days. */
@@ -153,6 +153,7 @@ async function take(shot: Shot, size?: Size) {
     'gazer:place': JSON.stringify(PLACE),
     'gazer:tour': 'done',
     'gazer:performance-suggested': 'yes',
+    'gazer:planes-notice': 'read',
     'gazer:spotted': JSON.stringify({
       entries: [],
       badges: Object.fromEntries(badges.map((id) => [id, TIME.getTime()])),

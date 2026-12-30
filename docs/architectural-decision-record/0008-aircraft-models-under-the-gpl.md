@@ -16,4 +16,4 @@ Nobody publishes a free model of each single aircraft in its airline's colours. 
 - The models are data that the site loads, and not part of its program. They keep their own licence, which `src/data/detail/aircraft/LICENSE.txt` and `aircraft-models-licence.txt` on the site hold. `scripts/convert-aircraft.sh` is what turns the originals into these files, so anyone can make them again.
 - Whoever copies the models from Gazer has to follow the GPL for them. Whoever wants only MIT terms can delete the folder, and planes then say that no model could be loaded.
 - They add 11 MB to the repository and to each deploy. A visitor downloads one, of about 0.1 to 0.6 MB, only when they fly to a plane.
-- The public site has no planes yet, so nobody sees them there until it does ([ADR-0007](0007-fetch-live-data-in-the-browser.md)).
+- The public site has shown them since 2026-12-30 ([ADR-0007](0007-fetch-live-data-in-the-browser.md)).

@@ -37,7 +37,7 @@ interface Can {
 
 export const REPOSITORY_URL = 'https://github.com/adrianeyre/gazer'
 const ISSUES_URL = `${REPOSITORY_URL}/issues`
-const UPDATED = 'Last updated: 29 December 2026'
+const UPDATED = 'Last updated: 30 December 2026'
 const ASK = { words: 'Ask on GitHub', url: ISSUES_URL }
 
 /** Everything the site keeps on the device, by the name it has there. */
@@ -54,6 +54,7 @@ export const KEPT = {
     'gazer:tour': 'That you have seen the tour.',
     'gazer:compass-correction': 'How far you corrected your phone’s compass.',
     'gazer:performance-suggested': 'That Gazer has suggested performance mode once.',
+    'gazer:planes-notice': 'That you have read where planes come from.',
   },
   indexedDb: {
     gazer:

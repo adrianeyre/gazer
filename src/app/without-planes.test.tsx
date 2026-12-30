@@ -7,7 +7,7 @@ import { AboutDialog } from '../ui/about/AboutDialog.tsx'
 import { PolicyDialog } from '../ui/footer/PolicyDialog.tsx'
 import { openShared } from '../ui/share/open-shared.ts'
 
-// The public site, until it has permission for planes.
+// The public site, if its planes are switched off.
 vi.mock('../data/features.ts', () => ({ HAS_PLANES: false, HAS_ROUTES: false }))
 
 const close = () => {}

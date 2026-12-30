@@ -110,8 +110,16 @@ const WATCH = `
   if (location.protocol === 'http:') localStorage.setItem('gazer:performance-suggested', 'yes')
 `
 
+/** The notice about planes would cover what other tests press. */
+const READ_PLANES_NOTICE = `
+  if (location.protocol === 'http:') localStorage.setItem('gazer:planes-notice', 'read')
+`
+
 /** Gets a browser ready to stand in Greenwich on a dark evening, and watches for trouble. */
-export async function prepare(context: BrowserContext): Promise<Trouble> {
+export async function prepare(
+  context: BrowserContext,
+  { hasReadPlanesNotice = true } = {},
+): Promise<Trouble> {
   const trouble: Trouble = { errors: [], refused: [], unexpected: await mockNetwork(context) }
   context.on('weberror', (webError) => trouble.errors.push(String(webError.error())))
   context.on('console', (message) => {
@@ -119,6 +127,7 @@ export async function prepare(context: BrowserContext): Promise<Trouble> {
   })
   await context.exposeBinding('reportRefused', (_, what: string) => trouble.refused.push(what))
   await context.addInitScript(WATCH)
+  if (hasReadPlanesNotice) await context.addInitScript(READ_PLANES_NOTICE)
   await context.grantPermissions(['geolocation'])
   await context.setGeolocation(GREENWICH)
   return trouble
